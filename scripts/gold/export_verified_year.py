@@ -20,7 +20,9 @@ from scripts.gold.common import (
     MIN_EVENTS, SALT_FLAG, SALT_SPLIT, eval_exclusion_users, flags_half_a, flags_half_b,
     positive_flags, read_flags,
 )
-from scripts.gold.dataset_files import FORMAT_NOTE, _publish_staged, _stage_events, _validate_files, _write_files
+from scripts.gold.dataset_files import (
+    FORMAT_NOTE, FULL_FORMAT_NOTE, _publish_staged, _stage_events, _validate_files, _write_files,
+)
 
 
 def _verified_flairs(activity, months, out):
@@ -96,7 +98,8 @@ def export_year(end_month, destination):
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="reddit_verified_", dir=destination.parent) as temp:
         stage = Path(temp) / "handoff"
-        stage.mkdir()
+        full_stage = stage / "full"
+        full_stage.mkdir(parents=True)
         with closing(sqlite3.connect(Path(temp) / "events.db")) as db:
             db.execute("CREATE TABLE events (user_id TEXT, category TEXT, ts TEXT, item_id TEXT, "
                        "subreddit TEXT, event_json TEXT, PRIMARY KEY (user_id, category, ts, item_id))")
@@ -108,13 +111,17 @@ def export_year(end_month, destination):
             actual_bot_ids = bot_ids & usable
             usable_b = len(eval_ids & usable)
             assert actual_bot_ids, "Không có Bot A nào đủ activity trước cutoff"
+            selected_names = sorted(actual_bot_ids) + sorted(human_ids)
             selected = pl.DataFrame({
-                "user_id": sorted(actual_bot_ids) + sorted(human_ids),
+                "user_id": selected_names,
                 "label": [0] * len(actual_bot_ids) + [1] * len(human_ids),
+                "split": [activity[name][1] for name in selected_names],
             })
             assert not set(selected["user_id"]) & (eval_ids | exclusion)
             _write_files(db, selected, stage)
             _validate_files(selected, stage)
+            _write_files(db, selected, full_stage, full=True)
+            _validate_files(selected, full_stage, full=True)
         split_counts = {"Bot": Counter(activity[name][1] for name in actual_bot_ids),
                         "User": Counter(activity[name][1] for name in human_ids)}
         report = {
@@ -122,7 +129,7 @@ def export_year(end_month, destination):
             "labels": {"0": "BotBouncer A banned, không organic/service, đủ events trước flagged_at",
                        "1": "Verified author flair, đủ events trong 15 subs, không có trong bot_users"},
             "limit": "Nhãn theo nguồn. Verified flair xác minh thông tin của chủ account, "
-                     f"không xác minh từng bài do người viết. BotBouncer B là proxy eval. {FORMAT_NOTE}",
+                     "không xác minh từng bài do người viết. BotBouncer B là proxy eval.",
             "verified_by_source": source_counts,
             "verified_with_flag_excluded": len(user_hits & flagged),
             "verified_with_positive_flag_excluded": len(user_hits & set(bot_flags["user_id"])),
@@ -131,13 +138,16 @@ def export_year(end_month, destination):
             "counts_by_split": {label: {split: counts[split] for split in ("train", "val", "test")}
                                 for label, counts in split_counts.items()},
         }
+        full_report = {**report, "limit": f'{report["limit"]} {FULL_FORMAT_NOTE}'}
+        (full_stage / "report.json").write_text(json.dumps(full_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        report["limit"] = f'{report["limit"]} {FORMAT_NOTE}'
         report_path = evidence_dir / "report.json"
         report_tmp = Path(temp) / "report.json"
         report_tmp.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        report_tmp.replace(report_path)
         _publish_staged(stage, destination)
+        report_tmp.replace(report_path)
 
-    print(f"Dataset: {destination}\nBáo cáo: {report_path}")
+    print(f"Dataset: {destination}\nBản đầy đủ: {destination / 'full'}\nBáo cáo: {report_path}")
     print(json.dumps(report["counts_by_split"], ensure_ascii=False))
 
 

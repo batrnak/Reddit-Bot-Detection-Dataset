@@ -37,6 +37,14 @@ Trong `user_post_comment.json`, lịch sử của cùng tài khoản có dạng 
 }
 ```
 
+## Bản đầy đủ
+
+[`dataset_full/`](dataset_full/) chứa cùng tài khoản và hoạt động với bản BotSim-24. `Users.csv` ghi thêm `label` (`0 = Bot`, `1 = User`) và `split` (`train`, `val`, `test`).
+
+JSON giữ toàn bộ trường activity từ Silver. Post có `title` và `selftext` riêng, cùng `url`, `permalink` và `ingest_month`. Comment dùng `author_name`, `body` và `score` như Silver, kèm `permalink` và `ingest_month`. Timestamp giữ UTC đến microsecond. Các giá trị thiếu trong Silver được ghi là `null`.
+
+[Users.csv](dataset_full/Users.csv) · [user_post_comment.json](dataset_full/user_post_comment.json) · [report.json](dataset_full/report.json)
+
 ## Nhãn đến từ đâu?
 
 - **`0 = Bot`.** BotBouncer cung cấp danh sách tài khoản có cờ `banned`. Pipeline lọc bỏ tài khoản có cờ `organic` hoặc `service`, rồi chia phần còn lại thành hai nhóm cố định A và B. Nhãn Bot lấy từ nhóm A, với ít nhất 4 hoạt động (bài đăng hoặc bình luận) **trước thời điểm bị gắn cờ**. [BotBouncer](https://www.reddit.com/r/BotBouncer/)
@@ -97,7 +105,7 @@ $env:PYTHONIOENCODING = "utf-8"
    python -m scripts.gold.export_verified_year --end-month 2026-08
    ```
 
-Lần export mới mặc định ghi hai file vào `exports/dataset_verified_2025-09_2026-08_v2/`, với báo cáo tại `exports/dataset_verified_2025-09_2026-08_v2_evidence/report.json`. Dùng `--destination` để chọn một version khác. Thư mục [`dataset/`](dataset/) chứa dữ liệu v1 đã được chuyển sang format bàn giao hiện tại.
+Lần export mới mặc định ghi bản BotSim-24 vào `exports/dataset_verified_2025-09_2026-08_v2/`, bản đầy đủ vào thư mục `full/` bên trong version đó, và báo cáo BotSim-24 tại `exports/dataset_verified_2025-09_2026-08_v2_evidence/report.json`. Hai bản dùng cùng selection và cutoff từ một lượt đọc Silver ở bước xuất activity. Dùng `--destination` để chọn một version khác.
 
 ## Mã nguồn
 
