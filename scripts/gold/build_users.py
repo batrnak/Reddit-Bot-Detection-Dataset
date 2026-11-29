@@ -11,11 +11,13 @@ Quy trình:
   6. Chia split theo hash ổn định (stable_bucket với SALT_SPLIT).
   7. Validate uniqueness, ghi S3 qua write_gold.
 
-Input : silver/fact_posts/data/*.parquet, silver/fact_comments/data/*.parquet
+Input : silver/arctic_shift/{posts,comments}/data/*.parquet
 Output: gold/users/users.parquet
 
 Dependency: phải chạy sau khi silver layer đã hoàn tất.
 """
+
+import argparse
 
 # pyrefly: ignore [missing-import]
 import polars as pl
@@ -27,35 +29,29 @@ from scripts.gold.common import (
     drop_bad_authors,
     iter_silver,
     read_gold,
+    silver_months,
     stable_bucket,
     write_gold,
 )
 
 
 # ------------------------------------------------------------------ helpers
-def _accumulate_counts(kind: str) -> pl.DataFrame:
+def _accumulate_counts(kind: str, months: tuple[str, ...]) -> pl.DataFrame:
     """
     Đọc từng tháng, group-by author, cộng dồn số events theo user.
     Trả về DataFrame 2 cột: [author_name, n].
     """
-    monthly: list[pl.DataFrame] = []
+    counts = pl.DataFrame(schema={"author_name": pl.String, "n": pl.Int64})
 
-    for key, df in iter_silver(kind, columns=["author_name"]):
+    for key, df in iter_silver(kind, columns=["author_name"], months=months):
         df = drop_bad_authors(df, col="author_name")
         if df.height == 0:
             continue
-        month_agg = df.group_by("author_name").agg(pl.len().alias("n"))
-        monthly.append(month_agg)
+        month_agg = df.group_by("author_name").agg(pl.len().cast(pl.Int64).alias("n"))
+        counts = pl.concat([counts, month_agg]).group_by("author_name").agg(pl.col("n").sum())
         print(f"    {key}: {df.height:,} dòng -> {month_agg.height:,} users")
 
-    if not monthly:
-        return pl.DataFrame(schema={"author_name": pl.String, "n": pl.UInt64})
-
-    return (
-        pl.concat(monthly)
-        .group_by("author_name")
-        .agg(pl.col("n").sum().alias("n"))
-    )
+    return counts
 
 
 def _assign_split(user_id: str) -> str:
@@ -131,15 +127,17 @@ def _assign_persistent_node_idx(users: pl.DataFrame) -> pl.DataFrame:
 
 
 # ------------------------------------------------------------------ main
-def build_users_table() -> None:
+def build_users_table(end_month: str | None = None) -> None:
     print("== build_users_table ==")
+    months = silver_months(end_month)
+    print(f"  Silver: {months[0]}–{months[-1]} ({len(months)} tháng)")
 
     # 1. Đếm posts và comments cho từng user
     print("[1/6] Đếm posts từ silver...")
-    post_counts = _accumulate_counts("posts").rename({"n": "n_posts"})
+    post_counts = _accumulate_counts("posts", months).rename({"n": "n_posts"})
 
     print("[2/6] Đếm comments từ silver...")
-    comment_counts = _accumulate_counts("comments").rename({"n": "n_comments"})
+    comment_counts = _accumulate_counts("comments", months).rename({"n": "n_comments"})
 
     # 2. Outer join để có mọi user
     print("[3/6] Join post + comment counts...")
@@ -147,13 +145,10 @@ def build_users_table() -> None:
         post_counts.join(comment_counts, on="author_name", how="full", coalesce=True)
         .fill_null(0)
         .rename({"author_name": "user_id"})
-        .with_columns(
-            pl.col("n_posts").cast(pl.UInt64),
-            pl.col("n_comments").cast(pl.UInt64),
-        )
         .with_columns((pl.col("n_posts") + pl.col("n_comments")).alias("n_events"))
         .drop(["n_posts", "n_comments"])
     )
+    assert not users.is_empty(), "Silver không có activity của user hợp lệ"
 
     # 3. Assign persistent node_idx
     print("[4/6] Gán node_idx (persistent)...")
@@ -169,7 +164,6 @@ def build_users_table() -> None:
     ])
 
     users = users.select(["user_id", "node_idx", "n_events", "eligible", "split"]).sort("user_id")
-    users = users.with_columns(pl.col("n_events").cast(pl.Int64))
 
     # 5. Validate
     assert_unique(users, ["user_id"], "users")
@@ -192,9 +186,12 @@ def build_users_table() -> None:
     print(split_dist)
 
     # 7. Ghi
+    assert silver_months(months[-1]) == months, "Lịch sử Silver đổi trong lúc build gold.users"
     print("[6/6] Ghi gold/users...")
     write_gold(users, "users")
 
 
 if __name__ == "__main__":
-    build_users_table()
+    parser = argparse.ArgumentParser(description="Build gold.users từ toàn bộ lịch sử Silver")
+    parser.add_argument("--end-month", help="Tùy chọn: phải là tháng Silver mới nhất (YYYY-MM)")
+    build_users_table(parser.parse_args().end_month)

@@ -34,10 +34,10 @@ def _timestamp(value):
     return value.astimezone(timezone.utc).strftime(TIMESTAMP_FORMAT)
 
 
-def _silver_batches():
+def _silver_batches(*, months=None):
     with tempfile.TemporaryDirectory(prefix="reddit_binary_silver_") as tmp:
         for kind, columns in (("posts", POST_COLUMNS), ("comments", COMMENT_COLUMNS)):
-            for index, key in enumerate(silver_keys(kind)):
+            for index, key in enumerate(silver_keys(kind, months=months)):
                 path = Path(tmp) / f"{kind}_{index}.parquet"
                 print(f"  Tải {key}")
                 s3.download_file(BUCKET, key, str(path))
@@ -67,10 +67,10 @@ def _store_events(conn, kind, frame, count):
     conn.executemany("INSERT INTO events VALUES (?, ?, ?, ?, ?, ?)", rows)
 
 
-def _stage_events(conn, selection):
+def _stage_events(conn, selection, *, months=None):
     """Lưu các event hợp lệ với schema Silver để dùng chung cho hai bản export."""
     count = dict.fromkeys(ACTIVITY_GROUPS, 0)
-    for kind, batch in _silver_batches():
+    for kind, batch in _silver_batches(months=months):
         df = batch.join(selection, left_on="author_name", right_on="user_id", how="inner")
         assert df.filter(pl.col("created_utc").is_null()).is_empty(), "Activity thiếu created_utc"
         df = df.filter(

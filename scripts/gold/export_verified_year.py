@@ -1,6 +1,7 @@
-"""Xuất dataset nhị phân một năm từ BotBouncer và các verified flair đã kiểm chứng."""
+"""Xuất dataset nhị phân từ toàn bộ Silver bằng BotBouncer và verified flair."""
 
 import argparse
+import csv
 from collections import Counter
 from contextlib import closing
 from datetime import datetime, timedelta, timezone
@@ -14,11 +15,10 @@ import polars as pl
 
 from exports import expand_verified_users_2026 as expansion
 from exports import verified_user_probe_2026 as probe
-from scripts.data_source.backfill_year import assert_silver_window, year_months
 from scripts.gold.botsim import build_botsim_heldout, read_botsim24
 from scripts.gold.common import (
     MIN_EVENTS, SALT_FLAG, SALT_SPLIT, eval_exclusion_users, flags_half_a, flags_half_b,
-    positive_flags, read_flags,
+    positive_flags, read_flags, silver_months,
 )
 from scripts.gold.dataset_files import (
     FORMAT_NOTE, FULL_FORMAT_NOTE, _publish_staged, _stage_events, _validate_files, _write_files,
@@ -51,12 +51,47 @@ def _verified_flairs(activity, months, out):
     return hits, counts
 
 
-def export_year(end_month, destination):
-    months = year_months(end_month)
-    assert not destination.exists(), f"Version đã tồn tại: {destination}"
-    assert_silver_window(months)
+def _validate_existing(destination, months):
+    """Chỉ bỏ qua version đã đủ hai bản, dữ liệu khớp report và cùng lịch sử."""
+    full = destination / "full"
+    evidence = destination.with_name(destination.name + "_evidence")
+    report_path = evidence / "report.json"
+    required = [destination / "Users.csv", destination / "user_post_comment.json",
+                full / "Users.csv", full / "user_post_comment.json", full / "report.json", report_path]
+    assert all(path.is_file() and path.stat().st_size > 0 for path in required), f"Version không đầy đủ: {destination}"
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    full_report = json.loads((full / "report.json").read_text(encoding="utf-8"))
+    keys = ("months", "counts_by_label", "counts_by_split", "min_events", "salt_split", "salt_flag")
+    assert tuple(report["months"]) == tuple(months), f"Version khác lịch sử Silver: {destination}"
+    assert all(report[key] == full_report[key] for key in keys), "Hai report không khớp"
+    assert report["min_events"] == MIN_EVENTS and report["salt_split"] == SALT_SPLIT and report["salt_flag"] == SALT_FLAG, "Version khác cấu hình hiện tại"
+    with (full / "Users.csv").open("r", encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        rows = [{"user_id": row["user_id"], "label": int(row["label"]), "split": row["split"]} for row in reader]
+    assert rows, "Version không có user"
+    selected = pl.DataFrame(rows, schema={"user_id": pl.String, "label": pl.Int64, "split": pl.String})
+    assert selected["user_id"].n_unique() == selected.height, "Version trùng user"
+    counts = report["counts_by_label"]
+    assert selected.filter(pl.col("label") == 0).height == counts["Bot"]
+    assert selected.filter(pl.col("label") == 1).height == counts["User"]
+    assert counts["Bot"] + counts["User"] == selected.height
+    for label, value in (("Bot", 0), ("User", 1)):
+        for split in ("train", "val", "test"):
+            assert selected.filter((pl.col("label") == value) & (pl.col("split") == split)).height == report["counts_by_split"][label][split]
+    _validate_files(selected, destination)
+    _validate_files(selected, full, full=True)
+
+
+def export_year(end_month, destination, *, skip_existing=False, expected_months=None):
+    months = silver_months(end_month)
+    assert expected_months is None or months == expected_months, "Silver thay đổi trước khi export; không publish"
+    if destination.exists() or destination.is_symlink():
+        assert skip_existing, f"Version đã tồn tại: {destination}"
+        _validate_existing(destination, months)
+        print(f"Version đã tồn tại và hợp lệ, bỏ qua: {destination}")
+        return
     activity = probe.read_activity(months)
-    all_flags = read_flags(banned_source="BotBouncer")
+    all_flags = read_flags(banned_source="BotBouncer", months=months)
     flagged = set(all_flags["user_id"])
     bot_flags = positive_flags(all_flags)
     half_a, half_b = flags_half_a(bot_flags), flags_half_b(bot_flags)
@@ -103,7 +138,7 @@ def export_year(end_month, destination):
         with closing(sqlite3.connect(Path(temp) / "events.db")) as db:
             db.execute("CREATE TABLE events (user_id TEXT, category TEXT, ts TEXT, item_id TEXT, "
                        "subreddit TEXT, event_json TEXT, PRIMARY KEY (user_id, category, ts, item_id))")
-            _stage_events(db, selection)
+            _stage_events(db, selection, months=months)
             usable = {user_id for (user_id,) in db.execute(
                 "SELECT user_id FROM events GROUP BY user_id HAVING count(*) >= ?", (MIN_EVENTS,),
             )}
@@ -144,8 +179,9 @@ def export_year(end_month, destination):
         report_path = evidence_dir / "report.json"
         report_tmp = Path(temp) / "report.json"
         report_tmp.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        _publish_staged(stage, destination)
+        assert silver_months(end_month) == months, "Silver thay đổi trong lúc export; không publish"
         report_tmp.replace(report_path)
+        _publish_staged(stage, destination)
 
     print(f"Dataset: {destination}\nBản đầy đủ: {destination / 'full'}\nBáo cáo: {report_path}")
     print(json.dumps(report["counts_by_split"], ensure_ascii=False))
@@ -153,12 +189,12 @@ def export_year(end_month, destination):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--end-month", default="2026-08")
+    parser.add_argument("--end-month", default=None, help="Tùy chọn: phải là tháng Silver mới nhất")
     parser.add_argument("--destination", type=Path)
     args = parser.parse_args()
-    months = year_months(args.end_month)
+    months = silver_months(args.end_month)
     destination = args.destination or Path(f"exports/dataset_verified_{months[0]}_{months[-1]}_v2")
-    export_year(args.end_month, destination)
+    export_year(args.end_month, destination, skip_existing=args.destination is None, expected_months=months)
 
 
 if __name__ == "__main__":

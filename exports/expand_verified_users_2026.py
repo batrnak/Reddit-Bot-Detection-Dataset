@@ -7,8 +7,9 @@ import re
 
 from exports.verified_user_probe_2026 import (
     Archive, BOUNDS, MIN_EVENTS, MONTHS, OUT as BASELINE, SKIP_AUTHORS, eval_exclusion_users,
-    fetch_source, flair_evidence, month_bounds, read_flags, read_gold, search_rows, silver_keys, summarize,
+    fetch_source, flair_evidence, month_bounds, read_flags, read_gold, search_rows, summarize,
 )
+from scripts.gold.common import silver_keys
 
 
 OUT = Path('exports/verified_user_expansion_2026')

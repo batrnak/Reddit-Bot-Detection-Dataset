@@ -3,6 +3,7 @@
 import hashlib
 from datetime import datetime
 from io import BytesIO
+import re
 import tempfile
 from pathlib import Path
 from typing import List, Optional
@@ -59,24 +60,49 @@ def flags_half_b(flags: pl.DataFrame) -> pl.DataFrame:
     )
 
 # ---------- silver ----------
-def silver_keys(kind: str) -> List[str]:
-    keys_with_date = []
+def silver_keys(kind: str, *, months: tuple[str, ...] | None = None) -> List[str]:
+    prefix = f"{SILVER_PREFIX}/{kind}/data/"
+    keys = []
     pages = s3.get_paginator("list_objects_v2").paginate(
-        Bucket=BUCKET, Prefix=f"{SILVER_PREFIX}/{kind}/data/"
+        Bucket=BUCKET, Prefix=prefix
     )
     for page in pages:
         for obj in page.get("Contents", []):
             if obj["Key"].endswith(".parquet"):
-                filename = obj["Key"].split("/")[-1]
-                keys_with_date.append((filename, obj["Key"]))
-    if not keys_with_date:
-        raise RuntimeError(f"Không có file silver nào cho {kind}")
-    keys_with_date.sort(key=lambda x: x[0])
-    return [k for _, k in keys_with_date]
+                assert obj.get("Size") != 0, f"Silver rỗng: {obj['Key']}"
+                keys.append(obj["Key"])
+    assert keys, f"Không có file Silver nào cho {kind}"
+    keys.sort()
+    if months is not None:
+        assert keys == [f"{prefix}{kind}_{month}.parquet" for month in months], (
+            f"Silver {kind} lệch lịch sử tháng dự kiến {', '.join(months)}: {keys}"
+        )
+    return keys
 
 
-def iter_silver(kind: str, columns: List[str]):
-    for key in silver_keys(kind):
+def silver_months(end_month: str | None = None) -> tuple[str, ...]:
+    """Gold chỉ dùng lịch sử Silver đầy đủ, đồng nhất và liên tục."""
+    prefix = f"{SILVER_PREFIX}/posts/data/"
+    months = []
+    for key in silver_keys("posts"):
+        match = re.fullmatch(r"posts_([0-9]{4}-(?:0[1-9]|1[0-2]))\.parquet", key[len(prefix):])
+        assert match, f"Key Silver posts sai định dạng: {key}"
+        months.append(match[1])
+    snapshot = tuple(months)
+    ordinals = [int(month[:4]) * 12 + int(month[-2:]) for month in snapshot]
+    assert ordinals == list(range(ordinals[0], ordinals[-1] + 1)), (
+        f"Lịch sử Silver thiếu tháng: {', '.join(snapshot)}"
+    )
+    for kind in ("comments", "bot_users"):
+        silver_keys(kind, months=snapshot)
+    assert end_month is None or snapshot[-1] == end_month, (
+        f"Tháng Silver mới nhất là {snapshot[-1]}, khác --end-month {end_month}"
+    )
+    return snapshot
+
+
+def iter_silver(kind: str, columns: List[str], *, months: tuple[str, ...] | None = None):
+    for key in silver_keys(kind, months=months):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "silver.parquet"
             s3.download_file(BUCKET, key, str(path))
@@ -87,7 +113,9 @@ def drop_bad_authors(df: pl.DataFrame, col: str = "author_name") -> pl.DataFrame
     return df.filter(pl.col(col).is_not_null() & ~pl.col(col).is_in(SKIP_AUTHORS))
 
 
-def read_flags(*, banned_source: str | None = None) -> pl.DataFrame:
+def read_flags(
+    *, banned_source: str | None = None, months: tuple[str, ...] | None = None
+) -> pl.DataFrame:
     """Tổng hợp mọi flair và cutoff. banned_source chỉ giới hạn nguồn của is_banned."""
     parts = []
     columns = ["username", "flair", "flagged_at"]
@@ -95,7 +123,7 @@ def read_flags(*, banned_source: str | None = None) -> pl.DataFrame:
     if banned_source is not None:
         columns.append("source_subreddit")
         is_banned = is_banned & (pl.col("source_subreddit").str.to_lowercase() == banned_source.lower())
-    for _, df in iter_silver("bot_users", columns):
+    for _, df in iter_silver("bot_users", columns, months=months):
         df = drop_bad_authors(df, "username").with_columns(
             pl.col("username").str.to_lowercase(),
             pl.col("flair").str.to_lowercase().str.strip_chars(),

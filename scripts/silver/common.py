@@ -1,3 +1,4 @@
+import argparse
 import json
 from datetime import datetime, timezone
 from io import BytesIO
@@ -20,8 +21,6 @@ _TRANSFER = TransferConfig(
 BUCKET        = "data-pipeline-datalake-537390611425"
 BRONZE_PREFIX = "bronze/arctic_shift/raw"
 SILVER_PREFIX = "silver/arctic_shift"
-
-DEFAULT_MONTHS = ["2026-06", "2026-07", "2026-08"]
 
 s3 = boto3.client("s3")
 
@@ -170,8 +169,8 @@ def discover_bronze_months() -> list[str]:
     paginator = s3.get_paginator("list_objects_v2")
     prefix = f"{BRONZE_PREFIX}/"
 
-    # {kind: {month: has_file}}
-    presence = defaultdict(lambda: defaultdict(set))   # {kind: {ym: {label}}}
+    presence = defaultdict(set)   # {ym: {(kind, label)}}
+    required = {("posts", "normal"), ("posts", "botflag"), ("comments", "normal")}
     pattern = re.compile(
         r"^" + re.escape(BRONZE_PREFIX) + r"/(posts|comments)/"
         r"year=(\d{4})/month=(\d{2})/(\w+)\.jsonl$"
@@ -184,22 +183,18 @@ def discover_bronze_months() -> list[str]:
             if not m:
                 continue
             kind, year, mon, label = m.groups()
+            if (kind, label) not in required:
+                continue
             ym = f"{year}-{mon}"
-            # Chỉ tính file > 100 bytes (loại file rỗng)
-            if obj["Size"] > 100:
-                presence[kind][ym].add(label)
+            _validate_month(ym)
+            if obj["Size"] <= 0:
+                raise BronzeReadError(f"Bronze rỗng: s3://{BUCKET}/{key}")
+            presence[ym].add((kind, label))
 
-    # Yêu cầu: có đủ 3 file
-    valid = []
-    for ym in set(presence["posts"]) | set(presence["comments"]):
-        posts_labels   = presence["posts"].get(ym, set())
-        comment_labels = presence["comments"].get(ym, set())
-        if ("normal" in posts_labels
-                and "botflag" in posts_labels
-                and "normal" in comment_labels):
-            valid.append(ym)
-
-    return sorted(valid)
+    incomplete = {ym: sorted(required - files) for ym, files in presence.items() if files != required}
+    if incomplete:
+        raise BronzeReadError(f"Bronze thiếu file bắt buộc theo tháng: {incomplete}")
+    return sorted(presence)
 
 
 SILVER_SOURCES = {
@@ -222,21 +217,44 @@ def _head(key):
         raise BronzeReadError(f"S3 head fail: {key}: {e}") from e
 
 
-def needs_build(kind: str, ym: str) -> bool:
-    """True nếu silver chưa có, hoặc bất kỳ nguồn bronze nào mới hơn silver."""
-    silver = _head(f"{SILVER_PREFIX}/{kind}/data/{kind}_{ym}.parquet")
-    if silver is None:
-        return True
+def _validate_month(ym: str):
+    try:
+        parsed = datetime.strptime(ym, "%Y-%m")
+        if parsed.strftime("%Y-%m") != ym:
+            raise ValueError(ym)
+    except (TypeError, ValueError) as exc:
+        raise BronzeReadError(f"Tháng phải có dạng YYYY-MM hợp lệ: {ym!r}") from exc
+
+
+def needs_build(kind: str, ym: str, *, force: bool = False) -> bool:
+    """Chỉ build Silver còn thiếu; ghi lại tháng cũ phải có --force."""
+    _validate_month(ym)
     y, m = ym.split("-")
     for src_kind, label in SILVER_SOURCES[kind]:
-        b = _head(f"{BRONZE_PREFIX}/{src_kind}/year={y}/month={m}/{label}.jsonl")
-        if b is not None and b["LastModified"] > silver["LastModified"]:
-            return True
-    return False
+        key = f"{BRONZE_PREFIX}/{src_kind}/year={y}/month={m}/{label}.jsonl"
+        bronze = _head(key)
+        if bronze is None or bronze["ContentLength"] <= 0:
+            raise BronzeReadError(f"Bronze thiếu hoặc rỗng: s3://{BUCKET}/{key}")
+    key = f"{SILVER_PREFIX}/{kind}/data/{kind}_{ym}.parquet"
+    silver = _head(key)
+    if silver is not None and silver["ContentLength"] <= 0 and not force:
+        raise BronzeReadError(f"Silver rỗng: s3://{BUCKET}/{key}; cần kiểm tra và sửa bằng --force")
+    return force or silver is None
 
 
-def months_needing_build(kind: str) -> list[str]:
-    return [ym for ym in discover_bronze_months() if needs_build(kind, ym)]
+def months_needing_build(kind: str, months=None, *, force: bool = False) -> list[str]:
+    candidates = sorted(set(discover_bronze_months() if months is None else months))
+    if not candidates:
+        raise BronzeReadError("Không tìm thấy tháng nào trong bronze.")
+    return [ym for ym in candidates if needs_build(kind, ym, force=force)]
+
+
+def run_builder_cli(kind, build):
+    parser = argparse.ArgumentParser(description=f"Build Silver {kind} từ Bronze")
+    parser.add_argument("months", nargs="*", metavar="YYYY-MM", help="Mặc định tự tìm tháng trong Bronze")
+    parser.add_argument("--force", action="store_true", help="Build lại cả tháng đã có Silver")
+    args = parser.parse_args()
+    build(args.months or None, force=args.force)
 
 
 def to_int(v, default=0):

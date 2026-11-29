@@ -1,4 +1,4 @@
-"""Backfill 12 tháng bằng downloader, Bronze và Silver hiện có."""
+"""Bổ sung các tháng Arctic Shift còn thiếu, giữ toàn bộ lịch sử Bronze/Silver."""
 
 import argparse
 from pathlib import Path
@@ -6,15 +6,28 @@ import re
 import shutil
 
 
-def year_months(end_month):
-    if not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", end_month):
-        raise ValueError("Tháng kết thúc phải có dạng YYYY-MM")
-    year, month = map(int, end_month.split("-"))
-    end = year * 12 + month - 1
-    return tuple(f"{index // 12:04d}-{index % 12 + 1:02d}" for index in range(end - 11, end + 1))
+def silver_inventory():
+    """Đọc cả tháng chưa đủ ba file để lần sau tiếp tục được sau lỗi giữa chừng."""
+    from scripts.silver.common import BUCKET, SILVER_PREFIX, s3
+
+    inventory = {}
+    for kind in ("posts", "comments", "bot_users"):
+        prefix = f"{SILVER_PREFIX}/{kind}/data/"
+        pattern = re.compile(re.escape(prefix + kind + "_") + r"([0-9]{4}-(?:0[1-9]|1[0-2]))\.parquet$")
+        pages = s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET, Prefix=prefix)
+        for page in pages:
+            for obj in page.get("Contents", []):
+                match = pattern.fullmatch(obj["Key"])
+                if match is None:
+                    if obj["Key"].endswith(".parquet"):
+                        raise RuntimeError(f"Silver có tên file không hợp lệ: {obj['Key']}")
+                    continue
+                assert obj["Size"] > 0, f"Silver có file rỗng: {obj['Key']}"
+                inventory.setdefault(match.group(1), set()).add(kind)
+    return dict(sorted(inventory.items()))
 
 
-def _prepare_month(month, work_dir):
+def _prepare_month(month, work_dir, catalog):
     from scripts.data_source import download, split_botflags
 
     local = work_dir / month
@@ -34,8 +47,8 @@ def _prepare_month(month, work_dir):
             assert shutil.which("aria2c") and shutil.which("zstd"), "Thiếu aria2c hoặc zstd"
             if code == "RS":
                 assert download.get_ripgrep_path(), "Thiếu ripgrep"
-            torrent = download.download_torrent(month)
-            assert torrent is not None, f"Thiếu torrent {month} trong monthnote"
+            torrent = download.download_torrent(month, catalog)
+            assert torrent is not None, f"Thiếu torrent {month} trong catalog live"
             # DATA_DIR riêng theo kind, file aria2 tạo cho kind còn lại chỉ là file phụ.
             download.download_specific(torrent, month, {code}, remove_unselected=True)
             assert raw.is_file(), f"Thiếu dump {raw}"
@@ -55,7 +68,7 @@ def _prepare_month(month, work_dir):
     return split_dir
 
 
-def _backfill_month(month, work_dir):
+def _backfill_month(month, work_dir, catalog):
     from scripts.bronze import ingest2bronze
     from scripts.silver import build_bot_users, build_comments, build_posts
     from scripts.silver.common import BRONZE_PREFIX, BUCKET, SILVER_PREFIX, _head
@@ -82,23 +95,11 @@ def _backfill_month(month, work_dir):
         f"{month}: Bronze có file rỗng"
     )
     if any(meta is None for meta in heads.values()):
-        split_dir = _prepare_month(month, work_dir)
+        split_dir = _prepare_month(month, work_dir, catalog)
         output = f"s3://{BUCKET}/{ingest2bronze.BRONZE_PREFIX}"
         assert {path.name for path in split_dir.glob("*.jsonl")} == bronze.keys(), (
             f"{month}: file split lệch danh sách đầu vào Bronze"
         )
-        if any(meta is not None for meta in heads.values()):
-            manifest = ingest2bronze._load_remote_manifest(output)
-            for name, meta in heads.items():
-                if meta is None:
-                    continue
-                entry = manifest.get(name, {})
-                local = split_dir / name
-                assert (entry.get("dest") == f"s3://{BUCKET}/{bronze[name]}"
-                        and entry.get("bytes") == meta["ContentLength"] == local.stat().st_size
-                        and entry.get("sha256") == ingest2bronze._sha256_of_file(local)), (
-                    f"{month}: không xác nhận được {name} có sẵn trên Bronze; dừng để giữ object cũ"
-                )
         result = ingest2bronze.main(local_dir=split_dir, output_dir=output)
         assert not result["n_failed"] and not result["unparsed"], f"{month}: Bronze chưa hoàn tất"
     for key in bronze.values():
@@ -112,28 +113,41 @@ def _backfill_month(month, work_dir):
     print(f"{month}: đủ 3 file Silver")
 
 
-def assert_silver_window(months):
-    from scripts.gold.common import silver_keys
+def main(argv=None):
+    from scripts.data_source.download import DEFAULT_START_MONTH, available_months, discover_torrents
 
-    for kind in ("posts", "comments", "bot_users"):
-        actual = tuple(Path(key).name for key in silver_keys(kind))
-        expected = tuple(f"{kind}_{month}.parquet" for month in months)
-        assert actual == expected, f"Silver {kind} lệch cửa sổ {months[0]} đến {months[-1]}: {actual}"
-
-
-def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--end-month", default="2026-08")
-    parser.add_argument("--month", help="Chỉ backfill một tháng trong cửa sổ để kiểm tra")
+    parser.add_argument("--end-month", help="Chốt tháng cuối; mặc định đến release liên tục mới nhất")
+    parser.add_argument("--month", help="Chỉ bổ sung một tháng đã phát hành để kiểm tra")
     parser.add_argument("--work-dir", required=True, type=Path, help="Thư mục riêng để tải và lọc dump")
-    args = parser.parse_args()
-    months = year_months(args.end_month)
+    args = parser.parse_args(argv)
+    catalog = discover_torrents()
+    inventory = silver_inventory()
+    start = min(inventory) if inventory else DEFAULT_START_MONTH
+    complete = {month for month, kinds in inventory.items() if len(kinds) == 3}
+    if args.end_month and inventory and args.end_month < max(inventory):
+        parser.error("--end-month không được cắt bỏ tháng Silver đang có")
+    try:
+        months = available_months(catalog, start, args.end_month, complete)
+    except ValueError as error:
+        parser.error(str(error))
+    if not months:
+        raise RuntimeError(f"Chưa có release đủ RS + RC từ {start}")
+    if inventory and max(inventory) > months[-1]:
+        raise RuntimeError("Silver có khoảng trống chưa được catalog xác nhận; không bỏ lịch sử")
     if args.month and args.month not in months:
-        parser.error(f"--month phải nằm trong {months[0]} đến {months[-1]}")
-    for month in (args.month,) if args.month else months:
-        _backfill_month(month, args.work_dir.resolve())
+        parser.error(f"--month phải nằm trong {months[0]} đến {months[-1]} đã phát hành liên tục")
+    pending = [month for month in ((args.month,) if args.month else months) if month not in complete]
+    print(f"Catalog live: đến {max(catalog)}; lịch sử: {months[0]} đến {months[-1]}")
+    for month in pending:
+        _backfill_month(month, args.work_dir.resolve(), catalog)
+    if not pending:
+        print("Không có tháng thiếu cần bổ sung.")
     if args.month is None:
-        assert_silver_window(months)
+        from scripts.gold.common import silver_months
+
+        actual = tuple(silver_months(end_month=months[-1]))
+        assert actual == months, "Silver sau backfill lệch danh sách tháng đã chọn"
         print(f"Silver đủ {len(months)} tháng, từ {months[0]} đến {months[-1]}")
 
 

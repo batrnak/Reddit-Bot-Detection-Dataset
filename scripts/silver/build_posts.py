@@ -4,8 +4,8 @@ Build silver → posts.parquet.
 
 Tự động:
   - Scan bronze S3 tìm tháng có posts/normal.jsonl
-  - Skip tháng đã build silver (so mtime)
-  - Chỉ build tháng mới hoặc tháng có bronze mới hơn
+  - Skip tháng đã build silver; chỉ ghi lại khi có --force
+  - Tự tìm tháng mới từ bronze
   - Chuẩn hoá author_name về lowercase (Reddit username case-insensitive)
   - Giữ stats thay vì full DataFrame → giảm RAM
 
@@ -15,14 +15,13 @@ Chạy:
   python -m scripts.silver.build_posts --force        # rebuild hết
 """
 
-import sys
 import pandas as pd
 
 from scripts.silver.common import (
     BronzeReadError,
     SILVER_PREFIX,
-    discover_bronze_months,
     months_needing_build,
+    run_builder_cli,
     read_bronze_jsonl,
     schema_of,
     upload_parquet,
@@ -104,29 +103,11 @@ def main(months: list | None = None, force: bool = False):
     print("Build Silver → posts")
     print("=" * 60)
 
-    if months:
-        months_to_build = months
-        print(f"Chỉ định: {len(months_to_build)} tháng → {months_to_build}\n")
-    else:
-        print("Scanning bronze S3...")
-        all_months = discover_bronze_months()
-        if not all_months:
-            raise RuntimeError("Không tìm thấy tháng nào trong bronze.")
-
-        if force:
-            months_to_build = all_months
-            print(f"  → {len(all_months)} tháng: {all_months} (--force)\n")
-        else:
-            months_to_build = months_needing_build("posts")
-            skipped = sorted(set(all_months) - set(months_to_build))
-            print(f"  → {len(all_months)} tháng trong bronze: {all_months}")
-            if skipped:
-                print(f"  → Skip {len(skipped)} tháng đã build: {skipped}")
-            if months_to_build:
-                print(f"  → Build {len(months_to_build)} tháng: {months_to_build}\n")
-            else:
-                print(f"  → Không có tháng mới cần build.\n")
-                return
+    months_to_build = months_needing_build("posts", months, force=force)
+    if not months_to_build:
+        print("Không có tháng mới cần build; giữ nguyên Silver đã có.")
+        return
+    print(f"Build {len(months_to_build)} tháng: {months_to_build}; force={force}\n")
 
     # ---- Build từng tháng — giữ stats thay vì DataFrame ----
     stats = {}
@@ -136,8 +117,9 @@ def main(months: list | None = None, force: bool = False):
         print(f"\n=== {month} ===")
         try:
             s = build_posts_month(month)
-            if s is not None:
-                stats[month] = s
+            if s is None:
+                raise BronzeReadError(f"posts {month}: không tạo được dữ liệu Silver")
+            stats[month] = s
         except BronzeReadError as e:
             print(f"  ❌ {month}: {e}")
             failed.append(month)
@@ -166,7 +148,4 @@ def main(months: list | None = None, force: bool = False):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    force = "--force" in args
-    months = [a for a in args if not a.startswith("--")] or None
-    main(months, force=force)
+    run_builder_cli("posts", main)

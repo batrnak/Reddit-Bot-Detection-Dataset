@@ -18,7 +18,6 @@ Chạy:
   python -m scripts.silver.build_comments --force        # rebuild hết
 """
 
-import sys
 import tempfile
 from pathlib import Path
 
@@ -32,8 +31,8 @@ from scripts.silver.common import (
     s3,
     BronzeReadError,
     SILVER_PREFIX,
-    discover_bronze_months,
     months_needing_build,
+    run_builder_cli,
     read_bronze_jsonl,
     write_metadata,
     _to_ts,
@@ -159,29 +158,11 @@ def main(months: list | None = None, force: bool = False):
     print("Build Silver → comments")
     print("=" * 60)
 
-    if months:
-        months_to_build = months
-        print(f"Chỉ định: {len(months_to_build)} tháng → {months_to_build}\n")
-    else:
-        print("Scanning bronze S3...")
-        all_months = discover_bronze_months()
-        if not all_months:
-            raise RuntimeError("Không tìm thấy tháng nào trong bronze.")
-
-        if force:
-            months_to_build = all_months
-            print(f"  → {len(all_months)} tháng: {all_months} (--force)\n")
-        else:
-            months_to_build = months_needing_build("comments")
-            skipped = sorted(set(all_months) - set(months_to_build))
-            print(f"  → {len(all_months)} tháng trong bronze: {all_months}")
-            if skipped:
-                print(f"  → Skip {len(skipped)} tháng đã build: {skipped}")
-            if months_to_build:
-                print(f"  → Build {len(months_to_build)} tháng: {months_to_build}\n")
-            else:
-                print(f"  → Không có tháng mới cần build.\n")
-                return
+    months_to_build = months_needing_build("comments", months, force=force)
+    if not months_to_build:
+        print("Không có tháng mới cần build; giữ nguyên Silver đã có.")
+        return
+    print(f"Build {len(months_to_build)} tháng: {months_to_build}; force={force}\n")
 
     # ---- Build từng tháng — giữ stats thay vì DataFrame ----
     stats = {}
@@ -191,8 +172,9 @@ def main(months: list | None = None, force: bool = False):
         print(f"\n=== {month} ===")
         try:
             s = build_comments_month(month)
-            if s is not None:
-                stats[month] = s
+            if s is None:
+                raise BronzeReadError(f"comments {month}: không tạo được dữ liệu Silver")
+            stats[month] = s
         except BronzeReadError as e:
             print(f"  ❌ {month}: {e}")
             failed.append(month)
@@ -221,7 +203,4 @@ def main(months: list | None = None, force: bool = False):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    force = "--force" in args
-    months = [a for a in args if not a.startswith("--")] or None
-    main(months, force=force)
+    run_builder_cli("comments", main)

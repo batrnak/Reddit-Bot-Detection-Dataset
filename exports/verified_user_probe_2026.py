@@ -19,7 +19,6 @@ from scripts.gold.common import (
     iter_silver,
     read_flags,
     read_gold,
-    silver_keys,
 )
 
 
@@ -243,22 +242,21 @@ def fetch_source(api, source, activity, *, sources=SOURCES, verify=None, out=OUT
 def read_activity(months=MONTHS):
     bounds = month_bounds(months)
     month_bounds_by_name = dict(zip(months, zip(bounds, bounds[1:])))
-    parts = []
+    activity = pl.DataFrame(schema={'author_name': pl.String, 'n_events': pl.Int64})
     observed_subreddits = set()
     for kind in ('posts', 'comments'):
-        assert [Path(key).stem[-7:] for key in silver_keys(kind)] == list(months)
-        for key, frame in iter_silver(kind, ['author_name', 'subreddit', 'created_utc']):
+        for key, frame in iter_silver(kind, ['author_name', 'subreddit', 'created_utc'], months=months):
             observed_subreddits.update(frame['subreddit'].drop_nulls().str.to_lowercase().unique())
             low, high = frame.select(pl.col('created_utc').min().alias('lo'),
                                      pl.col('created_utc').max().alias('hi')).row(0)
             start, end = month_bounds_by_name[Path(key).stem[-7:]]
             assert start <= low.timestamp() <= high.timestamp() < end, key
-            parts.append(frame.filter(
+            monthly = frame.filter(
                 pl.col('author_name').is_not_null() & ~pl.col('author_name').is_in(SKIP_AUTHORS)
-            ).group_by('author_name').agg(pl.len().alias('n_events')))
+            ).group_by('author_name').agg(pl.len().cast(pl.Int64).alias('n_events'))
+            activity = pl.concat([activity, monthly]).group_by('author_name').agg(pl.col('n_events').sum())
             print(f'Đã đếm events trong {Path(key).name}', flush=True)
     assert observed_subreddits == SUBREDDITS, sorted(observed_subreddits ^ SUBREDDITS)
-    activity = pl.concat(parts).group_by('author_name').agg(pl.col('n_events').sum())
     users = read_gold('users', ['user_id', 'n_events', 'split'])
     checked = activity.join(users, left_on='author_name', right_on='user_id', how='left')
     assert checked.filter(pl.col('split').is_null() | (pl.col('n_events') != pl.col('n_events_right'))).is_empty()

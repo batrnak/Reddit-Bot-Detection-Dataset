@@ -74,8 +74,8 @@ Ngoài ba split trên, dự án giữ riêng **BotBouncer B** để đánh giá 
 
 ![Sequence diagram từ tải dump Arctic Shift, xử lý trên S3, đến gán nhãn và xuất hai file dataset](docs/pipeline.svg)
 
-1. **Bronze và Silver.** Tải bản lưu Reddit theo tháng từ Arctic Shift. Lọc 15 subreddit, tách dữ liệu cờ bot và lưu trên S3. Silver chuẩn hóa thành ba nhóm Parquet `posts`, `comments` và `bot_users`. [Danh sách dump Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift/blob/master/download_links.md)
-2. **Gold.** Tạo bảng `gold.users` từ hoạt động trong Silver để đếm số sự kiện và lưu split của mỗi tài khoản.
+1. **Bronze và Silver.** Đọc danh sách release Arctic Shift để tìm tháng có đủ dump posts và comments. Xử lý tháng còn thiếu, lọc 15 subreddit và lưu dữ liệu cờ bot riêng trên S3. Silver chuẩn hóa thành ba nhóm Parquet `posts`, `comments` và `bot_users`. [Arctic Shift Releases](https://github.com/ArthurHeitmann/arctic_shift/releases)
+2. **Gold.** Tạo lại `gold.users` từ toàn bộ lịch sử Silver để cập nhật số sự kiện và giữ `node_idx` cùng split của tài khoản cũ.
 3. **Export.** Ghép lịch sử hoạt động với các nguồn nhãn, áp dụng cutoff và kiểm tra hai file trước khi xuất ra máy chạy.
 
 ## Tạo lại dataset
@@ -87,13 +87,13 @@ python -m pip install -r requirements.txt
 $env:PYTHONIOENCODING = "utf-8"
 ```
 
-1. **Tải và xử lý theo tháng.** Lệnh bỏ qua tháng đã có đủ ba file Silver trên S3. Có thể thêm `--month YYYY-MM` để thử riêng một tháng. Nếu download bị gián đoạn, chạy lại với cùng `--work-dir` để dùng lại file đã tải. Chọn ổ có đủ chỗ chứa dump đang tải và JSONL đã lọc.
+1. **Tải và xử lý tháng còn thiếu.** Mỗi lần chạy, lệnh truy vấn catalog release chính thức của Arctic Shift, bổ sung theo thứ tự tháng đến release đầy đủ liên tục mới nhất và bỏ qua các tháng đã có đủ ba file Silver trên S3. Nếu S3 chưa có Silver, lịch sử bắt đầu từ `2025-09`. Có thể thêm `--month YYYY-MM` để xử lý một tháng cụ thể hoặc `--end-month YYYY-MM` để chốt tháng cuối của lượt backfill. Khi download gián đoạn, chạy lại với cùng `--work-dir` để resume. Dump nén được dọn sau khi lọc xong. Cần tính chỗ trống cho các JSONL trung gian còn lưu ở `--work-dir`.
 
    ```powershell
-   python -u -m scripts.data_source.backfill_year --end-month 2026-08 --work-dir C:\arctic_year_test
+   python -u -m scripts.data_source.backfill_year --work-dir C:\arctic_year_test
    ```
 
-2. **Tạo bảng tài khoản** sau khi Silver đủ đúng 12 tháng trong cửa sổ trên.
+2. **Tạo lại bảng tài khoản** sau khi toàn bộ tháng Silver đã đầy đủ và liên tục. Khi backfill báo không có tháng thiếu, vẫn có thể chạy bước này nếu cần tiếp tục một lượt xử lý đã dừng sau bước Silver.
 
    ```powershell
    python -m scripts.gold.build_users
@@ -102,10 +102,14 @@ $env:PYTHONIOENCODING = "utf-8"
 3. **Xuất bộ dataset có nhãn.**
 
    ```powershell
-   python -m scripts.gold.export_verified_year --end-month 2026-08
+   python -m scripts.gold.export_verified_year
    ```
 
-Lần export mới mặc định ghi bản BotSim-24 vào `exports/dataset_verified_2025-09_2026-08_v2/`, bản đầy đủ vào thư mục `full/` bên trong version đó, và báo cáo BotSim-24 tại `exports/dataset_verified_2025-09_2026-08_v2_evidence/report.json`. Hai bản dùng cùng selection và cutoff từ một lượt đọc Silver ở bước xuất activity. Dùng `--destination` để chọn một version khác.
+Gold và export tự đọc tháng Silver mới nhất. Để cố định một lượt chạy cho pipeline sau này, truyền cùng `--end-month YYYY-MM` cho cả ba lệnh và chạy tuần tự. Gold và export yêu cầu giá trị đó khớp tháng Silver mới nhất.
+
+`python -m scripts.data_source.download` cũng tự đọc catalog và tải, lọc ra file local. Dùng `backfill_year` khi muốn kiểm tra các tháng trên S3 và tiếp tục đến Silver.
+
+Mỗi lần xuất ghi bản BotSim-24 vào `exports/dataset_verified_<tháng đầu>_<tháng cuối>_v2/`, bản đầy đủ vào `full/` trong cùng version và báo cáo BotSim-24 tại thư mục `_evidence/` cùng tên version. Hai bản dùng cùng selection và cutoff. Một version mặc định đã hoàn chỉnh được kiểm tra rồi bỏ qua khi chạy lại. Dùng `--destination` để tạo version ở đường dẫn mới.
 
 ## Mã nguồn
 

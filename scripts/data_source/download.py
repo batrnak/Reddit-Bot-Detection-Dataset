@@ -1,6 +1,6 @@
 # scripts/ingest/crawl_flags.py
 """
-Tải + filter Arctic Shift dumps theo tháng, mặc định 2025-09 đến 2026-08.
+Tải + filter Arctic Shift dumps theo catalog release chính thức hiện tại.
 
 Fix history (đã áp dụng):
   #1  .strict marker cho posts → không skip nhầm file cũ do rg tạo
@@ -46,11 +46,8 @@ _SUB_BYTES_RE = re.compile(
     re.IGNORECASE,
 )
 
-MONTHS = (
-    "2025-09", "2025-10", "2025-11", "2025-12",
-    "2026-01", "2026-02", "2026-03", "2026-04",
-    "2026-05", "2026-06", "2026-07", "2026-08",
-)
+DEFAULT_START_MONTH = "2025-09"
+RELEASES_URL = "https://api.github.com/repos/ArthurHeitmann/arctic_shift/releases"
 
 
 def _torrent_hashes():
@@ -64,7 +61,6 @@ def _torrent_hashes():
     raise RuntimeError(f"Thiếu TORRENT_INFOHASH trong {note}")
 
 
-TORRENT_INFOHASH = _torrent_hashes()
 ACADEMIC_TORRENT_URL = "https://academictorrents.com/download/{infohash}.torrent"
 
 VERIFY_TIMEOUT     = 3600
@@ -82,6 +78,74 @@ CORRUPTION_MARKERS = (
 
 
 # ================== HELPER ==================
+def month_range(start_month: str, end_month: str) -> tuple[str, ...]:
+    """Danh sách tháng liên tục, gồm cả hai đầu."""
+    for month in (start_month, end_month):
+        if not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", month):
+            raise ValueError(f"Tháng phải có dạng YYYY-MM: {month}")
+    start_y, start_m = map(int, start_month.split("-"))
+    end_y, end_m = map(int, end_month.split("-"))
+    start, end = start_y * 12 + start_m - 1, end_y * 12 + end_m - 1
+    if start > end:
+        raise ValueError("Tháng bắt đầu phải đứng trước hoặc bằng tháng kết thúc")
+    return tuple(f"{index // 12:04d}-{index % 12 + 1:02d}" for index in range(start, end + 1))
+
+
+def discover_torrents() -> dict[str, str]:
+    """Luôn đọc live; chỉ nhận release công khai có đủ RS và RC cùng tháng."""
+    catalog = {}
+    page = 1
+    while True:
+        response = requests.get(RELEASES_URL, params={"per_page": 100, "page": page}, timeout=60)
+        response.raise_for_status()
+        releases = response.json()
+        if not isinstance(releases, list):
+            raise RuntimeError("Catalog Arctic Shift không có dạng danh sách release")
+        for release in releases:
+            if release.get("draft") or release.get("prerelease"):
+                continue
+            tag = re.fullmatch(r"([0-9]{4})[_-](0[1-9]|1[0-2])", release.get("tag_name", ""))
+            if tag is None:
+                continue
+            month = "-".join(tag.groups())
+            body = release.get("body") or ""
+            kinds = set(re.findall(rf"\b(RS|RC)_{re.escape(month)}\.zst\b", body))
+            if kinds != {"RS", "RC"}:
+                continue
+            hashes = set(re.findall(r"https://academictorrents\.com/details/([0-9a-fA-F]{40})\b", body))
+            if len(hashes) > 1:
+                raise RuntimeError(f"Release {month} có nhiều torrent; không tự chọn")
+            if hashes:
+                infohash = hashes.pop().lower()
+            else:
+                # monthnote chỉ bổ sung link lịch sử sau khi live xác nhận đủ RS + RC.
+                infohash = _torrent_hashes().get(month, "")
+                if not re.fullmatch(r"[0-9a-fA-F]{40}", infohash):
+                    continue
+            if month in catalog and catalog[month] != infohash:
+                raise RuntimeError(f"Catalog có torrent xung đột cho {month}")
+            catalog[month] = infohash
+        if not response.links.get("next"):
+            break
+        page += 1
+    if not catalog:
+        raise RuntimeError("Catalog Arctic Shift chưa có release đủ RS + RC và torrent")
+    return dict(sorted(catalog.items()))
+
+
+def available_months(catalog, start_month, end_month=None, existing=()):
+    """Giữ lịch sử cũ và nối đến tháng liên tục cuối đã phát hành đủ cặp."""
+    available = set(catalog) | set(existing)
+    end = end_month or max(available)
+    months = month_range(start_month, end)
+    for index, month in enumerate(months):
+        if month not in available:
+            if end_month is not None:
+                raise ValueError(f"Tháng {month} chưa có đủ RS + RC trong catalog")
+            return months[:index]
+    return months
+
+
 def zst_path(month: str, kind: str) -> Path:
     """kind: 'RS' (submissions) | 'RC' (comments)."""
     sub = "submissions" if kind == "RS" else "comments"
@@ -162,14 +226,15 @@ def verify_zst(path: Path) -> str:
 
 
 # ================== TẢI ==================
-def download_torrent(month: str) -> Path | None:
-    infohash = TORRENT_INFOHASH.get(month)
+def download_torrent(month: str, catalog: dict[str, str]) -> Path | None:
+    infohash = catalog.get(month)
     if not infohash or len(infohash) != 40:
         print(f"  ❌ Info-hash {month} không hợp lệ.")
         return None
 
     TORRENT_DIR.mkdir(parents=True, exist_ok=True)
-    dest = TORRENT_DIR / f"{month}.torrent"
+    # Hash trong tên cache tránh dùng torrent cũ khi upstream thay link.
+    dest = TORRENT_DIR / f"{month}_{infohash}.torrent"
     if dest.exists():
         print(f"  → Đã có {dest.name}")
         return dest
@@ -178,7 +243,9 @@ def download_torrent(month: str) -> Path | None:
     print(f"  → Tải torrent: {url}")
     r = requests.get(url, timeout=60)
     r.raise_for_status()
-    dest.write_bytes(r.content)
+    temporary = dest.with_suffix(".torrent.tmp")
+    temporary.write_bytes(r.content)
+    temporary.replace(dest)
     return dest
 
 
@@ -463,11 +530,10 @@ def delete_corrupt_zst(zst: Path):
 
 
 # ================== MAIN ==================
-def main(months=MONTHS):
+def main(start_month=DEFAULT_START_MONTH, end_month=None):
+    catalog = discover_torrents()
+    months = available_months(catalog, start_month, end_month)
     assert months, "Không có tháng để tải"
-    assert all(re.fullmatch(r"[0-9a-fA-F]{40}", TORRENT_INFOHASH.get(month, "")) for month in months), (
-        "Có tháng thiếu torrent info-hash hợp lệ trong monthnote"
-    )
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     FILTERED_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -491,7 +557,7 @@ def main(months=MONTHS):
             if code == "RS":
                 assert get_ripgrep_path(), "Thiếu ripgrep"
                 marker.unlink(missing_ok=True)
-            torrent = download_torrent(month)
+            torrent = download_torrent(month, catalog)
             assert torrent is not None, f"Thiếu torrent {month}"
             download_specific(torrent, month, {code})
             raw = zst_path(month, code)
@@ -516,9 +582,9 @@ def main(months=MONTHS):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[1])
-    parser.add_argument("--start-month", choices=MONTHS, default=MONTHS[0])
-    parser.add_argument("--end-month", choices=MONTHS, default=MONTHS[-1])
+    parser.add_argument("--start-month", default=DEFAULT_START_MONTH)
+    parser.add_argument("--end-month", help="Chốt tháng cuối; mặc định đến release liên tục mới nhất")
     args = parser.parse_args()
-    if args.start_month > args.end_month:
+    if args.end_month and args.start_month > args.end_month:
         parser.error("--start-month phải đứng trước hoặc bằng --end-month")
-    main(tuple(month for month in MONTHS if args.start_month <= month <= args.end_month))
+    main(args.start_month, args.end_month)

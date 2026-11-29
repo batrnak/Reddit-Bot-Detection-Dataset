@@ -8,7 +8,9 @@ Lý do: comment trong 3 sub bot-flag là comment của người nói về bot,
 không phải comment của bot → vô dụng cho label.
 """
 
+import argparse
 import json
+import re
 from pathlib import Path
 
 LABEL_SUBS = ["BotBouncer"]
@@ -119,10 +121,24 @@ def split_comments_normal(src: Path, dst_normal: Path):
     print(f"    ✅ normal={n_normal:,}, dropped(bot)={n_dropped_bot:,}, parse_err={parse_err:,}")
 
 
-if __name__ == "__main__":
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--month", help="Chỉ tách tháng YYYY-MM được chọn")
+    args = parser.parse_args(argv)
+    if args.month and not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", args.month):
+        parser.error("--month phải có dạng YYYY-MM")
+    sources = {}
+    for path in FILTERED_DIR.glob("*.jsonl"):
+        match = re.fullmatch(r"(posts|comments)_([0-9]{4}-(?:0[1-9]|1[0-2]))\.jsonl", path.name)
+        if match:
+            sources.setdefault(match.group(2), set()).add(match.group(1))
+    months = (args.month,) if args.month else tuple(sorted(sources))
+    for month in months:
+        if sources.get(month) != {"posts", "comments"}:
+            raise RuntimeError(f"{month}: thiếu cặp posts/comments JSONL đã lọc")
     SPLIT_DIR.mkdir(parents=True, exist_ok=True)
 
-    for month in ["2026-06", "2026-07", "2026-08"]:
+    for month in months:
         print(f"\n===== {month} =====")
 
         # Posts: tách bot + normal
@@ -147,3 +163,7 @@ if __name__ == "__main__":
             print(f"  ⏭️  {src_c.name} chưa có.")
 
     print("\n✅ Xong.")
+
+
+if __name__ == "__main__":
+    main()
