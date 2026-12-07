@@ -1,0 +1,99 @@
+{
+  "months": [
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+  ],
+  "min_events": 4,
+  "salt_split": "split_v1",
+  "salt_flag": "flag_v1",
+  "verified_by_source": {
+    "AskDocs": 168,
+    "science": 318,
+    "selfie": 21,
+    "ProtectAndServe": 108,
+    "AskLE": 27,
+    "Ask_Lawyers": 65,
+    "AskALawyer": 0,
+    "Lawyertalk": 12,
+    "AskVet": 5,
+    "FamilyMedicine": 7,
+    "medical_advice": 17,
+    "chess": 3,
+    "indiehackers": 0,
+    "web3": 0,
+    "BlockchainStartups": 0,
+    "artcommissions": 0,
+    "hireanartist": 0,
+    "JustMyFace": 3
+  },
+  "verified_with_flag_excluded": 7,
+  "verified_with_positive_flag_excluded": 3,
+  "version": "v2",
+  "labels": {
+    "0": "BotBouncer half A hoặc B có cờ banned, không organic/service, đủ activity trước flagged_at và có thông báo Reddit ban",
+    "1": "Verified author flair, đủ events trong 15 subs, không có trong bot_users"
+  },
+  "counts_by_label": {
+    "Bot": 1240,
+    "User": 704
+  },
+  "counts_by_split": {
+    "Bot": {
+      "train": 885,
+      "val": 187,
+      "test": 168
+    },
+    "User": {
+      "train": 520,
+      "val": 88,
+      "test": 96
+    }
+  },
+  "activity_count": 58537,
+  "activity_counts": {
+    "posts": 1459,
+    "comment_1": 16832,
+    "comment_2": 40246
+  },
+  "activity_counts_by_label": {
+    "Bot": {
+      "comment_1": 7748,
+      "comment_2": 8031,
+      "posts": 712
+    },
+    "User": {
+      "comment_1": 9084,
+      "comment_2": 32215,
+      "posts": 747
+    }
+  },
+  "bot_profile_audit_date": "2026-12-07",
+  "bot_profile_audit_counts_by_half": {
+    "A": {
+      "reddit_ban_banner": 615,
+      "profile_open_no_ban_banner": 620,
+      "reddit_deleted_message": 139
+    },
+    "B": {
+      "profile_open_no_ban_banner": 647,
+      "reddit_ban_banner": 625,
+      "reddit_deleted_message": 133
+    }
+  },
+  "bot_profile_audit_counts": {
+    "reddit_ban_banner": 1240,
+    "profile_open_no_ban_banner": 1267,
+    "reddit_deleted_message": 272
+  },
+  "limit": "Thông báo Reddit ban bổ sung bằng chứng cho nhãn BotBouncer tại ngày kiểm tra. Lý do ban, loại automation và độ chính xác của nhãn chưa được đo. 625 tài khoản half B vào dataset đã rời vai trò tập đánh giá riêng. Nhãn User giữ theo v1, gồm hai trường hợp chỉ có bằng chứng flair Non-LEO hoặc Non LEO. Users.csv ghi label và split trực tiếp. JSON giữ các trường activity trong Silver, timestamp UTC đến microsecond. level và levels là null khi thiếu chuỗi parent."
+}

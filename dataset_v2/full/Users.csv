@@ -1,0 +1,1945 @@
+user_id,name,description,submission_num,comment_num,character_setting,comment_num_1,comment_num_2,subreddit,label,split
+-agentmichaelscarn,-agentmichaelscarn,,0,9,,1,8,"['news', 'worldnews']",1,train
+-mystica-,-mystica-,,22,14,,0,14,"['news', 'politics', 'worldnews']",1,train
+0psec_user,0psec_user,,0,19,,0,19,"['news', 'politics', 'worldnews']",1,val
+2-travel-is-2-live,2-travel-is-2-live,,1,300,,176,124,"['news', 'politics', 'worldnews']",1,train
+2bluezebras,2bluezebras,,0,24,,1,23,"['UpliftingNews', 'worldnews']",1,train
+2hdfloppydisk,2hdfloppydisk,,2,3626,,1682,1944,"['news', 'politics', 'worldnews']",1,train
+5_yr_lurker,5_yr_lurker,,0,17,,3,14,"['news', 'politics', 'worldnews']",1,train
+5lack5,5lack5,,0,13,,0,13,"['news', 'politics', 'worldnews']",1,val
+64-17-5,64-17-5,,0,79,,35,44,"['UkrainianConflict', 'europe', 'geopolitics', 'news', 'ukraine']",1,train
+7leagueboots,7leagueboots,,0,71,,16,55,"['europe', 'news', 'worldnews']",1,test
+9bpm9,9bpm9,,0,246,,1,245,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+__under_score__,__under_score__,,0,15,,0,15,"['Israel', 'geopolitics', 'worldnews']",1,train
+_felonius,_felonius,,0,293,,4,289,"['news', 'northkorea', 'politics']",1,train
+_romula_,_romula_,,0,59,,3,56,['news'],1,train
+_ross-,_ross-,,0,97,,22,75,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+a_stony_shore,a_stony_shore,,0,17,,6,11,"['UkrainianConflict', 'news', 'politics', 'ukraine', 'worldnews']",1,test
+abrown2003,abrown2003,,0,14,,13,1,"['news', 'politics']",1,train
+acanwontattitude,acanwontattitude,,0,4,,1,3,"['news', 'northkorea']",1,train
+accrama,accrama,,0,7,,7,0,['politics'],1,train
+acepats,acepats,,0,8,,0,8,"['news', 'politics']",1,train
+adinner0fonions,adinner0fonions,,0,12,,0,12,"['news', 'politics']",1,train
+adnan7631,adnan7631,,0,5,,0,5,['news'],1,train
+aedemhonoris,aedemhonoris,,0,17,,1,16,"['news', 'politics', 'worldnews']",1,train
+aeidios,aeidios,,0,10,,2,8,['news'],1,train
+aerosolhubris,aerosolhubris,,0,8,,0,8,"['UpliftingNews', 'news', 'politics']",1,train
+afrodisiacs,afrodisiacs,,0,10,,0,10,"['UpliftingNews', 'news', 'politics']",1,val
+againstmedicaladvice,againstmedicaladvice,,0,29,,4,25,"['politics', 'worldnews']",1,train
+aggasalk,aggasalk,,0,18,,7,11,"['news', 'politics', 'worldnews']",1,train
+al_po_throwaway,al_po_throwaway,,0,12,,0,12,"['UkrainianConflict', 'worldnews']",1,train
+alwayssunnyinarizona,alwayssunnyinarizona,,2,613,,94,519,"['news', 'worldnews']",1,train
+ameren,ameren,,0,63,,4,59,"['UpliftingNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",1,train
+amf2446,amf2446,,0,5,,2,3,['news'],1,train
+amgw402,amgw402,,0,56,,10,46,"['news', 'politics', 'worldnews']",1,test
+amount_existing,amount_existing,,0,4,,2,2,['news'],1,test
+ananvil,ananvil,,0,26,,16,10,"['news', 'politics', 'worldnews']",1,train
+andreasmiles23,andreasmiles23,,0,58,,8,50,"['Palestine', 'news', 'politics', 'worldnews']",1,train
+andromeda321,andromeda321,,0,86,,2,84,"['UpliftingNews', 'europe', 'news', 'worldnews']",1,train
+andythrax,andythrax,,0,5,,1,4,"['Palestine', 'europe']",1,train
+ang444,ang444,,0,20,,0,20,"['news', 'politics']",1,test
+angmarsilar,angmarsilar,,0,114,,72,42,"['news', 'politics', 'worldnews']",1,train
+angryferret,angryferret,,0,67,,17,50,"['europe', 'news', 'ukraine', 'worldnews']",1,train
+annath0901,annath0901,,0,74,,0,74,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+apollo7157,apollo7157,,0,205,,142,63,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,val
+araucaria,araucaria,,0,4,,0,4,['politics'],1,val
+archontes,archontes,,0,7,,1,6,"['news', 'worldnews']",1,val
+artistic-quarter9075,artistic-quarter9075,,0,5,,0,5,['europe'],1,train
+asachemicalengineer,asachemicalengineer,,0,7,,0,7,"['news', 'politics']",1,train
+askantik,askantik,,0,20,,12,8,"['news', 'politics']",1,train
+astroguyfornm,astroguyfornm,,0,11,,1,10,"['UpliftingNews', 'news', 'politics']",1,train
+astromike23,astromike23,,0,4,,0,4,['politics'],1,train
+atk10999,atk10999,,0,4,,1,3,['politics'],1,train
+atticus413,atticus413,,4,17,,7,10,['politics'],1,val
+aurizon,aurizon,,0,5,,4,1,"['UkrainianConflict', 'worldnews']",1,val
+avboden,avboden,,1,59,,17,42,"['news', 'politics', 'worldnews']",1,train
+average650,average650,,0,29,,0,29,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+axel_foley_,axel_foley_,,0,8,,2,6,['politics'],1,train
+aznsk8s87,aznsk8s87,,0,4,,2,2,"['news', 'politics']",1,train
+baachbass,baachbass,,0,5,,0,5,"['news', 'worldnews']",1,val
+baby-zayy,baby-zayy,,0,39,,0,39,"['news', 'worldnews']",1,train
+baggier,baggier,,0,18,,7,11,"['politics', 'worldnews']",1,test
+bananachow,bananachow,,0,19,,1,18,"['news', 'politics']",1,val
+basedaggie19,basedaggie19,,0,6,,1,5,['news'],1,train
+beegeepee,beegeepee,,0,13,,3,10,"['news', 'worldnews']",1,train
+beer_in_an_esky,beer_in_an_esky,,0,8,,0,8,"['UkrainianConflict', 'UpliftingNews', 'worldnews']",1,train
+besottedscot,besottedscot,,0,11,,0,11,"['UpliftingNews', 'politics', 'worldnews']",1,val
+biocidal,biocidal,,0,6,,0,6,"['news', 'politics', 'worldnews']",1,train
+bion93,bion93,,0,5,,0,5,"['Palestine', 'europe']",1,train
+bitt3rsteel,bitt3rsteel,,0,17,,1,16,['europe'],1,test
+blackvipermwg,blackvipermwg,,3,60,,8,52,"['UpliftingNews', 'europe', 'politics', 'worldnews']",1,train
+bnm777,bnm777,,0,22,,5,17,"['europe', 'politics', 'ukraine']",1,train
+bobblefighterman,bobblefighterman,,0,46,,4,42,"['politics', 'worldnews']",1,train
+bobmclightning,bobmclightning,,0,16,,0,16,"['UpliftingNews', 'news', 'worldnews']",1,train
+bocciachoc,bocciachoc,,0,418,,8,410,"['UpliftingNews', 'europe', 'news', 'worldnews']",1,train
+bonyponyride,bonyponyride,,7,466,,145,321,"['europe', 'news', 'politics', 'ukraine', 'worldnews']",1,train
+boring_and_sons,boring_and_sons,,0,272,,10,262,"['UkrainianConflict', 'UpliftingNews', 'geopolitics', 'news', 'politics', 'ukraine']",1,train
+borisroosevelt,borisroosevelt,,0,142,,101,41,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+born_to_pipette,born_to_pipette,,0,68,,3,65,"['UpliftingNews', 'geopolitics', 'news', 'ukraine', 'worldnews']",1,train
+borrachit0,borrachit0,,0,5,,1,4,"['europe', 'news', 'worldnews']",1,train
+bostwickenator,bostwickenator,,0,20,,3,17,['worldnews'],1,train
+boswellington,boswellington,,0,18,,3,15,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+bouboupiste,bouboupiste,,0,29,,0,29,"['europe', 'worldnews']",1,train
+breadsea4509,breadsea4509,,0,4,,3,1,['politics'],1,train
+brentsaotome,brentsaotome,,0,7,,0,7,['politics'],1,train
+brentsg,brentsg,,0,67,,31,36,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+brownbearks,brownbearks,,0,8,,0,8,"['europe', 'news', 'worldnews']",1,test
+brp4106,brp4106,,0,4,,0,4,['UpliftingNews'],1,train
+bruhahah,bruhahah,,0,11,,0,11,"['UpliftingNews', 'news', 'politics']",1,train
+burrdurrmurrdurr,burrdurrmurrdurr,,0,9,,5,4,"['news', 'worldnews']",1,train
+buttseed,buttseed,,0,14,,4,10,"['news', 'politics', 'worldnews']",1,train
+c_wags,c_wags,,0,15,,2,13,"['politics', 'worldnews']",1,train
+cachectic_milieu,cachectic_milieu,,0,4,,0,4,"['news', 'worldnews']",1,test
+cantfindmywallet,cantfindmywallet,,0,31,,2,29,['UpliftingNews'],1,train
+capital_sink6645,capital_sink6645,,0,7,,3,4,"['news', 'worldnews']",1,train
+cardboard_dinosaur,cardboard_dinosaur,,0,40,,0,40,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+carelesspotato,carelesspotato,,0,35,,3,32,"['europe', 'worldnews']",1,train
+cazbot,cazbot,,0,22,,3,19,"['geopolitics', 'news']",1,val
+cbarrick,cbarrick,,0,35,,1,34,"['news', 'politics', 'worldnews']",1,train
+cdqmcp,cdqmcp,,0,6,,0,6,"['news', 'politics', 'worldnews']",1,train
+ceorl_lounge,ceorl_lounge,,0,274,,23,251,"['politics', 'worldnews']",1,train
+cersad,cersad,,1,77,,1,76,"['UpliftingNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",1,train
+cgvet9702,cgvet9702,,0,51,,12,39,['news'],1,train
+chantillylace9,chantillylace9,,0,10,,1,9,"['UpliftingNews', 'news']",1,train
+charityglittering385,charityglittering385,,0,25,,5,20,"['UpliftingNews', 'news', 'politics']",1,train
+charlesforbin,charlesforbin,,0,25,,4,21,"['InternationalNews', 'UkrainianConflict', 'worldnews']",1,train
+chispy,chispy,,0,30,,17,13,"['news', 'politics', 'worldnews']",1,val
+christopher135mps,christopher135mps,,0,33,,3,30,"['UpliftingNews', 'news', 'politics']",1,train
+chronicallyill_dr,chronicallyill_dr,,0,9,,0,9,"['news', 'politics', 'worldnews']",1,train
+citizenpremier,citizenpremier,,1,122,,8,114,"['geopolitics', 'news', 'politics', 'worldnews']",1,train
+cjkay93,cjkay93,,0,271,,21,250,"['UpliftingNews', 'europe', 'news', 'worldnews']",1,train
+ckb614,ckb614,,0,61,,2,59,"['news', 'politics']",1,train
+clarkfable,clarkfable,,0,83,,21,62,"['UpliftingNews', 'europe', 'news', 'politics', 'ukraine']",1,val
+clayeysilt,clayeysilt,,0,36,,1,35,['worldnews'],1,train
+clear_skye_,clear_skye_,,0,11,,9,2,"['europe', 'news', 'ukraine', 'worldnews']",1,train
+cliko,cliko,,0,5,,1,4,"['news', 'worldnews']",1,test
+clt716,clt716,,0,4,,3,1,"['news', 'worldnews']",1,train
+co60,co60,,0,10,,0,10,"['UpliftingNews', 'news']",1,train
+cobradoescanada,cobradoescanada,,0,11,,1,10,"['europe', 'news', 'politics', 'worldnews']",1,test
+codebender,codebender,,0,158,,91,67,"['news', 'politics']",1,train
+codedigger,codedigger,,0,10,,3,7,"['news', 'worldnews']",1,train
+codnmeduchess,codnmeduchess,,0,7,,2,5,"['news', 'politics', 'worldnews']",1,train
+colonelmustard323,colonelmustard323,,0,42,,22,20,['Palestine'],1,train
+columbianprison,columbianprison,,0,14,,0,14,"['news', 'worldnews']",1,train
+compasslesspigeon,compasslesspigeon,,0,15,,0,15,"['news', 'politics', 'worldnews']",1,val
+compulsive_drooler,compulsive_drooler,,0,9,,0,9,"['news', 'politics', 'worldnews']",1,train
+conseque,conseque,,0,7,,7,0,"['news', 'politics']",1,val
+cookiemonster1020,cookiemonster1020,,0,10,,2,8,"['politics', 'worldnews']",1,val
+cplforlife,cplforlife,,0,31,,8,23,"['UpliftingNews', 'news']",1,train
+crappysurfer,crappysurfer,,0,54,,9,45,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+crimeo,crimeo,,1,4505,,263,4242,['politics'],1,train
+crnelson10,crnelson10,,0,10,,9,1,['politics'],1,train
+csimiami,csimiami,,0,8,,0,8,['news'],1,train
+cteno4,cteno4,,0,122,,7,115,"['europe', 'geopolitics', 'news', 'worldnews']",1,train
+ctorg,ctorg,,0,99,,1,98,"['news', 'politics', 'worldnews']",1,val
+cullygion,cullygion,,0,5,,1,4,"['news', 'politics']",1,val
+cultural-company282,cultural-company282,,0,110,,22,88,"['news', 'politics', 'worldnews']",1,train
+curun,curun,,0,52,,2,50,"['UpliftingNews', 'europe', 'politics']",1,train
+customeroutside8588,customeroutside8588,,0,16,,0,16,"['UkrainianConflict', 'europe', 'politics', 'worldnews']",1,val
+cx316,cx316,,0,62,,6,56,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+cyberkine,cyberkine,,0,257,,199,58,"['europe', 'news', 'politics', 'worldnews']",1,train
+da1uhidefrom,da1uhidefrom,,0,11,,1,10,"['news', 'worldnews']",1,train
+da6id,da6id,,0,5,,3,2,"['news', 'politics']",1,train
+damageddude,damageddude,,2,14,,10,4,"['news', 'politics', 'worldnews']",1,train
+dammatbeevis666,dammatbeevis666,,0,40,,17,23,"['europe', 'news', 'politics', 'worldnews']",1,train
+dasilence,dasilence,,0,13,,0,13,"['news', 'politics', 'worldnews']",1,train
+davirus,davirus,,0,138,,22,116,"['europe', 'news', 'politics']",1,train
+davorian,davorian,,0,106,,2,104,"['UpliftingNews', 'news', 'worldnews']",1,train
+dbarbera,dbarbera,,0,4,,0,4,"['politics', 'worldnews']",1,train
+dckp,dckp,,0,6,,2,4,"['UpliftingNews', 'politics', 'worldnews']",1,train
+deadpoetic333,deadpoetic333,,0,18,,0,18,"['news', 'worldnews']",1,train
+deczar,deczar,,0,8,,0,8,"['news', 'politics', 'worldnews']",1,test
+delosproyectos,delosproyectos,,0,7,,6,1,"['news', 'politics']",1,train
+delski28,delski28,,0,4,,0,4,"['UpliftingNews', 'worldnews']",1,test
+democrrracy-manifest,democrrracy-manifest,,0,14,,0,14,"['news', 'politics']",1,train
+denvertaglessbums,denvertaglessbums,,0,4,,1,3,"['politics', 'worldnews']",1,test
+der_kommissar73,der_kommissar73,,0,10,,1,9,"['news', 'worldnews']",1,train
+dervogelmann,dervogelmann,,0,99,,2,97,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+deverick00,deverick00,,0,9,,4,5,['politics'],1,train
+dharmabum0,dharmabum0,,0,6,,6,0,['politics'],1,val
+dibs_on_mario,dibs_on_mario,,0,6,,0,6,"['politics', 'worldnews']",1,val
+dichron,dichron,,0,89,,29,60,"['news', 'worldnews']",1,train
+dingoshiba,dingoshiba,,0,10,,2,8,"['news', 'worldnews']",1,val
+dj_velveteen,dj_velveteen,,0,189,,1,188,"['UpliftingNews', 'news', 'politics']",1,train
+dkriegls,dkriegls,,0,16,,3,13,"['politics', 'worldnews']",1,val
+doc911,doc911,,0,21,,17,4,['worldnews'],1,train
+doctorsynaptic,doctorsynaptic,,0,57,,3,54,"['news', 'politics', 'worldnews']",1,train
+dominator415,dominator415,,0,34,,22,12,"['news', 'politics', 'worldnews']",1,train
+doodle02,doodle02,,0,71,,3,68,"['news', 'politics', 'worldnews']",1,train
+dopywantsapeanut,dopywantsapeanut,,0,17,,7,10,"['news', 'politics', 'worldnews']",1,train
+dorfalicious,dorfalicious,,0,21,,18,3,"['news', 'politics', 'worldnews']",1,test
+dorwyn,dorwyn,,0,33,,0,33,"['news', 'worldnews']",1,test
+dotcomse,dotcomse,,0,146,,2,144,"['news', 'politics', 'worldnews']",1,train
+double-happiness,double-happiness,,2,29,,10,19,"['europe', 'news', 'worldnews']",1,val
+dougfir1975,dougfir1975,,0,17,,8,9,"['news', 'politics', 'worldnews']",1,train
+doyoulikefish,doyoulikefish,,0,5,,2,3,"['Israel', 'politics']",1,val
+dr-broodles,dr-broodles,,0,30,,4,26,"['europe', 'news', 'politics', 'worldnews']",1,val
+dr-kloop-md,dr-kloop-md,,0,16,,8,8,['politics'],1,train
+dr-yahood,dr-yahood,,0,7,,4,3,"['UpliftingNews', 'ukraine']",1,test
+drabby,drabby,,0,10,,0,10,['news'],1,test
+dragonflyordinary848,dragonflyordinary848,,0,4,,3,1,"['news', 'politics']",1,test
+dreadpiratesnake,dreadpiratesnake,,0,5,,0,5,['politics'],1,val
+drewmighty,drewmighty,,0,7,,4,3,"['news', 'politics']",1,train
+drhdez,drhdez,,0,4,,3,1,"['UpliftingNews', 'news', 'politics']",1,test
+drkanaf,drkanaf,,0,5,,3,2,"['Palestine', 'news', 'worldnews']",1,test
+drneurophd,drneurophd,,0,22,,5,17,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,test
+duh_cats,duh_cats,,0,50,,21,29,"['UpliftingNews', 'news', 'politics']",1,train
+dukec,dukec,,0,12,,0,12,"['news', 'politics', 'worldnews']",1,train
+dukelukeivi,dukelukeivi,,0,113,,5,108,"['europe', 'politics', 'worldnews']",1,train
+dumpln,dumpln,,0,119,,112,7,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+eamus_catuli,eamus_catuli,,2,33,,7,26,"['geopolitics', 'politics']",1,train
+earf,earf,,0,11,,1,10,"['news', 'politics']",1,train
+eastern-heart9486,eastern-heart9486,,0,73,,38,35,"['news', 'politics', 'worldnews']",1,val
+ecodrew,ecodrew,,0,71,,4,67,"['UpliftingNews', 'news', 'politics']",1,train
+edges8,edges8,,0,8,,0,8,"['UpliftingNews', 'worldnews']",1,train
+edjuaro,edjuaro,,0,20,,1,19,"['news', 'politics']",1,train
+eeyoreocookie,eeyoreocookie,,0,5,,2,3,"['news', 'politics']",1,train
+effective_golf_3311,effective_golf_3311,,0,19,,0,19,"['europe', 'worldnews']",1,train
+el_lley,el_lley,,0,4,,2,2,['politics'],1,val
+elementalrabbit,elementalrabbit,,0,30,,4,26,"['politics', 'worldnews']",1,train
+empty-way-6980,empty-way-6980,,0,23,,13,10,"['news', 'politics', 'worldnews']",1,test
+enachtigal,enachtigal,,0,44,,2,42,"['europe', 'news', 'politics', 'worldnews']",1,test
+endosurgery,endosurgery,,0,34,,5,29,"['UkrainianConflict', 'news', 'worldnews']",1,train
+entropykc,entropykc,,0,76,,0,76,"['Palestine', 'UpliftingNews', 'europe', 'news']",1,train
+etallbee,etallbee,,0,6,,3,3,"['news', 'politics', 'worldnews']",1,train
+euphoricuniversity23,euphoricuniversity23,,0,5,,2,3,"['UpliftingNews', 'news', 'politics']",1,train
+excerebro,excerebro,,1,9,,2,7,"['news', 'politics', 'worldnews']",1,train
+extreme_turn_4531,extreme_turn_4531,,0,31,,4,27,"['politics', 'worldnews']",1,train
+fadedcamo,fadedcamo,,0,170,,1,169,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+failedtoremit,failedtoremit,,0,84,,18,66,"['UkrainianConflict', 'UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+fairlawnboy,fairlawnboy,,0,57,,15,42,"['news', 'politics', 'worldnews']",1,val
+fartsfromhermouth,fartsfromhermouth,,0,110,,57,53,"['UpliftingNews', 'europe', 'news', 'politics', 'ukraine']",1,train
+fattybunter,fattybunter,,0,13,,1,12,"['news', 'politics', 'worldnews']",1,train
+faulerhund,faulerhund,,0,7,,1,6,['news'],1,train
+fazman786,fazman786,,0,5,,5,0,['Palestine'],1,train
+fedaykin909,fedaykin909,,0,19,,12,7,"['europe', 'ukraine', 'worldnews']",1,val
+feralpolarbear,feralpolarbear,,0,4,,1,3,['UpliftingNews'],1,train
+fettnaepfchen,fettnaepfchen,,0,40,,9,31,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,test
+finalpotato,finalpotato,,0,41,,2,39,"['UpliftingNews', 'europe', 'news', 'politics']",1,train
+fireking99,fireking99,,0,8,,6,2,['politics'],1,train
+firewallthrottle,firewallthrottle,,0,8,,0,8,"['news', 'politics']",1,train
+fisch09,fisch09,,0,9,,0,9,"['news', 'politics']",1,train
+flamingtoastjpn,flamingtoastjpn,,0,19,,0,19,"['UpliftingNews', 'news', 'worldnews']",1,test
+flawedbutfly,flawedbutfly,,0,6,,2,4,"['news', 'worldnews']",1,val
+florinandrei,florinandrei,,0,346,,28,318,"['europe', 'news', 'politics', 'worldnews']",1,train
+foreheadteeth,foreheadteeth,,0,23,,12,11,"['news', 'politics', 'worldnews']",1,test
+foss44,foss44,,0,12,,8,4,"['news', 'politics']",1,train
+freak2013,freak2013,,0,10,,0,10,"['news', 'worldnews']",1,train
+freddit1976,freddit1976,,0,37,,28,9,"['news', 'politics', 'worldnews']",1,train
+free-roscoe-filburn,free-roscoe-filburn,,0,9,,4,5,['news'],1,val
+fromks,fromks,,0,40,,0,40,"['politics', 'worldnews']",1,train
+frostbird,frostbird,,0,56,,18,38,"['news', 'politics']",1,train
+frotz1,frotz1,,0,60,,4,56,"['europe', 'news', 'politics', 'worldnews']",1,train
+funknjam,funknjam,,0,15,,12,3,"['news', 'politics', 'worldnews']",1,train
+furthur,furthur,,0,34,,1,33,"['europe', 'news', 'worldnews']",1,val
+fuzxxl,fuzxxl,,0,5,,3,2,"['europe', 'news', 'politics', 'worldnews']",1,train
+fuzzy_bunny,fuzzy_bunny,,0,4,,0,4,['politics'],1,train
+fxlr_rider,fxlr_rider,,0,8,,5,3,"['news', 'worldnews']",1,train
+fxryker,fxryker,,5,5,,5,0,"['news', 'politics']",1,train
+gamestoreguy,gamestoreguy,,0,7,,0,7,"['news', 'worldnews']",1,train
+garrettj100,garrettj100,,0,7,,3,4,"['news', 'worldnews']",1,train
+gavcradd,gavcradd,,0,7,,0,7,['worldnews'],1,train
+gcpdudes,gcpdudes,,0,16,,0,16,"['news', 'worldnews']",1,train
+gedunk,gedunk,,0,11,,1,10,"['news', 'politics', 'worldnews']",1,train
+geobomb,geobomb,,4,42,,12,30,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+gerusz,gerusz,,0,187,,16,171,"['europe', 'worldnews']",1,train
+get_it_together1,get_it_together1,,0,27,,0,27,"['politics', 'worldnews']",1,train
+getinmyminivan,getinmyminivan,,0,22,,4,18,"['UpliftingNews', 'worldnews']",1,train
+getthedudesdanny,getthedudesdanny,,0,36,,1,35,"['LessCredibleDefence', 'europe', 'news', 'politics', 'worldnews']",1,train
+gfrohman,gfrohman,,0,6,,0,6,"['news', 'politics']",1,train
+ghjm,ghjm,,0,16,,4,12,"['news', 'politics', 'worldnews']",1,train
+gimpwiz,gimpwiz,,0,62,,0,62,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+glasshalffullofacid,glasshalffullofacid,,0,6,,1,5,"['news', 'politics']",1,train
+glr123,glr123,,0,6,,0,6,['politics'],1,train
+gluske,gluske,,0,58,,22,36,"['news', 'politics']",1,train
+godotnevercame,godotnevercame,,0,34,,23,11,"['news', 'politics', 'worldnews']",1,train
+goingfishingalone,goingfishingalone,,0,4,,1,3,"['news', 'politics', 'worldnews']",1,train
+gonefishingwithindra,gonefishingwithindra,,0,4,,0,4,"['Palestine', 'politics']",1,train
+gonza200,gonza200,,0,4,,0,4,"['ukraine', 'worldnews']",1,test
+gotlactose,gotlactose,,0,41,,0,41,"['politics', 'worldnews']",1,train
+gravyhd,gravyhd,,0,40,,1,39,"['europe', 'news', 'worldnews']",1,test
+griffolion,griffolion,,0,518,,272,246,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+gringer,gringer,,0,5,,3,2,"['UpliftingNews', 'worldnews']",1,val
+grufolo,grufolo,,0,35,,14,21,"['europe', 'news', 'worldnews']",1,train
+gummaumma,gummaumma,,0,5,,1,4,['news'],1,val
+guyanaflavoraid,guyanaflavoraid,,0,43,,7,36,"['UpliftingNews', 'news', 'worldnews']",1,train
+halaku,halaku,,1,14,,0,14,"['UpliftingNews', 'news', 'worldnews']",1,train
+halborn,halborn,,0,17,,1,16,"['news', 'politics', 'worldnews']",1,test
+halefire,halefire,,0,100,,30,70,"['UkrainianConflict', 'news', 'politics']",1,train
+hardcorehamburger,hardcorehamburger,,0,6,,3,3,"['UpliftingNews', 'politics']",1,train
+hardmeat_mclargehuge,hardmeat_mclargehuge,,0,17,,0,17,"['UpliftingNews', 'news', 'worldnews']",1,val
+haruka_kazuta,haruka_kazuta,,1,22,,0,22,"['news', 'politics', 'worldnews']",1,train
+harvard_sucks,harvard_sucks,,0,16,,2,14,"['europe', 'politics']",1,train
+havingsomedifficulty,havingsomedifficulty,,0,34,,1,33,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+he-who-reaches,he-who-reaches,,316,25,,10,15,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,val
+heiko81,heiko81,,0,4,,0,4,"['europe', 'worldnews']",1,train
+helicase21,helicase21,,28,19,,7,12,"['news', 'politics']",1,train
+helm,helm,,0,1662,,33,1629,"['europe', 'ukraine', 'worldnews']",1,train
+hiredgun77,hiredgun77,,0,30,,11,19,"['UkrainianConflict', 'politics', 'worldnews']",1,train
+hitchslap11,hitchslap11,,0,6,,2,4,"['news', 'politics', 'worldnews']",1,train
+homemadeammo42,homemadeammo42,,0,9,,0,9,"['politics', 'worldnews']",1,train
+hooch180,hooch180,,0,15,,0,15,"['news', 'worldnews']",1,train
+hoodoosquad,hoodoosquad,,0,11,,0,11,['worldnews'],1,train
+hoyaiag,hoyaiag,,0,18,,14,4,"['news', 'politics']",1,train
+humandissentipede,humandissentipede,,0,13,,2,11,['news'],1,train
+hyperproliferative,hyperproliferative,,0,17,,7,10,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,test
+hypespud,hypespud,,2,86,,9,77,"['UpliftingNews', 'europe', 'worldnews']",1,train
+i-touched-morrissey,i-touched-morrissey,,0,7,,5,2,"['UpliftingNews', 'news']",1,train
+i_sett,i_sett,,0,9,,0,9,"['news', 'worldnews']",1,train
+i_upvote_goldens,i_upvote_goldens,,0,37,,8,29,"['politics', 'worldnews']",1,train
+iagressivelyfistbro,iagressivelyfistbro,,0,59,,7,52,"['Israel', 'IsraelPalestine', 'news', 'politics', 'worldnews']",1,val
+iamafortunecookieama,iamafortunecookieama,,0,8,,0,8,['news'],1,val
+iamagainstit,iamagainstit,,0,22,,4,18,"['europe', 'news', 'politics']",1,train
+iamthesnakeinmyboot,iamthesnakeinmyboot,,0,16,,5,11,"['news', 'politics', 'worldnews']",1,val
+iamveganbtw1,iamveganbtw1,,0,38,,2,36,['politics'],1,train
+iboris,iboris,,1,11,,0,11,"['europe', 'news', 'ukraine', 'worldnews']",1,train
+iceonmars,iceonmars,,0,9,,4,5,"['UpliftingNews', 'news']",1,val
+ichtanze,ichtanze,,0,12,,1,11,"['news', 'worldnews']",1,train
+ihopethisisvalid,ihopethisisvalid,,0,19,,0,19,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+illustrious_way_5732,illustrious_way_5732,,0,8,,0,8,['news'],1,train
+ilovelamp9,ilovelamp9,,5,59,,27,32,"['UpliftingNews', 'news', 'worldnews']",1,test
+imjorose,imjorose,,0,16,,0,16,"['europe', 'politics', 'worldnews']",1,train
+imthatmotm,imthatmotm,,0,4,,1,3,"['news', 'politics', 'worldnews']",1,train
+imuniqueaf,imuniqueaf,,0,5,,2,3,"['Israel', 'UpliftingNews']",1,train
+inertbert,inertbert,,0,7,,0,7,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+inspector-kittypaws,inspector-kittypaws,,0,4,,0,4,"['news', 'worldnews']",1,train
+intoct2015,intoct2015,,0,6,,0,6,"['news', 'politics']",1,train
+invenio78,invenio78,,0,15,,1,14,"['news', 'worldnews']",1,test
+ipostswords,ipostswords,,0,5,,2,3,"['politics', 'worldnews']",1,train
+ipsenn,ipsenn,,0,14,,2,12,"['news', 'worldnews']",1,train
+irelli,irelli,,0,28,,1,27,"['news', 'politics']",1,train
+ischmal,ischmal,,0,6,,1,5,"['news', 'worldnews']",1,train
+isopodsmooth7990,isopodsmooth7990,,0,8,,4,4,"['news', 'politics']",1,train
+izawwlgood,izawwlgood,,0,99,,28,71,"['news', 'politics']",1,test
+jabi25,jabi25,,0,8,,0,8,"['news', 'politics']",1,test
+jac77,jac77,,0,4,,0,4,"['UpliftingNews', 'worldnews']",1,train
+jackruby83,jackruby83,,0,48,,10,38,"['news', 'politics', 'worldnews']",1,test
+jaju123,jaju123,,1,12,,3,9,"['politics', 'worldnews']",1,train
+james_fortis,james_fortis,,3,3,,2,1,"['UpliftingNews', 'europe', 'politics']",1,train
+jamesmango,jamesmango,,0,7,,1,6,"['LessCredibleDefence', 'politics', 'worldnews']",1,train
+jamesonbar,jamesonbar,,0,11,,5,6,"['politics', 'worldnews']",1,val
+jedly1,jedly1,,0,14,,0,14,['news'],1,val
+jeffykins,jeffykins,,0,29,,6,23,"['news', 'politics', 'worldnews']",1,train
+jellymanisme,jellymanisme,,0,11,,1,10,"['europe', 'politics']",1,train
+jerrywelfare,jerrywelfare,,0,16,,6,10,"['UpliftingNews', 'news', 'worldnews']",1,train
+jewrisprudent,jewrisprudent,,0,34,,0,34,"['news', 'politics', 'worldnews']",1,train
+jimmycarr1,jimmycarr1,,0,96,,1,95,"['UpliftingNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",1,train
+jmalbo35,jmalbo35,,0,8,,0,8,['politics'],1,train
+jollygreenspartan,jollygreenspartan,,0,44,,1,43,"['news', 'politics']",1,train
+joshuaz1,joshuaz1,,0,232,,12,220,"['politics', 'worldnews']",1,train
+jourmungandr,jourmungandr,,0,9,,0,9,"['news', 'politics']",1,train
+jstarx,jstarx,,0,35,,0,35,"['politics', 'worldnews']",1,train
+justtots,justtots,,1,21,,2,19,"['news', 'politics', 'worldnews']",1,test
+kanye_to_the,kanye_to_the,,0,20,,0,20,"['news', 'politics', 'worldnews']",1,train
+karl_doomhammer,karl_doomhammer,,0,4,,0,4,"['news', 'worldnews']",1,train
+karlnuw,karlnuw,,0,12,,4,8,"['europe', 'news', 'worldnews']",1,train
+kazz330,kazz330,,0,5,,1,4,"['news', 'politics']",1,train
+kcirrot,kcirrot,,0,46,,11,35,"['news', 'politics']",1,train
+kerfluffle2x4,kerfluffle2x4,,0,13,,2,11,"['news', 'politics']",1,train
+kerovon,kerovon,,0,5,,0,5,"['news', 'politics']",1,train
+kilo73,kilo73,,0,10,,0,10,"['news', 'politics', 'worldnews']",1,train
+kinda_zeplike,kinda_zeplike,,0,349,,69,280,"['news', 'politics', 'worldnews']",1,test
+kisselmx,kisselmx,,0,31,,28,3,['politics'],1,train
+kittyscholar,kittyscholar,,0,34,,6,28,"['UpliftingNews', 'news']",1,train
+kkrko,kkrko,,0,18,,0,18,"['news', 'worldnews']",1,train
+klaykid,klaykid,,0,4,,1,3,['news'],1,train
+klebicofranks,klebicofranks,,0,12,,3,9,"['news', 'politics']",1,val
+klosttome,klosttome,,0,94,,68,26,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+konigderwasserpfeife,konigderwasserpfeife,,0,9,,0,9,"['news', 'worldnews']",1,train
+kountzero,kountzero,,0,38,,10,28,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+kozzmo1,kozzmo1,,0,5,,0,5,"['news', 'worldnews']",1,train
+kpw1179,kpw1179,,0,6,,5,1,"['news', 'politics', 'worldnews']",1,test
+kr1735,kr1735,,0,83,,27,56,"['Israel', 'UpliftingNews', 'news', 'politics', 'worldnews']",1,test
+krom0025,krom0025,,0,186,,117,69,"['news', 'politics', 'worldnews']",1,train
+kromoh,kromoh,,0,13,,3,10,['Palestine'],1,train
+kudles,kudles,,0,14,,6,8,['politics'],1,train
+lackingutility,lackingutility,,0,449,,78,371,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+lapsed__pacifist,lapsed__pacifist,,0,43,,0,43,"['UkrainianConflict', 'europe', 'politics', 'worldnews']",1,train
+lardlad00,lardlad00,,0,184,,4,180,"['news', 'politics', 'worldnews']",1,test
+lastaxel,lastaxel,,0,7,,0,7,"['news', 'worldnews']",1,train
+latrodectusgeometric,latrodectusgeometric,,0,87,,8,79,"['news', 'politics', 'worldnews']",1,test
+lawls91,lawls91,,0,5,,1,4,"['news', 'politics']",1,train
+lawmanactual,lawmanactual,,0,19,,0,19,['news'],1,train
+lebowski304,lebowski304,,0,229,,116,113,"['UkrainianConflict', 'UpliftingNews', 'europe', 'news', 'ukraine', 'worldnews']",1,test
+lengthybrief,lengthybrief,,0,23,,4,19,"['news', 'politics', 'worldnews']",1,train
+lightdrago,lightdrago,,0,24,,2,22,['worldnews'],1,train
+lildanglyones,lildanglyones,,0,7,,0,7,"['news', 'politics']",1,train
+limbicslush,limbicslush,,0,6,,1,5,['politics'],1,train
+littlebrwnrobot,littlebrwnrobot,,0,19,,2,17,"['UpliftingNews', 'news']",1,train
+liz91,liz91,,0,57,,21,36,"['geopolitics', 'politics']",1,train
+llim,llim,,1,9,,9,0,['worldnews'],1,train
+lookitsadam,lookitsadam,,0,17,,1,16,['worldnews'],1,train
+lordshesho,lordshesho,,0,5,,1,4,['news'],1,train
+luckysparkie,luckysparkie,,0,11,,3,8,"['InternationalNews', 'politics']",1,train
+lurkinglestr,lurkinglestr,,0,16,,0,16,"['news', 'politics', 'worldnews']",1,train
+m-e-k,m-e-k,,0,17,,2,15,"['news', 'politics', 'worldnews']",1,train
+malvania,malvania,,0,129,,46,83,"['UpliftingNews', 'news', 'worldnews']",1,train
+marcus_the_sharkus,marcus_the_sharkus,,0,13,,8,5,"['Israel', 'worldnews']",1,train
+marldaesu,marldaesu,,0,179,,48,131,"['Palestine', 'UkrainianConflict', 'UpliftingNews']",1,train
+marticcrn,marticcrn,,0,7,,1,6,"['europe', 'news', 'politics', 'worldnews']",1,val
+massive-television85,massive-television85,,0,6,,3,3,"['UpliftingNews', 'politics']",1,train
+maverickbg,maverickbg,,0,92,,5,87,"['news', 'politics', 'worldnews']",1,train
+mazzaroth,mazzaroth,,0,6,,2,4,"['politics', 'worldnews']",1,test
+mcm87,mcm87,,0,12,,1,11,['worldnews'],1,train
+mcptz,mcptz,,0,40,,1,39,"['politics', 'worldnews']",1,train
+mebaods1,mebaods1,,0,11,,3,8,"['news', 'politics']",1,test
+medical_bartender,medical_bartender,,0,9,,2,7,"['UpliftingNews', 'news', 'worldnews']",1,train
+medikit,medikit,,0,70,,31,39,"['politics', 'worldnews']",1,train
+medprudent,medprudent,,0,6,,3,3,['politics'],1,train
+melissandsnake,melissandsnake,,0,15,,6,9,"['news', 'politics', 'worldnews']",1,test
+metforminforevery1,metforminforevery1,,0,5,,1,4,"['news', 'politics', 'worldnews']",1,train
+method__man,method__man,,0,29,,16,13,['news'],1,test
+mewsashimeowimoto,mewsashimeowimoto,,0,29,,4,25,['news'],1,test
+mgallus,mgallus,,0,12,,5,7,"['europe', 'politics']",1,train
+mictlantecuhtli,mictlantecuhtli,,2,57,,27,30,"['news', 'politics', 'worldnews']",1,test
+milkandbutta,milkandbutta,,0,21,,0,21,"['news', 'politics', 'worldnews']",1,train
+millennialgeezer,millennialgeezer,,0,31,,5,26,"['news', 'politics', 'worldnews']",1,train
+mindfuckrocketship,mindfuckrocketship,,0,57,,20,37,"['europe', 'news', 'politics', 'worldnews']",1,test
+mintgoody03,mintgoody03,,0,50,,11,39,"['UpliftingNews', 'europe', 'politics']",1,val
+misterstaypuft1,misterstaypuft1,,0,91,,9,82,"['UpliftingNews', 'news']",1,train
+mixster667,mixster667,,0,16,,1,15,"['europe', 'news']",1,train
+miz_mantis,miz_mantis,,0,4,,1,3,['politics'],1,train
+mjt1105,mjt1105,,0,6,,4,2,"['UkrainianConflict', 'ukraine', 'worldnews']",1,train
+mmatessa,mmatessa,,0,19,,5,14,"['UpliftingNews', 'politics']",1,val
+mmc9802,mmc9802,,0,4,,2,2,['politics'],1,train
+moioci,moioci,,0,6,,1,5,"['UkrainianConflict', 'news', 'politics']",1,train
+moisttowelette14,moisttowelette14,,0,7,,4,3,"['news', 'politics', 'worldnews']",1,train
+mollylovelyxx,mollylovelyxx,,0,11,,0,11,['worldnews'],1,train
+monsieurkaizer,monsieurkaizer,,0,32,,8,24,"['UpliftingNews', 'europe', 'news', 'politics']",1,train
+moosepuggle,moosepuggle,,0,12,,0,12,"['UpliftingNews', 'worldnews']",1,val
+morpheus_md,morpheus_md,,0,28,,4,24,"['news', 'politics', 'worldnews']",1,train
+motherholle,motherholle,,0,7,,4,3,"['UpliftingNews', 'news', 'politics']",1,train
+mrfailface,mrfailface,,0,10,,1,9,"['UkrainianConflict', 'europe', 'worldnews']",1,train
+mrh09,mrh09,,69,50,,16,34,['politics'],1,test
+mrupp07,mrupp07,,0,9,,5,4,['politics'],1,train
+ms_tryl,ms_tryl,,0,15,,0,15,['news'],1,train
+multijoy,multijoy,,0,11,,0,11,"['ukraine', 'worldnews']",1,train
+musedav,musedav,,0,7,,1,6,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+mwhite5990,mwhite5990,,0,6,,2,4,"['Palestine', 'europe', 'politics']",1,train
+myownguitarhero,myownguitarhero,,0,6,,0,6,"['news', 'politics', 'worldnews']",1,train
+mzopinion8d,mzopinion8d,,0,20,,1,19,['news'],1,train
+mzyos,mzyos,,0,14,,0,14,"['news', 'politics', 'worldnews']",1,train
+n4n45h1,n4n45h1,,0,4,,0,4,"['news', 'politics']",1,train
+namecannotbeblankk,namecannotbeblankk,,0,7,,0,7,"['news', 'politics']",1,train
+nar0,nar0,,0,5,,1,4,"['news', 'worldnews']",1,train
+naranja_sanguina,naranja_sanguina,,0,5,,0,5,['politics'],1,test
+natolx,natolx,,0,7,,0,7,"['politics', 'worldnews']",1,test
+nearlyperfect,nearlyperfect,,0,1029,,64,965,"['InternationalNews', 'UpliftingNews', 'geopolitics', 'politics', 'worldnews']",1,val
+needlzor,needlzor,,0,9,,1,8,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+needoptionsnow,needoptionsnow,,0,15,,6,9,"['news', 'politics', 'worldnews']",1,val
+neurokeen,neurokeen,,0,6,,0,6,"['news', 'politics', 'worldnews']",1,train
+nevertoomanytacos,nevertoomanytacos,,0,4,,1,3,['news'],1,train
+nevertricked,nevertricked,,0,64,,23,41,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+new-smoke208,new-smoke208,,0,5,,4,1,"['news', 'politics']",1,train
+newcdukem,newcdukem,,0,4,,0,4,['worldnews'],1,train
+nganders,nganders,,0,35,,34,1,"['politics', 'worldnews']",1,train
+nheea,nheea,,0,44,,1,43,"['europe', 'news', 'politics', 'ukraine', 'worldnews']",1,train
+nice_dude,nice_dude,,14,195,,59,136,"['europe', 'news', 'politics', 'worldnews']",1,val
+nielsbohron,nielsbohron,,0,24,,0,24,"['news', 'politics']",1,val
+nihilistiq,nihilistiq,,0,74,,6,68,"['news', 'politics', 'worldnews']",1,train
+nijaalba,nijaalba,,0,7,,1,6,['europe'],1,train
+nikstick22,nikstick22,,0,16,,12,4,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+ninjafaces,ninjafaces,,0,21,,1,20,"['UpliftingNews', 'europe', 'news', 'worldnews']",1,train
+no-cartoonist8495,no-cartoonist8495,,0,5,,4,1,['Palestine'],1,train
+no_elephant_9589,no_elephant_9589,,3,14,,7,7,['Israel'],1,train
+notusuallyaverage,notusuallyaverage,,0,9,,0,9,['worldnews'],1,train
+nutterbutter_nexus,nutterbutter_nexus,,0,14,,13,1,"['InternationalNews', 'politics']",1,train
+nvdbeek,nvdbeek,,0,5,,4,1,"['europe', 'news', 'politics', 'worldnews']",1,test
+nyrangers30,nyrangers30,,0,35,,4,31,"['UpliftingNews', 'news', 'worldnews']",1,train
+objection_irrelevant,objection_irrelevant,,0,9,,0,9,"['news', 'worldnews']",1,train
+ohmygod_my_tinnitus,ohmygod_my_tinnitus,,0,6,,2,4,"['news', 'politics', 'worldnews']",1,val
+oliefan37,oliefan37,,0,18,,9,9,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+omnichronos,omnichronos,,0,106,,35,71,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+onacloverifalive,onacloverifalive,,0,15,,6,9,"['news', 'worldnews']",1,test
+ooa3603,ooa3603,,0,14,,0,14,"['news', 'politics', 'worldnews']",1,val
+oogaman00,oogaman00,,0,170,,38,132,"['news', 'politics', 'worldnews']",1,test
+optimoprimo,optimoprimo,,0,258,,66,192,"['news', 'worldnews']",1,val
+orthobones,orthobones,,0,4,,1,3,"['europe', 'politics']",1,train
+otterable,otterable,,0,17,,2,15,"['UpliftingNews', 'news', 'politics']",1,train
+owiseone23,owiseone23,,0,5,,0,5,['worldnews'],1,train
+p1028,p1028,,0,4,,0,4,"['news', 'politics', 'worldnews']",1,train
+p1umberscrack,p1umberscrack,,0,47,,27,20,"['news', 'politics', 'worldnews']",1,val
+pairofmonocles2,pairofmonocles2,,0,8,,0,8,"['news', 'ukraine']",1,train
+pakrat,pakrat,,0,4,,1,3,"['news', 'worldnews']",1,train
+paladin_127,paladin_127,,0,8,,0,8,"['UpliftingNews', 'worldnews']",1,train
+palemon1,palemon1,,0,4,,3,1,"['Israel', 'worldnews']",1,test
+paramedic-tim,paramedic-tim,,0,16,,4,12,['politics'],1,train
+pattern-new,pattern-new,,0,42,,6,36,['politics'],1,train
+pdubsintf-new,pdubsintf-new,,1,13,,8,5,"['news', 'politics']",1,test
+pedalinghertz,pedalinghertz,,0,4,,0,4,"['news', 'worldnews']",1,train
+peppaz,peppaz,,1,76,,2,74,"['UpliftingNews', 'politics', 'worldnews']",1,train
+perfect-resist5478,perfect-resist5478,,0,22,,5,17,"['news', 'politics', 'worldnews']",1,train
+peria,peria,,0,5,,1,4,"['news', 'worldnews']",1,train
+peruvianheadshrinker,peruvianheadshrinker,,0,10,,0,10,"['news', 'worldnews']",1,train
+phanfare,phanfare,,0,16,,3,13,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,test
+pharxmgirxl,pharxmgirxl,,0,17,,6,11,"['news', 'politics']",1,train
+philosorunner,philosorunner,,0,55,,14,41,"['news', 'politics', 'worldnews']",1,train
+phobiac,phobiac,,0,21,,0,21,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+phoebemonster1066,phoebemonster1066,,0,4,,0,4,"['UpliftingNews', 'politics']",1,train
+phoenix762,phoenix762,,0,11,,5,6,"['news', 'politics']",1,train
+phorosk,phorosk,,49,62,,3,59,"['UpliftingNews', 'politics', 'worldnews']",1,val
+phylogenix,phylogenix,,14,6,,1,5,"['UpliftingNews', 'worldnews']",1,train
+physicalphysics314,physicalphysics314,,0,27,,1,26,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,test
+picknick717,picknick717,,0,12,,0,12,['politics'],1,train
+pinchemono,pinchemono,,0,11,,2,9,"['news', 'politics', 'worldnews']",1,val
+pinkbowsandsarcasm,pinkbowsandsarcasm,,0,4,,3,1,"['news', 'politics']",1,train
+planetary_beats,planetary_beats,,0,14,,4,10,"['news', 'worldnews']",1,test
+planetgonecyclingon,planetgonecyclingon,,0,4,,0,4,['news'],1,train
+plasticpatient,plasticpatient,,0,23,,0,23,"['europe', 'news', 'politics']",1,train
+playcrackersthesky,playcrackersthesky,,0,9,,2,7,"['europe', 'news', 'politics']",1,train
+playerone2016,playerone2016,,0,4,,1,3,"['news', 'northkorea', 'worldnews']",1,train
+pluckerpluck,pluckerpluck,,0,26,,0,26,"['europe', 'news', 'politics', 'worldnews']",1,train
+podo13,podo13,,0,203,,57,146,"['news', 'worldnews']",1,test
+poptartsnham,poptartsnham,,0,4,,0,4,"['news', 'politics']",1,train
+possible-tangelo9344,possible-tangelo9344,,0,138,,61,77,"['UkrainianConflict', 'europe', 'news', 'politics']",1,train
+potential_being_7226,potential_being_7226,,31,90,,12,78,"['europe', 'news', 'politics', 'worldnews']",1,val
+precludes,precludes,,0,14,,0,14,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+preferablyno,preferablyno,,0,13,,0,13,"['europe', 'geopolitics', 'news', 'worldnews']",1,train
+private_gump98,private_gump98,,0,9,,1,8,['politics'],1,val
+profdc9,profdc9,,1,26,,19,7,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,val
+propargyl,propargyl,,0,24,,5,19,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,val
+propeller3,propeller3,,0,35,,0,35,['worldnews'],1,train
+pseudoy,pseudoy,,0,138,,35,103,"['europe', 'news', 'politics', 'worldnews']",1,test
+pshaffer,pshaffer,,0,8,,3,5,"['news', 'worldnews']",1,train
+pumukl,pumukl,,0,4,,2,2,['worldnews'],1,train
+punjabiplaya,punjabiplaya,,0,4,,2,2,['worldnews'],1,train
+putertdi,putertdi,,0,50,,6,44,"['UkrainianConflict', 'news', 'worldnews']",1,train
+qjornt,qjornt,,0,95,,5,90,"['UpliftingNews', 'europe', 'politics']",1,train
+quick_parsley_5505,quick_parsley_5505,,0,49,,1,48,['news'],1,train
+quirky_breakfast_574,quirky_breakfast_574,,0,10,,0,10,"['news', 'worldnews']",1,test
+r3d_p3nguin,r3d_p3nguin,,0,5,,1,4,['news'],1,val
+radiant_sense_8169,radiant_sense_8169,,0,4,,0,4,['news'],1,val
+raftsa,raftsa,,0,38,,30,8,"['news', 'politics', 'worldnews']",1,val
+ragepoop,ragepoop,,1,29,,0,29,"['europe', 'politics']",1,train
+ramboton,ramboton,,0,7,,7,0,"['news', 'politics', 'worldnews']",1,train
+ravaha,ravaha,,0,43,,17,26,['politics'],1,test
+raz0rking,raz0rking,,0,466,,87,379,"['europe', 'news']",1,test
+reallyhotshowers,reallyhotshowers,,0,51,,0,51,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,val
+realzeratul,realzeratul,,0,39,,0,39,"['europe', 'worldnews']",1,train
+redcoatwright,redcoatwright,,1,45,,11,34,"['UpliftingNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",1,train
+reddit_guard,reddit_guard,,0,66,,44,22,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+redditknees,redditknees,,0,517,,375,142,"['politics', 'worldnews']",1,train
+redzin,redzin,,0,56,,16,40,"['europe', 'news', 'politics', 'worldnews']",1,train
+rejs7,rejs7,,6,7,,6,1,['politics'],1,train
+restricteddata,restricteddata,,0,14,,1,13,"['news', 'politics']",1,train
+resurrectedbear,resurrectedbear,,0,14,,0,14,"['UpliftingNews', 'europe', 'news']",1,test
+revenge_of_the_khaki,revenge_of_the_khaki,,0,35,,10,25,['news'],1,train
+rexscientiarum,rexscientiarum,,0,4,,0,4,['politics'],1,test
+rhawk187,rhawk187,,0,11,,2,9,"['UpliftingNews', 'politics']",1,val
+rhymeswithvegan,rhymeswithvegan,,0,13,,0,13,"['news', 'politics']",1,train
+ringtail209,ringtail209,,0,7,,0,7,"['news', 'worldnews']",1,train
+riproot,riproot,,0,6,,0,6,"['news', 'worldnews']",1,train
+robcal35,robcal35,,0,8,,2,6,"['news', 'worldnews']",1,test
+rollem,rollem,,15,278,,146,132,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+rooktakesqueen,rooktakesqueen,,0,460,,84,376,"['news', 'politics']",1,train
+ross571,ross571,,0,54,,20,34,"['Palestine', 'UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+rough-demand-8195,rough-demand-8195,,0,13,,1,12,"['news', 'worldnews']",1,train
+rsta223,rsta223,,0,132,,4,128,"['LessCredibleDefence', 'UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+rubxcuban,rubxcuban,,0,21,,0,21,"['news', 'politics', 'worldnews']",1,train
+ruinatedtubers,ruinatedtubers,,0,7,,2,5,"['politics', 'worldnews']",1,val
+rule12-b-6,rule12-b-6,,0,57,,10,47,['news'],1,train
+runhome24,runhome24,,3,13,,5,8,['UpliftingNews'],1,train
+s0rce,s0rce,,0,7,,0,7,"['politics', 'worldnews']",1,train
+sagemachine,sagemachine,,0,5,,0,5,"['UpliftingNews', 'news', 'worldnews']",1,train
+saikou0taku,saikou0taku,,0,13,,1,12,"['news', 'politics']",1,train
+salandablanda,salandablanda,,0,22,,6,16,"['news', 'politics', 'worldnews']",1,train
+salty-finish-8931,salty-finish-8931,,0,9,,5,4,"['news', 'politics', 'worldnews']",1,train
+samsg1,samsg1,,0,6,,0,6,"['UpliftingNews', 'worldnews']",1,train
+sankdafide,sankdafide,,0,6,,3,3,"['UpliftingNews', 'news', 'politics']",1,train
+sapphireminds,sapphireminds,,0,17,,3,14,"['UpliftingNews', 'news', 'worldnews']",1,train
+satmandu,satmandu,,0,6,,3,3,"['LessCredibleDefence', 'UkrainianConflict', 'news', 'politics', 'ukraine']",1,test
+scaldinghotsoup,scaldinghotsoup,,0,20,,1,19,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+sccock,sccock,,0,42,,28,14,"['UkrainianConflict', 'UpliftingNews', 'news', 'ukraine', 'worldnews']",1,train
+sciantifa,sciantifa,,82,169,,11,158,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+scifipi,scifipi,,0,29,,1,28,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+scoo89,scoo89,,0,42,,1,41,"['politics', 'worldnews']",1,train
+scotradamus,scotradamus,,0,5,,0,5,"['UpliftingNews', 'politics', 'worldnews']",1,train
+scottriqui,scottriqui,,0,55,,7,48,"['news', 'politics', 'worldnews']",1,train
+scraw16,scraw16,,0,9,,0,9,"['UkrainianConflict', 'ukraine']",1,train
+sdothooper,sdothooper,,0,21,,19,2,"['news', 'politics']",1,train
+secure-solution4312,secure-solution4312,,0,5,,0,5,"['news', 'politics', 'worldnews']",1,train
+sellthebridge,sellthebridge,,0,11,,2,9,"['news', 'politics', 'worldnews']",1,train
+serious_sarcasm,serious_sarcasm,,0,589,,2,587,"['europe', 'news', 'politics', 'worldnews']",1,train
+servain,servain,,0,9,,2,7,"['news', 'politics', 'worldnews']",1,train
+sexcellence,sexcellence,,0,5,,0,5,"['news', 'politics']",1,train
+sheffieldandwaveland,sheffieldandwaveland,,0,12,,0,12,"['news', 'politics']",1,val
+sherylbaby,sherylbaby,,0,11,,11,0,['europe'],1,test
+shiftyeyedgoat,shiftyeyedgoat,,0,18,,6,12,"['UpliftingNews', 'geopolitics', 'news', 'politics']",1,val
+shotcaller77,shotcaller77,,0,18,,9,9,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+shrimpbeedoo,shrimpbeedoo,,0,8,,1,7,"['news', 'worldnews']",1,test
+sierrabravo1984,sierrabravo1984,,0,87,,8,79,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+sight19,sight19,,0,5,,0,5,"['europe', 'politics']",1,train
+silver_mcgee,silver_mcgee,,1,8,,3,5,"['UpliftingNews', 'news']",1,train
+single_principle_972,single_principle_972,,0,4,,0,4,"['news', 'politics']",1,test
+singlemale4cats,singlemale4cats,,0,11,,3,8,['news'],1,train
+sizzalness,sizzalness,,0,7,,2,5,"['politics', 'worldnews']",1,train
+skillpolitics,skillpolitics,,0,16,,9,7,"['news', 'politics', 'worldnews']",1,val
+skinnywolfe,skinnywolfe,,0,6,,3,3,['worldnews'],1,train
+slappy_kincaid,slappy_kincaid,,0,67,,10,57,"['news', 'politics']",1,train
+slickricktriplesix,slickricktriplesix,,0,10,,6,4,"['news', 'politics']",1,train
+smaptastic,smaptastic,,0,30,,5,25,"['news', 'politics']",1,val
+snowfizzle,snowfizzle,,0,4,,0,4,['news'],1,test
+snownyann,snownyann,,0,4,,3,1,"['news', 'worldnews']",1,test
+soft_moon_light,soft_moon_light,,1,9,,2,7,"['europe', 'politics']",1,train
+somedave,somedave,,0,78,,23,55,"['europe', 'politics', 'worldnews']",1,train
+somehugefrigginguy,somehugefrigginguy,,0,34,,1,33,"['news', 'politics', 'worldnews']",1,train
+sourfix,sourfix,,0,133,,79,54,"['UpliftingNews', 'news', 'worldnews']",1,train
+spaceballsdoc,spaceballsdoc,,0,76,,17,59,"['news', 'politics', 'worldnews']",1,train
+spacemoses,spacemoses,,0,45,,12,33,"['UpliftingNews', 'worldnews']",1,train
+spicybeachrn,spicybeachrn,,0,5,,0,5,['news'],1,train
+spinur1848,spinur1848,,0,18,,16,2,"['news', 'worldnews']",1,train
+squeakymoth,squeakymoth,,0,92,,6,86,"['news', 'worldnews']",1,train
+squidgemobile,squidgemobile,,0,15,,2,13,"['news', 'politics', 'worldnews']",1,train
+srnkanator,srnkanator,,0,165,,68,97,"['news', 'politics', 'ukraine', 'worldnews']",1,train
+srryusrnamtakn,srryusrnamtakn,,3,2,,1,1,"['news', 'politics']",1,train
+ssin14,ssin14,,0,6,,0,6,['news'],1,train
+stagamancer,stagamancer,,0,13,,0,13,['news'],1,val
+statman12,statman12,,0,7,,0,7,"['news', 'worldnews']",1,test
+stealthkat14,stealthkat14,,0,7,,4,3,"['UpliftingNews', 'politics']",1,val
+stevenmcstevensen,stevenmcstevensen,,0,11,,0,11,"['news', 'worldnews']",1,train
+stevepremo,stevepremo,,0,4,,1,3,['worldnews'],1,train
+stishovite,stishovite,,0,36,,6,30,"['UkrainianConflict', 'worldnews']",1,test
+strength-speed,strength-speed,,0,27,,7,20,"['europe', 'news', 'worldnews']",1,train
+suicidebird11,suicidebird11,,0,4,,0,4,"['news', 'politics', 'worldnews']",1,test
+sulaymanf,sulaymanf,,2,470,,52,418,"['InternationalNews', 'Palestine', 'UpliftingNews', 'politics']",1,train
+sunshineparadox_,sunshineparadox_,,0,32,,0,32,"['news', 'worldnews']",1,train
+superannuationlawyer,superannuationlawyer,,0,8,,6,2,"['geopolitics', 'politics', 'ukraine']",1,test
+supisak1642,supisak1642,,0,4,,2,2,"['news', 'politics']",1,test
+suspiciousstable9649,suspiciousstable9649,,0,17,,13,4,"['news', 'politics']",1,train
+sw4506,sw4506,,0,5,,1,4,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+swagastan,swagastan,,0,273,,16,257,"['politics', 'worldnews']",1,test
+swissbloke,swissbloke,,0,53,,1,52,"['europe', 'politics', 'worldnews']",1,test
+syntheticassault,syntheticassault,,0,5,,0,5,"['news', 'politics']",1,train
+tangoshukudai,tangoshukudai,,0,47,,20,27,"['politics', 'worldnews']",1,train
+taylor__spliff,taylor__spliff,,0,6,,0,6,"['UpliftingNews', 'news', 'politics']",1,train
+tdavis726,tdavis726,,0,5,,0,5,"['news', 'worldnews']",1,val
+technical_shoulder98,technical_shoulder98,,0,4,,3,1,['news'],1,test
+telefonica46,telefonica46,,0,22,,3,19,"['news', 'politics', 'worldnews']",1,train
+tenaciousgreen,tenaciousgreen,,0,13,,5,8,"['news', 'politics']",1,train
+tendeuchen,tendeuchen,,0,272,,87,185,"['UkrainianConflict', 'politics', 'ukraine']",1,train
+terekkincaid,terekkincaid,,0,13,,1,12,"['news', 'politics']",1,test
+thalesian,thalesian,,3,1,,0,1,['worldnews'],1,test
+thatspecialagent,thatspecialagent,,0,19,,9,10,['news'],1,train
+thbb,thbb,,1,17,,7,10,"['europe', 'news']",1,test
+theartofprogramming,theartofprogramming,,0,22,,2,20,"['UpliftingNews', 'politics', 'worldnews']",1,train
+thebarkingdog,thebarkingdog,,0,48,,21,27,"['news', 'politics', 'worldnews']",1,train
+thebraveone86,thebraveone86,,0,40,,2,38,['politics'],1,train
+thecalon76,thecalon76,,0,23,,5,18,['worldnews'],1,train
+thecaramelbandit,thecaramelbandit,,0,25,,3,22,"['UpliftingNews', 'news', 'politics', 'ukraine', 'worldnews']",1,train
+thecommentaryking,thecommentaryking,,6,108,,6,102,"['europe', 'news', 'worldnews']",1,train
+theemploymentlawyer,theemploymentlawyer,,0,10,,2,8,"['UpliftingNews', 'news', 'worldnews']",1,val
+theepicredditerr,theepicredditerr,,0,8,,0,8,['worldnews'],1,test
+thefinest,thefinest,,0,6,,1,5,['news'],1,train
+thekindbear,thekindbear,,0,5,,0,5,['europe'],1,train
+theoneandonlycage,theoneandonlycage,,0,11,,1,10,['europe'],1,val
+theoreticalresearch,theoreticalresearch,,0,106,,30,76,"['news', 'politics', 'worldnews']",1,val
+theprofessoro,theprofessoro,,0,10,,9,1,"['news', 'politics']",1,train
+there_she_goes_,there_she_goes_,,0,12,,1,11,"['news', 'worldnews']",1,val
+theredqueentheory,theredqueentheory,,5,0,,0,0,"['UpliftingNews', 'news', 'politics']",1,train
+thewhiterabbity2k,thewhiterabbity2k,,0,29,,13,16,"['UpliftingNews', 'news', 'politics']",1,train
+thewisealaundo,thewisealaundo,,0,6,,2,4,['UpliftingNews'],1,train
+thisdude415,thisdude415,,0,8,,0,8,['news'],1,train
+thisisallme,thisisallme,,0,23,,0,23,"['news', 'politics', 'worldnews']",1,train
+tigerscomeatnight,tigerscomeatnight,,0,128,,44,84,"['europe', 'news', 'politics', 'worldnews']",1,train
+tim_shaw_ducky,tim_shaw_ducky,,0,4,,3,1,"['news', 'politics']",1,val
+timegrownold,timegrownold,,0,41,,6,35,"['UpliftingNews', 'europe', 'geopolitics', 'politics', 'worldnews']",1,train
+timmy24000,timmy24000,,1,232,,219,13,"['UkrainianConflict', 'europe', 'news', 'politics', 'worldnews']",1,train
+tiradia,tiradia,,0,8,,0,8,['news'],1,train
+tommygun731,tommygun731,,0,13,,10,3,"['news', 'politics', 'worldnews']",1,train
+tonethugsnharmony,tonethugsnharmony,,0,6,,4,2,"['europe', 'politics', 'worldnews']",1,train
+tootcannon,tootcannon,,0,6,,0,6,"['news', 'worldnews']",1,test
+torchit,torchit,,0,29,,3,26,"['news', 'politics', 'worldnews']",1,train
+torrencemightingale,torrencemightingale,,0,136,,13,123,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+trainwreck42,trainwreck42,,0,86,,34,52,"['news', 'politics', 'worldnews']",1,test
+transatl,transatl,,0,29,,0,29,"['Palestine', 'UkrainianConflict', 'news', 'politics', 'worldnews']",1,train
+transientbandit,transientbandit,,0,11,,0,11,['news'],1,train
+trashketweave,trashketweave,,0,6,,2,4,"['UpliftingNews', 'news']",1,train
+trashyman2004,trashyman2004,,0,72,,8,64,"['UkrainianConflict', 'europe', 'politics', 'worldnews']",1,val
+tthom1221,tthom1221,,0,85,,15,70,"['politics', 'worldnews']",1,test
+ttopster,ttopster,,0,8,,5,3,['europe'],1,train
+tunafishsam,tunafishsam,,0,55,,0,55,"['news', 'worldnews']",1,train
+turndown4wattgaming,turndown4wattgaming,,0,11,,3,8,"['UpliftingNews', 'worldnews']",1,train
+turntablism,turntablism,,0,5,,3,2,"['news', 'politics', 'worldnews']",1,train
+twenafeesh,twenafeesh,,4,176,,62,114,"['geopolitics', 'news', 'politics', 'worldnews']",1,test
+tylertman,tylertman,,0,4,,1,3,"['news', 'politics']",1,val
+uhhh_what555476384,uhhh_what555476384,,0,1568,,146,1422,"['politics', 'worldnews']",1,train
+unarmed_walrus,unarmed_walrus,,0,7,,0,7,['worldnews'],1,train
+unfairlynx,unfairlynx,,0,46,,21,25,['politics'],1,train
+urgullibl,urgullibl,,0,97,,9,88,"['Israel', 'europe', 'worldnews']",1,train
+usleo,usleo,,0,12,,2,10,"['UpliftingNews', 'worldnews']",1,train
+vegetable_review4967,vegetable_review4967,,0,13,,0,13,"['LessCredibleDefence', 'europe', 'politics', 'worldnews']",1,train
+velociraptor_anus,velociraptor_anus,,0,45,,21,24,"['news', 'politics']",1,val
+vladtheimpaler82,vladtheimpaler82,,0,12,,5,7,"['europe', 'news', 'worldnews']",1,test
+wacksonjagstaff,wacksonjagstaff,,0,20,,7,13,"['news', 'politics', 'worldnews']",1,val
+wanna_be_doc,wanna_be_doc,,0,23,,0,23,"['news', 'worldnews']",1,train
+warwick607,warwick607,,0,14,,0,14,"['news', 'politics']",1,train
+wastecadet88,wastecadet88,,0,8,,0,8,"['europe', 'politics', 'worldnews']",1,test
+wayoverpaid,wayoverpaid,,0,105,,9,96,"['news', 'politics', 'worldnews']",1,train
+whirlinggibberish,whirlinggibberish,,0,9,,0,9,['news'],1,train
+whistleridge,whistleridge,,0,145,,4,141,"['GlobalTalk', 'UkrainianConflict', 'UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",1,train
+whitakker,whitakker,,0,21,,0,21,['politics'],1,train
+willmono7,willmono7,,0,5,,1,4,"['europe', 'worldnews']",1,train
+wills2003,wills2003,,0,6,,0,6,"['politics', 'worldnews']",1,train
+wilshere10,wilshere10,,0,9,,0,9,"['news', 'politics', 'worldnews']",1,train
+wiz_kalita,wiz_kalita,,0,27,,1,26,"['europe', 'news', 'politics', 'worldnews']",1,train
+wolfdoc,wolfdoc,,0,220,,93,127,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+wombattington,wombattington,,0,10,,1,9,['news'],1,train
+woody60707,woody60707,,0,50,,16,34,"['politics', 'worldnews']",1,train
+wtfastro,wtfastro,,0,21,,7,14,"['politics', 'worldnews']",1,train
+wydeedoesq,wydeedoesq,,0,4,,1,3,['politics'],1,train
+xanxer,xanxer,,0,16,,14,2,"['europe', 'news', 'politics', 'worldnews']",1,train
+xoexohexox,xoexohexox,,0,10,,1,9,"['news', 'politics']",1,test
+xrelaht,xrelaht,,0,31,,1,30,"['UpliftingNews', 'geopolitics', 'news', 'ukraine', 'worldnews']",1,train
+xthe-legend-killerx,xthe-legend-killerx,,1,38,,3,35,"['UpliftingNews', 'news', 'politics', 'worldnews']",1,train
+xxdrummerchrisx,xxdrummerchrisx,,0,11,,5,6,['worldnews'],1,train
+yamatofuji,yamatofuji,,3,62,,29,33,"['Palestine', 'europe', 'ukraine', 'worldnews']",1,train
+yaworsky,yaworsky,,0,4,,0,4,['politics'],1,test
+yodas_lil_helper,yodas_lil_helper,,0,7,,5,2,"['news', 'politics', 'worldnews']",1,test
+youcantbserious,youcantbserious,,0,5,,0,5,"['politics', 'worldnews']",1,train
+youngsweppy,youngsweppy,,0,145,,17,128,"['UpliftingNews', 'news', 'worldnews']",1,train
+yourdailyinsanity,yourdailyinsanity,,1,3,,0,3,['news'],1,train
+yugosaki,yugosaki,,0,10,,1,9,"['news', 'worldnews']",1,val
+yungdenzel,yungdenzel,,1,3,,1,2,['news'],1,train
+zav3rmd,zav3rmd,,0,7,,5,2,"['europe', 'news', 'politics']",1,train
+zeatherz,zeatherz,,0,20,,0,20,"['news', 'politics']",1,train
+zimmer199,zimmer199,,0,7,,4,3,['politics'],1,val
+-hottiegw,-hottiegw,,0,17,,17,0,['politics'],0,train
+03madara05,03madara05,,0,27,,4,23,"['UpliftingNews', 'europe', 'news', 'worldnews']",0,train
+0loveanonymous0,0loveanonymous0,,4,66,,40,26,"['Israel', 'news', 'politics', 'worldnews']",0,train
+2407s4life,2407s4life,,0,7,,3,4,['politics'],0,train
+420cherubi,420cherubi,,0,4,,0,4,['politics'],0,train
+_cherryglow,_cherryglow,,0,6,,0,6,['politics'],0,train
+_glowwchick,_glowwchick,,0,6,,0,6,['politics'],0,train
+_lushcherii,_lushcherii,,0,4,,0,4,['politics'],0,train
+_mirabloom_,_mirabloom_,,0,16,,16,0,['europe'],0,val
+_pastelwish,_pastelwish,,0,25,,25,0,['europe'],0,test
+_sereneblush,_sereneblush,,0,5,,4,1,['politics'],0,train
+_sweetnesstease,_sweetnesstease,,0,4,,0,4,['politics'],0,train
+_the_flying_elvis_,_the_flying_elvis_,,0,5,,4,1,"['news', 'worldnews']",0,train
+aary261,aary261,,0,23,,7,16,"['europe', 'news']",0,test
+abbreviationsnew764,abbreviationsnew764,,0,5,,3,2,['politics'],0,train
+abr8792,abr8792,,0,4,,0,4,"['europe', 'worldnews']",0,train
+abvgdeika,abvgdeika,,0,12,,0,12,['news'],0,train
+acl-ir,acl-ir,,0,4,,0,4,['worldnews'],0,train
+acornvale_squirrel,acornvale_squirrel,,0,4,,0,4,['politics'],0,val
+acrobatic-arrival448,acrobatic-arrival448,,0,10,,0,10,"['politics', 'worldnews']",0,val
+actonace,actonace,,1,9,,5,4,"['news', 'politics']",0,val
+actualemployment4513,actualemployment4513,,0,8,,0,8,['politics'],0,train
+additional-class1056,additional-class1056,,0,5,,2,3,['politics'],0,train
+adept-attractive,adept-attractive,,6,1,,0,1,"['politics', 'worldnews']",0,train
+admirable-plenty9146,admirable-plenty9146,,0,13,,13,0,['europe'],0,val
+admiralbojangles,admiralbojangles,,0,14,,1,13,"['europe', 'news', 'worldnews']",0,train
+adorable_annablack,adorable_annablack,,0,11,,11,0,['politics'],0,train
+adorable_sweety-64,adorable_sweety-64,,0,11,,0,11,['politics'],0,val
+adorableformalty,adorableformalty,,0,4,,4,0,['politics'],0,train
+adorablegoodies,adorablegoodies,,0,21,,13,8,['politics'],0,train
+adorablesandy,adorablesandy,,0,7,,7,0,['politics'],0,val
+adroyal2913,adroyal2913,,0,10,,0,10,['politics'],0,train
+advancedaverage,advancedaverage,,0,37,,0,37,"['UpliftingNews', 'news', 'politics']",0,test
+adventurous-hat919,adventurous-hat919,,0,8,,0,8,['UkrainianConflict'],0,train
+adventurous-wing5449,adventurous-wing5449,,0,11,,1,10,"['europe', 'news', 'worldnews']",0,train
+adventurous_crab_0,adventurous_crab_0,,0,126,,67,59,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",0,test
+affectionate_law2772,affectionate_law2772,,0,18,,8,10,"['politics', 'worldnews']",0,test
+aggravating-olive45,aggravating-olive45,,0,4,,4,0,['politics'],0,train
+aggravating_pin1561,aggravating_pin1561,,0,5,,0,5,['politics'],0,train
+aggressivehottie,aggressivehottie,,0,8,,8,0,['politics'],0,train
+aggressivetune7284,aggressivetune7284,,0,5,,2,3,['politics'],0,train
+agilebe,agilebe,,0,4,,4,0,['politics'],0,train
+agreeable-box-6505,agreeable-box-6505,,0,4,,4,0,['politics'],0,test
+agreeablefly4550,agreeablefly4550,,0,5,,0,5,['politics'],0,val
+ai_xen,ai_xen,,0,5,,3,2,['politics'],0,train
+airpodsandass,airpodsandass,,0,6,,6,0,"['UpliftingNews', 'europe', 'politics']",0,test
+airrevenant,airrevenant,,0,15,,10,5,"['news', 'politics', 'worldnews']",0,val
+alderis,alderis,,0,11,,0,11,"['news', 'worldnews']",0,val
+alexor1976,alexor1976,,0,8,,0,8,['worldnews'],0,test
+alivead4274,alivead4274,,0,6,,6,0,"['politics', 'worldnews']",0,test
+almost_pur3,almost_pur3,,0,10,,0,10,['politics'],0,train
+alone_barracuda7197,alone_barracuda7197,,0,13,,2,11,['worldnews'],0,test
+alpinespindle,alpinespindle,,0,14,,13,1,['politics'],0,train
+alternative-842,alternative-842,,0,4,,0,4,"['europe', 'politics', 'worldnews']",0,train
+alternative_way_4528,alternative_way_4528,,6,0,,0,0,"['geopolitics', 'news', 'worldnews']",0,val
+alternativeshoe7599,alternativeshoe7599,,0,9,,9,0,"['politics', 'worldnews']",0,train
+alternattr,alternattr,,0,5,,5,0,['politics'],0,val
+altheasoultear,altheasoultear,,0,5,,1,4,"['europe', 'worldnews']",0,train
+altruistic_golf_8191,altruistic_golf_8191,,0,5,,0,5,['politics'],0,val
+amethyst_ceres,amethyst_ceres,,0,8,,8,0,['politics'],0,train
+amoroustot,amoroustot,,0,26,,12,14,['politics'],0,test
+amy_sport,amy_sport,,19,66,,55,11,"['news', 'politics', 'worldnews']",0,train
+amywilliamse,amywilliamse,,0,28,,27,1,"['europe', 'politics']",0,test
+angelcrush_,angelcrush_,,0,9,,0,9,['politics'],0,train
+angeliccdream_,angeliccdream_,,0,6,,0,6,['politics'],0,train
+annual_event_6111,annual_event_6111,,0,7,,5,2,['worldnews'],0,train
+annualno7920,annualno7920,,0,7,,4,3,['politics'],0,val
+ansmo,ansmo,,0,6,,5,1,"['news', 'politics', 'worldnews']",0,train
+any_expression_6118,any_expression_6118,,0,4,,4,0,['worldnews'],0,train
+any_record5042,any_record5042,,0,4,,0,4,['politics'],0,val
+anzire,anzire,,0,4,,3,1,"['news', 'worldnews']",0,train
+apkuhl,apkuhl,,0,7,,7,0,['UpliftingNews'],0,train
+applesuger,applesuger,,0,5,,5,0,"['politics', 'worldnews']",0,val
+apprehensivebead,apprehensivebead,,0,5,,5,0,['politics'],0,train
+apprehensiveennd,apprehensiveennd,,0,4,,4,0,['politics'],0,train
+ariaglowlit,ariaglowlit,,0,7,,2,5,['politics'],0,train
+ariak,ariak,,0,112,,11,101,['politics'],0,train
+arkablida,arkablida,,0,5,,5,0,"['politics', 'worldnews']",0,train
+aromatic_extension93,aromatic_extension93,,0,15,,0,15,['worldnews'],0,train
+arousingmoan,arousingmoan,,0,14,,0,14,['politics'],0,train
+artesec663,artesec663,,2,4,,1,3,"['news', 'politics']",0,train
+artistic-argument989,artistic-argument989,,17,3,,3,0,"['Israel', 'IsraelPalestine', 'LessCredibleDefence', 'UkrainianConflict', 'europe', 'geopolitics', 'news', 'politics', 'ukraine', 'worldnews']",0,train
+artistic-tara,artistic-tara,,0,8,,0,8,['politics'],0,train
+ashylarry_,ashylarry_,,0,7,,0,7,['politics'],0,train
+associationsuch2674,associationsuch2674,,0,12,,7,5,['politics'],0,train
+assyrian1138,assyrian1138,,0,15,,5,10,"['news', 'politics', 'worldnews']",0,train
+astronomeroutside146,astronomeroutside146,,0,4,,4,0,"['news', 'politics', 'worldnews']",0,train
+atlantiscrooks,atlantiscrooks,,0,5,,2,3,"['UpliftingNews', 'europe', 'worldnews']",0,val
+attitudedefiants,attitudedefiants,,6,0,,0,0,"['politics', 'worldnews']",0,train
+aureatemeadow,aureatemeadow,,0,7,,5,2,['worldnews'],0,train
+auri_lynne,auri_lynne,,0,7,,7,0,"['UpliftingNews', 'politics']",0,val
+auriel_nyra,auriel_nyra,,0,4,,4,0,['politics'],0,train
+aurorawirsp,aurorawirsp,,0,18,,18,0,['politics'],0,train
+automatic_subject463,automatic_subject463,,11,0,,0,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,val
+azesvalla,azesvalla,,0,4,,4,0,"['europe', 'politics', 'worldnews']",0,test
+azurfant,azurfant,,0,8,,7,1,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+b3t3n0ire,b3t3n0ire,,0,6,,5,1,"['UkrainianConflict', 'europe', 'ukraine']",0,val
+babalered,babalered,,0,9,,2,7,"['news', 'worldnews']",0,train
+back2theroutine,back2theroutine,,0,4,,4,0,['worldnews'],0,train
+background_chip_3460,background_chip_3460,,0,8,,0,8,['politics'],0,train
+background_wrap_5794,background_wrap_5794,,0,7,,7,0,['politics'],0,train
+baegoeswild,baegoeswild,,0,22,,22,0,['politics'],0,train
+bam-ri,bam-ri,,0,6,,4,2,['worldnews'],0,train
+bandiplia,bandiplia,,0,14,,13,1,"['europe', 'news', 'politics', 'worldnews']",0,train
+bangkokexpress,bangkokexpress,,0,6,,6,0,"['UpliftingNews', 'politics']",0,train
+bannedwith1milkarma,bannedwith1milkarma,,1,477,,116,361,"['europe', 'news', 'worldnews']",0,train
+bariwhiteexx,bariwhiteexx,,0,9,,8,1,['politics'],0,train
+baseball9292,baseball9292,,1,10,,6,4,"['politics', 'worldnews']",0,train
+bbycutiepiex,bbycutiepiex,,0,27,,27,0,['politics'],0,test
+be0ulve,be0ulve,,0,5,,2,3,"['europe', 'news', 'worldnews']",0,train
+beautiful-sugar_72,beautiful-sugar_72,,0,4,,0,4,['politics'],0,train
+beautifullmist,beautifullmist,,0,6,,1,5,['politics'],0,train
+beautifulteats,beautifulteats,,0,28,,4,24,['politics'],0,train
+behrhunter,behrhunter,,0,10,,0,10,"['europe', 'news', 'politics', 'ukraine']",0,val
+belleedew,belleedew,,0,4,,0,4,['politics'],0,train
+belleefluff,belleefluff,,0,5,,2,3,['politics'],0,train
+benbequer,benbequer,,0,5,,0,5,['worldnews'],0,train
+bentobus,bentobus,,0,18,,1,17,"['politics', 'worldnews']",0,train
+berrybursar,berrybursar,,0,4,,4,0,['politics'],0,train
+berrybyte-,berrybyte-,,0,5,,5,0,['politics'],0,train
+bertayes,bertayes,,0,4,,4,0,"['news', 'politics', 'worldnews']",0,train
+better_ad898,better_ad898,,1,222,,77,145,"['Israel', 'europe', 'news', 'politics', 'worldnews']",0,train
+beyondthefram,beyondthefram,,0,5,,5,0,['politics'],0,val
+bicyclefit440,bicyclefit440,,0,11,,11,0,"['politics', 'worldnews']",0,test
+big-ship4267,big-ship4267,,0,8,,8,0,"['europe', 'news']",0,train
+big_description8856,big_description8856,,0,6,,6,0,"['politics', 'worldnews']",0,test
+big_glass3653,big_glass3653,,0,83,,69,14,"['europe', 'news']",0,train
+bigbutterg,bigbutterg,,0,4,,0,4,['politics'],0,train
+bildowarrior6,bildowarrior6,,0,6,,3,3,"['politics', 'worldnews']",0,train
+billydlt,billydlt,,0,6,,6,0,['europe'],0,train
+birch_drips,birch_drips,,0,8,,0,8,['politics'],0,val
+birchblossom_,birchblossom_,,0,4,,4,0,['UpliftingNews'],0,train
+bitterbedroomm,bitterbedroomm,,0,4,,4,0,['politics'],0,train
+bjran8888,bjran8888,,0,58,,14,44,"['UkrainianConflict', 'news', 'politics']",0,val
+blankypop,blankypop,,0,9,,0,9,"['news', 'politics']",0,train
+bloommyspark,bloommyspark,,0,7,,0,7,['politics'],0,train
+blossombitebeauty,blossombitebeauty,,0,18,,15,3,['politics'],0,train
+blossomglowup,blossomglowup,,0,5,,5,0,['politics'],0,train
+blue_pawlonia,blue_pawlonia,,6,0,,0,0,['worldnews'],0,train
+blushingonpurpose,blushingonpurpose,,0,25,,25,0,['politics'],0,train
+blushmode622,blushmode622,,0,22,,22,0,['politics'],0,train
+blushoverridel,blushoverridel,,0,22,,21,1,['politics'],0,train
+boldgirlstrike,boldgirlstrike,,0,5,,3,2,['politics'],0,train
+boner_supreme,boner_supreme,,0,5,,0,5,['worldnews'],0,train
+boo_jum,boo_jum,,0,53,,0,53,['politics'],0,val
+bookworm_202,bookworm_202,,0,5,,3,2,['europe'],0,train
+boomersoonerfut,boomersoonerfut,,0,30,,2,28,"['politics', 'worldnews']",0,train
+bootylicious-bagel,bootylicious-bagel,,0,4,,4,0,['politics'],0,train
+bootyliciousram,bootyliciousram,,0,7,,7,0,"['europe', 'politics']",0,train
+bootyquakedestroyer,bootyquakedestroyer,,0,6,,6,0,['politics'],0,train
+boring-mulberry-2895,boring-mulberry-2895,,0,5,,0,5,['politics'],0,train
+born-interview1324,born-interview1324,,0,12,,12,0,"['europe', 'politics']",0,train
+braf-d-log,braf-d-log,,0,4,,1,3,['politics'],0,val
+breadstickbaddie,breadstickbaddie,,0,6,,6,0,['politics'],0,train
+breathingproject,breathingproject,,0,10,,2,8,['politics'],0,train
+brief-distance7702,brief-distance7702,,0,4,,0,4,['politics'],0,train
+brigolamdo,brigolamdo,,0,5,,5,0,"['europe', 'politics']",0,train
+bristol__key,bristol__key,,0,4,,4,0,['worldnews'],0,train
+browniebunny-,browniebunny-,,0,8,,8,0,['politics'],0,train
+brugaco,brugaco,,0,4,,4,0,['europe'],0,val
+brunettequeen07,brunettequeen07,,0,26,,26,0,['politics'],0,test
+bubblebandit-,bubblebandit-,,0,6,,4,2,['politics'],0,val
+bubblesnbralette,bubblesnbralette,,0,20,,0,20,['politics'],0,train
+bubbly_duty_6291,bubbly_duty_6291,,0,4,,0,4,['politics'],0,test
+bubblyysyrupp,bubblyysyrupp,,0,4,,0,4,['politics'],0,train
+bunbunluvly,bunbunluvly,,0,6,,6,0,['politics'],0,train
+bunnyyblushh,bunnyyblushh,,0,8,,0,8,['politics'],0,test
+bunsmcnuggets,bunsmcnuggets,,0,4,,1,3,['politics'],0,train
+burnaboy_233,burnaboy_233,,0,29,,2,27,"['Israel', 'europe']",0,train
+business_mortgage8,business_mortgage8,,0,28,,27,1,['europe'],0,val
+businessbreads,businessbreads,,0,6,,5,1,['politics'],0,train
+buttercupblink,buttercupblink,,0,5,,0,5,['politics'],0,train
+buttmasterduit,buttmasterduit,,0,6,,0,6,"['news', 'worldnews']",0,test
+callaever,callaever,,0,6,,6,0,['politics'],0,train
+calmszephyr,calmszephyr,,10,0,,0,0,"['politics', 'worldnews']",0,val
+campuslunarian,campuslunarian,,0,8,,4,4,['politics'],0,test
+canadop,canadop,,0,6,,4,2,['news'],0,train
+candy_tail,candy_tail,,0,16,,7,9,['politics'],0,val
+candyc0re-,candyc0re-,,0,10,,9,1,['politics'],0,train
+cantaloupethis1217,cantaloupethis1217,,0,6,,6,0,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+cantrip_,cantrip_,,0,14,,0,14,"['politics', 'worldnews']",0,train
+careful-mousse-2575,careful-mousse-2575,,0,5,,5,0,['politics'],0,train
+casual_scroller_00,casual_scroller_00,,0,4,,2,2,['worldnews'],0,test
+catgirlglowup,catgirlglowup,,0,5,,0,5,['politics'],0,val
+catxwomann,catxwomann,,0,6,,0,6,['politics'],0,train
+caughtmidflirt,caughtmidflirt,,0,17,,17,0,['politics'],0,train
+caughtyourvibe,caughtyourvibe,,0,14,,14,0,['politics'],0,train
+centagon,centagon,,0,9,,0,9,"['news', 'worldnews']",0,train
+cerealsorority,cerealsorority,,0,13,,13,0,['politics'],0,train
+cgil93,cgil93,,0,11,,0,11,['worldnews'],0,test
+chairdesktable,chairdesktable,,0,4,,1,3,['Palestine'],0,train
+chaoschiffon,chaoschiffon,,0,4,,4,0,['politics'],0,train
+chaosdollll,chaosdollll,,0,15,,15,0,['politics'],0,test
+charlotte32-,charlotte32-,,0,12,,12,0,['worldnews'],0,train
+charlotteturner,charlotteturner,,5,0,,0,0,['worldnews'],0,train
+charm-rush,charm-rush,,0,18,,18,0,['politics'],0,train
+charmingdreamgirl,charmingdreamgirl,,0,4,,4,0,['europe'],0,train
+cheekycaramel31,cheekycaramel31,,0,5,,5,0,"['UpliftingNews', 'politics']",0,val
+cheekycharam,cheekycharam,,0,55,,19,36,['politics'],0,train
+cheekyfever,cheekyfever,,0,18,,7,11,['politics'],0,train
+chemical-cry7006,chemical-cry7006,,0,7,,0,7,['politics'],0,test
+cherrryangels,cherrryangels,,0,18,,0,18,['politics'],0,train
+cherryboombabe,cherryboombabe,,0,5,,0,5,['politics'],0,train
+cherrycheekycharm,cherrycheekycharm,,0,8,,7,1,['politics'],0,train
+cherrydefiantl,cherrydefiantl,,0,9,,9,0,['politics'],0,train
+cherryglowgiggles,cherryglowgiggles,,0,6,,3,3,['politics'],0,train
+cherryyuki-,cherryyuki-,,0,5,,4,1,['politics'],0,train
+cheungyd,cheungyd,,0,5,,5,0,['europe'],0,train
+childhood907,childhood907,,0,4,,4,0,['politics'],0,train
+chilicheesechick,chilicheesechick,,0,21,,21,0,['politics'],0,train
+chit11,chit11,,0,9,,0,9,"['news', 'worldnews']",0,train
+cimeran,cimeran,,0,8,,1,7,"['news', 'politics', 'worldnews']",0,train
+cindernoter,cindernoter,,0,4,,2,2,['politics'],0,train
+city_of_lunari,city_of_lunari,,0,22,,1,21,"['news', 'politics', 'worldnews']",0,train
+civil-salamander1737,civil-salamander1737,,0,6,,0,6,['politics'],0,train
+ckacceo,ckacceo,,0,38,,31,7,"['europe', 'politics', 'worldnews']",0,train
+clandestine_smile,clandestine_smile,,0,4,,1,3,['politics'],0,train
+claramirth,claramirth,,0,5,,4,1,['politics'],0,train
+classy-candy_84,classy-candy_84,,0,17,,0,17,['politics'],0,train
+clermeso,clermeso,,0,5,,5,0,"['news', 'politics', 'worldnews']",0,train
+clingylabia,clingylabia,,0,31,,13,18,['politics'],0,train
+clityselene,clityselene,,0,29,,11,18,['politics'],0,train
+cloud1445,cloud1445,,0,34,,8,26,"['europe', 'news', 'politics', 'worldnews']",0,train
+cloudpetalli,cloudpetalli,,0,7,,4,3,['politics'],0,train
+cloudsnicket,cloudsnicket,,0,5,,0,5,['politics'],0,train
+cloudyroses11_,cloudyroses11_,,0,7,,0,7,['politics'],0,val
+cobaltpotato,cobaltpotato,,0,5,,1,4,"['UpliftingNews', 'news']",0,train
+cocoa_panic,cocoa_panic,,0,4,,0,4,['politics'],0,train
+cocoacoed,cocoacoed,,0,13,,13,0,['politics'],0,train
+cocoacutie-,cocoacutie-,,0,4,,4,0,['politics'],0,train
+codex-07,codex-07,,0,54,,52,2,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",0,train
+cold-ad-7678,cold-ad-7678,,0,17,,17,0,['politics'],0,test
+coldettuce,coldettuce,,0,4,,4,0,['politics'],0,val
+coldfeet8,coldfeet8,,0,42,,4,38,"['Palestine', 'europe', 'geopolitics', 'news', 'worldnews']",0,test
+comfortablegals,comfortablegals,,5,0,,0,0,"['politics', 'worldnews']",0,train
+commercial-web751,commercial-web751,,0,4,,0,4,['politics'],0,train
+commercial_pop8919,commercial_pop8919,,0,5,,1,4,['politics'],0,train
+commercialtriumph,commercialtriumph,,4,0,,0,0,"['politics', 'ukraine', 'worldnews']",0,train
+competitive_path5663,competitive_path5663,,0,4,,1,3,"['news', 'politics', 'worldnews']",0,train
+complete_status_4112,complete_status_4112,,0,5,,0,5,['politics'],0,val
+complex-display-8322,complex-display-8322,,0,8,,8,0,"['europe', 'news']",0,val
+complexcod9077,complexcod9077,,5,0,,0,0,"['news', 'worldnews']",0,val
+constant_skin9660,constant_skin9660,,0,4,,0,4,['politics'],0,test
+content-room6040,content-room6040,,0,9,,0,9,['politics'],0,val
+content_statement356,content_statement356,,0,5,,4,1,['politics'],0,test
+cookiecrushxx,cookiecrushxx,,0,4,,4,0,['politics'],0,train
+cookiecumlaude,cookiecumlaude,,0,8,,8,0,['politics'],0,train
+coolchiic,coolchiic,,0,5,,2,3,['politics'],0,train
+corious_miriam,corious_miriam,,0,54,,15,39,['politics'],0,train
+corporeal_weenie,corporeal_weenie,,0,5,,1,4,"['politics', 'worldnews']",0,train
+correct_leader_3256,correct_leader_3256,,0,10,,10,0,"['news', 'politics', 'worldnews']",0,train
+cosmic_sasha,cosmic_sasha,,6,0,,0,0,['worldnews'],0,val
+cottonbramble,cottonbramble,,0,6,,6,0,['politics'],0,train
+coyandchaotic,coyandchaotic,,0,4,,2,2,['politics'],0,train
+coywithconfidence,coywithconfidence,,0,6,,6,0,['politics'],0,train
+cozymeltflirtee,cozymeltflirtee,,0,23,,14,9,['politics'],0,train
+cozzzy96,cozzzy96,,0,16,,3,13,"['europe', 'ukraine', 'worldnews']",0,train
+cr1spy28,cr1spy28,,0,23,,0,23,"['news', 'worldnews']",0,val
+crashbandyh,crashbandyh,,0,5,,1,4,"['news', 'worldnews']",0,train
+crazyfirefighter7533,crazyfirefighter7533,,0,4,,0,4,['politics'],0,test
+crazykitty123,crazykitty123,,0,52,,49,3,"['news', 'politics']",0,test
+creamyfunbags,creamyfunbags,,0,25,,11,14,['politics'],0,val
+creative-alfalfa-317,creative-alfalfa-317,,0,29,,28,1,"['europe', 'news']",0,train
+crispy-cheeks,crispy-cheeks,,0,7,,7,0,"['UpliftingNews', 'europe', 'politics']",0,train
+crispynoodle_,crispynoodle_,,0,6,,6,0,"['europe', 'politics']",0,val
+crushstatics,crushstatics,,0,6,,6,0,['politics'],0,val
+ctennessen,ctennessen,,0,15,,5,10,"['news', 'politics', 'worldnews']",0,test
+cuddlethenrun,cuddlethenrun,,0,10,,10,0,['politics'],0,test
+cupcakecloud-,cupcakecloud-,,0,9,,9,0,['politics'],0,train
+cupcakemoon_,cupcakemoon_,,0,5,,0,5,['politics'],0,train
+cupidsnuggly,cupidsnuggly,,0,8,,8,0,['politics'],0,train
+curvydame,curvydame,,0,14,,6,8,['politics'],0,train
+cute_mariaa,cute_mariaa,,0,15,,14,1,['politics'],0,train
+cutiefitndnaked,cutiefitndnaked,,0,68,,68,0,['politics'],0,train
+cyhawkwrnl,cyhawkwrnl,,0,21,,10,11,['politics'],0,test
+dailysfunny,dailysfunny,,2,3,,3,0,"['UpliftingNews', 'geopolitics']",0,val
+daisydrivez,daisydrivez,,0,4,,4,0,['politics'],0,train
+damicool,damicool,,0,12,,6,6,"['news', 'politics', 'worldnews']",0,val
+dan888888,dan888888,,0,7,,0,7,"['europe', 'news', 'worldnews']",0,train
+dapperdouble666,dapperdouble666,,0,4,,4,0,"['europe', 'news', 'politics']",0,train
+daringcutiedew,daringcutiedew,,0,44,,10,34,['politics'],0,train
+datapattern-,datapattern-,,0,21,,21,0,['politics'],0,test
+daycommon2162,daycommon2162,,0,25,,11,14,['politics'],0,test
+dazzlinggina,dazzlinggina,,0,19,,7,12,['politics'],0,train
+dbez81,dbez81,,0,5,,4,1,"['politics', 'worldnews']",0,train
+deanootzplayz,deanootzplayz,,0,4,,2,2,"['news', 'politics']",0,val
+dedamtl,dedamtl,,0,34,,6,28,"['news', 'politics', 'worldnews']",0,train
+defectiveengineer,defectiveengineer,,0,9,,1,8,"['news', 'politics']",0,train
+defiant_size5991,defiant_size5991,,0,7,,7,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+defiantpersimmo,defiantpersimmo,,0,11,,10,1,['politics'],0,train
+delicategina,delicategina,,0,27,,9,18,['politics'],0,train
+delicious-egg7566,delicious-egg7566,,12,0,,0,0,['worldnews'],0,train
+delicious-newt-6355,delicious-newt-6355,,0,5,,0,5,['politics'],0,train
+desert_dahlia,desert_dahlia,,0,11,,4,7,['politics'],0,val
+desijizz,desijizz,,0,8,,8,0,['politics'],0,test
+detectiveswimming84,detectiveswimming84,,0,7,,0,7,['politics'],0,train
+devilish-lavanya,devilish-lavanya,,1,22,,1,21,['worldnews'],0,test
+dew_defiant,dew_defiant,,0,6,,0,6,['politics'],0,train
+dirty_fondant,dirty_fondant,,0,16,,10,6,['politics'],0,test
+divvaaivory,divvaaivory,,0,4,,0,4,['politics'],0,train
+djbfsu1,djbfsu1,,0,16,,13,3,"['politics', 'worldnews']",0,train
+djrednight,djrednight,,0,5,,4,1,['politics'],0,test
+dnyanesh31e,dnyanesh31e,,0,23,,14,9,"['UpliftingNews', 'europe', 'politics']",0,train
+dobrodude,dobrodude,,0,34,,15,19,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,test
+dolldiary_pixels,dolldiary_pixels,,0,4,,0,4,['politics'],0,train
+dollfantasy_,dollfantasy_,,0,5,,0,5,['politics'],0,test
+dottiegleam,dottiegleam,,0,6,,0,6,['politics'],0,val
+downcat,downcat,,0,4,,0,4,['worldnews'],0,val
+downtown-finish8073,downtown-finish8073,,0,4,,4,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+downydreamer,downydreamer,,0,5,,0,5,['politics'],0,train
+dramatic_storage1990,dramatic_storage1990,,0,16,,0,16,['politics'],0,train
+dramaticproject2218,dramaticproject2218,,0,5,,0,5,['politics'],0,train
+dreambytel,dreambytel,,0,5,,5,0,['politics'],0,val
+drg19565,drg19565,,0,5,,5,0,"['politics', 'worldnews']",0,test
+dropola,dropola,,0,5,,5,0,"['news', 'politics']",0,train
+dudemjolk,dudemjolk,,0,7,,7,0,"['europe', 'news', 'worldnews']",0,train
+dudewhoknows_stuff,dudewhoknows_stuff,,6,0,,0,0,"['news', 'worldnews']",0,train
+dudeyumi,dudeyumi,,0,11,,11,0,['Palestine'],0,train
+due-abies2925,due-abies2925,,0,4,,0,4,['politics'],0,train
+duetemperaturet,duetemperaturet,,0,10,,10,0,['politics'],0,train
+duewarthog6680,duewarthog6680,,0,6,,0,6,['politics'],0,val
+duglarri,duglarri,,0,40,,26,14,"['news', 'worldnews']",0,train
+dulacimim,dulacimim,,0,6,,6,0,"['politics', 'worldnews']",0,train
+dumplingdata,dumplingdata,,0,5,,5,0,['politics'],0,test
+dumpstersnackdiva,dumpstersnackdiva,,0,13,,13,0,['politics'],0,test
+dusk_mori69,dusk_mori69,,0,5,,2,3,['politics'],0,val
+duskdreamland,duskdreamland,,0,10,,0,10,['politics'],0,train
+duskvanta,duskvanta,,0,5,,5,0,['politics'],0,train
+dustdevinadia,dustdevinadia,,0,10,,8,2,['politics'],0,train
+dustfelted,dustfelted,,0,23,,23,0,['politics'],0,train
+dustybucket,dustybucket,,0,34,,0,34,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+easy_feedback5361,easy_feedback5361,,0,8,,8,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+echoingelysium,echoingelysium,,0,42,,36,6,['politics'],0,val
+economy_wolverine_84,economy_wolverine_84,,0,7,,7,0,['politics'],0,train
+ecstatic-ad9667,ecstatic-ad9667,,0,7,,7,0,"['politics', 'worldnews']",0,train
+educational-might923,educational-might923,,0,4,,0,4,['politics'],0,test
+educational_set6611,educational_set6611,,0,4,,0,4,['politics'],0,train
+egechem,egechem,,0,15,,5,10,"['news', 'politics', 'worldnews']",0,train
+ejwp,ejwp,,1,26,,8,18,"['news', 'ukraine']",0,train
+elarivyx,elarivyx,,0,7,,0,7,['politics'],0,train
+elderberry_petal,elderberry_petal,,0,12,,8,4,['politics'],0,train
+electrical-diet2442,electrical-diet2442,,0,26,,25,1,"['europe', 'politics']",0,train
+electrical_buddys,electrical_buddys,,7,1,,1,0,"['politics', 'ukraine', 'worldnews']",0,val
+electricalemue,electricalemue,,0,17,,15,2,['politics'],0,train
+electronic-chain1409,electronic-chain1409,,0,6,,0,6,['politics'],0,train
+electronic-star-5931,electronic-star-5931,,0,4,,4,0,"['UpliftingNews', 'politics', 'worldnews']",0,train
+elegance-shore,elegance-shore,,0,13,,13,0,['politics'],0,val
+elegant-clock-5516,elegant-clock-5516,,0,4,,4,0,"['politics', 'worldnews']",0,train
+elegant-way4853,elegant-way4853,,0,5,,0,5,['politics'],0,train
+elementarsu,elementarsu,,1,3,,3,0,['worldnews'],0,train
+elizabeththefourth,elizabeththefourth,,0,36,,6,30,"['UpliftingNews', 'europe', 'news', 'politics', 'worldnews']",0,test
+elliee4456,elliee4456,,0,10,,10,0,['politics'],0,train
+elperdedor4,elperdedor4,,0,4,,2,2,['news'],0,train
+elrabrel,elrabrel,,0,14,,14,0,"['news', 'politics']",0,test
+embarrassed-rush2310,embarrassed-rush2310,,0,46,,46,0,"['news', 'politics', 'worldnews']",0,train
+emotional-boat-4671,emotional-boat-4671,,0,41,,7,34,"['news', 'politics']",0,train
+emptytraincorner,emptytraincorner,,0,9,,9,0,"['politics', 'worldnews']",0,train
+enddream,enddream,,0,9,,0,9,"['news', 'politics', 'worldnews']",0,train
+enough_vehicle_8149,enough_vehicle_8149,,0,26,,17,9,"['news', 'worldnews']",0,val
+enougherotics,enougherotics,,4,0,,0,0,['worldnews'],0,val
+enticingnectar,enticingnectar,,0,20,,14,6,['politics'],0,train
+eroticmaria,eroticmaria,,0,28,,8,20,['politics'],0,test
+estrellepriesty,estrellepriesty,,0,25,,8,17,['politics'],0,train
+ethereal_evergreens,ethereal_evergreens,,6,0,,0,0,['worldnews'],0,train
+etork0925,etork0925,,0,14,,12,2,"['UkrainianConflict', 'news', 'politics', 'worldnews']",0,train
+every-tie2650,every-tie2650,,0,6,,4,2,['politics'],0,test
+every_needleworker27,every_needleworker27,,0,4,,4,0,"['europe', 'politics', 'worldnews']",0,val
+ewerdna,ewerdna,,0,4,,0,4,"['politics', 'worldnews']",0,train
+exact_back_6606,exact_back_6606,,0,5,,0,5,['politics'],0,test
+excellent_bunch_6342,excellent_bunch_6342,,0,5,,4,1,"['politics', 'worldnews']",0,train
+excellent_copy4646,excellent_copy4646,,4,8,,2,6,"['europe', 'politics', 'worldnews']",0,train
+excellent_kangaroo_4,excellent_kangaroo_4,,0,12,,2,10,['europe'],0,train
+existing-guard6080,existing-guard6080,,0,6,,6,0,"['europe', 'politics']",0,train
+exodia_the_salty,exodia_the_salty,,0,28,,19,9,"['europe', 'politics', 'worldnews']",0,test
+expensive-trade2803,expensive-trade2803,,0,8,,8,0,"['europe', 'politics']",0,train
+exquisitecove,exquisitecove,,0,6,,0,6,['politics'],0,train
+extensionsubje,extensionsubje,,0,7,,7,0,['politics'],0,train
+faint_purrfect,faint_purrfect,,0,14,,0,14,['politics'],0,train
+fair_spread_2439,fair_spread_2439,,0,4,,1,3,['politics'],0,train
+faithlessness2hot,faithlessness2hot,,0,5,,5,0,['politics'],0,val
+falmera,falmera,,0,4,,4,0,['politics'],0,val
+familiar_vacation366,familiar_vacation366,,4,0,,0,0,['news'],0,test
+fares_wavezz,fares_wavezz,,0,24,,24,0,['Palestine'],0,train
+favorius,favorius,,0,4,,1,3,"['europe', 'worldnews']",0,train
+fawnnyybloomm,fawnnyybloomm,,0,8,,0,8,['politics'],0,train
+fearless-egg-6646,fearless-egg-6646,,0,8,,8,0,"['Palestine', 'news', 'politics', 'worldnews']",0,val
+feathermaple_,feathermaple_,,0,5,,2,3,['worldnews'],0,val
+feeling-maybe505,feeling-maybe505,,0,5,,5,0,"['politics', 'worldnews']",0,train
+feelingmammoth4133,feelingmammoth4133,,0,6,,6,0,"['europe', 'politics']",0,train
+fiercetatty,fiercetatty,,0,28,,14,14,['politics'],0,train
+figuzenta,figuzenta,,0,4,,4,0,"['politics', 'worldnews']",0,test
+fingersilly,fingersilly,,0,7,,0,7,['europe'],0,train
+fit_taste_6746,fit_taste_6746,,0,9,,0,9,['politics'],0,val
+fitmoana,fitmoana,,0,9,,1,8,['politics'],0,train
+fitzbon,fitzbon,,0,4,,1,3,"['europe', 'worldnews']",0,train
+fizzyfae-,fizzyfae-,,0,5,,5,0,"['UpliftingNews', 'politics']",0,test
+flakytasha,flakytasha,,0,26,,10,16,['politics'],0,train
+flat_connection_5079,flat_connection_5079,,0,5,,3,2,"['politics', 'worldnews']",0,train
+flat_government3912,flat_government3912,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,test
+fleuryybliss,fleuryybliss,,0,12,,0,12,['politics'],0,train
+flimsy_palpitatio,flimsy_palpitatio,,0,4,,3,1,['politics'],0,train
+flirtnowupdatelater,flirtnowupdatelater,,0,10,,0,10,['politics'],0,train
+flirtwaffle,flirtwaffle,,0,5,,2,3,['politics'],0,test
+florafirmware,florafirmware,,0,5,,5,0,"['europe', 'politics']",0,train
+floralmusee,floralmusee,,0,9,,0,9,['politics'],0,train
+floratwilightz,floratwilightz,,0,6,,6,0,['politics'],0,val
+fluffy_ferall,fluffy_ferall,,0,5,,0,5,['politics'],0,test
+fluidink,fluidink,,0,5,,0,5,['europe'],0,test
+forestsetting,forestsetting,,0,23,,5,18,['politics'],0,test
+former_guarantee_794,former_guarantee_794,,0,7,,7,0,"['news', 'politics', 'worldnews']",0,train
+foxdemonvexx,foxdemonvexx,,0,10,,10,0,['politics'],0,train
+foxkamp7785,foxkamp7785,,0,6,,0,6,"['news', 'politics']",0,test
+foxxyfae_,foxxyfae_,,0,16,,10,6,['politics'],0,train
+foxylolita,foxylolita,,0,17,,9,8,['politics'],0,train
+fragrant_bluebird469,fragrant_bluebird469,,0,7,,7,0,['politics'],0,train
+fragrant_surprise78,fragrant_surprise78,,0,7,,7,0,"['europe', 'worldnews']",0,train
+frameavailable9260,frameavailable9260,,3,21,,11,10,"['geopolitics', 'news', 'politics', 'worldnews']",0,train
+freeirishabortions,freeirishabortions,,0,22,,4,18,['IsraelPalestine'],0,train
+frequent_good1141,frequent_good1141,,0,4,,0,4,['politics'],0,train
+frogepla,frogepla,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,train
+frostedtofu,frostedtofu,,0,5,,5,0,['politics'],0,val
+fuckthefourth,fuckthefourth,,0,29,,0,29,"['news', 'politics', 'worldnews']",0,val
+fullmoon63,fullmoon63,,0,53,,48,5,"['UpliftingNews', 'politics']",0,train
+fun-flamingo-7285,fun-flamingo-7285,,0,91,,80,11,"['UpliftingNews', 'politics', 'worldnews']",0,test
+funcamel8855,funcamel8855,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,test
+funeral13twilight,funeral13twilight,,0,6,,0,6,['news'],0,train
+funny-ad3003,funny-ad3003,,0,5,,0,5,['politics'],0,train
+furahobot,furahobot,,0,4,,4,0,"['politics', 'worldnews']",0,train
+fuzzysarge,fuzzysarge,,0,17,,7,10,['politics'],0,train
+galenruthdivas,galenruthdivas,,0,6,,0,6,['politics'],0,val
+garbagecan1992,garbagecan1992,,0,33,,21,12,"['europe', 'geopolitics', 'worldnews']",0,train
+garlichumble4204,garlichumble4204,,0,6,,3,3,['worldnews'],0,train
+gentleflick,gentleflick,,0,5,,0,5,['politics'],0,train
+gentleflirt,gentleflirt,,0,5,,5,0,"['UpliftingNews', 'europe', 'politics', 'worldnews']",0,train
+gerard2100,gerard2100,,0,5,,1,4,['europe'],0,train
+gimmesilver,gimmesilver,,0,7,,0,7,['news'],0,train
+girlikeapearl_,girlikeapearl_,,10,0,,0,0,"['europe', 'worldnews']",0,train
+glammyymuse,glammyymuse,,0,9,,0,9,['politics'],0,train
+glitchymoondust,glitchymoondust,,0,4,,0,4,['politics'],0,train
+glittering_war3061,glittering_war3061,,0,6,,3,3,['politics'],0,test
+glitteringimagese,glitteringimagese,,0,4,,4,0,['politics'],0,test
+gliwoma,gliwoma,,0,5,,5,0,"['europe', 'news', 'politics']",0,train
+gloomyjoan,gloomyjoan,,0,5,,3,2,['politics'],0,train
+goldduality,goldduality,,0,4,,1,3,"['europe', 'worldnews']",0,test
+goldenwrenxx,goldenwrenxx,,0,4,,4,0,['politics'],0,train
+golvellius,golvellius,,0,133,,8,125,"['UkrainianConflict', 'europe', 'news', 'politics', 'worldnews']",0,train
+gonticho,gonticho,,0,5,,5,0,"['news', 'worldnews']",0,train
+governmentsevere8239,governmentsevere8239,,0,7,,0,7,['politics'],0,train
+gqmanoftheyear,gqmanoftheyear,,0,4,,4,0,['news'],0,train
+graceerainee,graceerainee,,0,11,,11,0,['politics'],0,train
+granolagpu,granolagpu,,0,6,,5,1,['politics'],0,train
+grayshumble,grayshumble,,0,10,,10,0,['politics'],0,train
+greaterbox8b,greaterbox8b,,0,6,,0,6,['politics'],0,train
+grillzgone-wild,grillzgone-wild,,0,6,,6,0,"['UpliftingNews', 'politics']",0,train
+grouchyelvaris,grouchyelvaris,,0,4,,1,3,['politics'],0,train
+growsxoxo,growsxoxo,,0,20,,0,20,['politics'],0,val
+guiltyunionn,guiltyunionn,,0,5,,5,0,['politics'],0,train
+gullible_pumpkin_517,gullible_pumpkin_517,,0,4,,4,0,"['politics', 'ukraine']",0,train
+gummygoddess-,gummygoddess-,,0,7,,7,0,['politics'],0,val
+hairy_local_3159,hairy_local_3159,,0,6,,6,0,['worldnews'],0,train
+hammy747,hammy747,,0,4,,3,1,"['UpliftingNews', 'europe', 'worldnews']",0,val
+happyliving5544,happyliving5544,,0,4,,0,4,['politics'],0,train
+hazelmoss_,hazelmoss_,,0,5,,5,0,['politics'],0,train
+headhurt21,headhurt21,,0,10,,7,3,"['news', 'politics']",0,test
+heavensinny,heavensinny,,1,3,,0,3,"['Palestine', 'news', 'politics']",0,test
+hedgehoghuggg,hedgehoghuggg,,0,24,,2,22,['politics'],0,train
+helpmycompbroke,helpmycompbroke,,0,6,,0,6,['politics'],0,train
+heuristichoney,heuristichoney,,0,11,,0,11,['politics'],0,test
+heybabexx,heybabexx,,0,4,,4,0,['politics'],0,train
+highkmon,highkmon,,0,41,,15,26,"['europe', 'worldnews']",0,train
+historical_safe_1597,historical_safe_1597,,0,6,,0,6,['politics'],0,train
+holldayreward,holldayreward,,0,5,,5,0,['politics'],0,val
+holloweclipse22,holloweclipse22,,0,5,,5,0,"['UpliftingNews', 'europe', 'politics']",0,train
+honest-antelope-2234,honest-antelope-2234,,0,20,,2,18,"['politics', 'worldnews']",0,train
+honeyhazard-,honeyhazard-,,0,5,,5,0,['politics'],0,train
+honeymizzle,honeymizzle,,0,5,,0,5,['politics'],0,train
+honeymoon_baby_,honeymoon_baby_,,0,7,,5,2,['politics'],0,train
+hoochiroona,hoochiroona,,0,4,,4,0,"['europe', 'news', 'politics']",0,val
+hoonteroreo,hoonteroreo,,0,67,,24,43,"['UpliftingNews', 'europe', 'news', 'politics']",0,train
+hoopsrlife,hoopsrlife,,0,24,,0,24,"['news', 'politics', 'worldnews']",0,train
+hot-precious_63,hot-precious_63,,0,8,,0,8,['politics'],0,val
+hotbooster9858,hotbooster9858,,0,36,,14,22,['europe'],0,train
+hotnoodledream,hotnoodledream,,0,6,,6,0,"['UpliftingNews', 'politics']",0,train
+hottfruit,hottfruit,,0,5,,5,0,['politics'],0,train
+huckle_babie,huckle_babie,,0,7,,7,0,['politics'],0,train
+huge_halls,huge_halls,,11,0,,0,0,"['politics', 'worldnews']",0,train
+hugehomeforboomers,hugehomeforboomers,,0,5,,5,0,"['europe', 'news']",0,train
+humble_passenger8538,humble_passenger8538,,0,6,,6,0,['politics'],0,train
+humsedx,humsedx,,0,40,,1,39,['politics'],0,train
+hurerumi,hurerumi,,0,7,,7,0,"['europe', 'politics']",0,train
+hushedhaloo,hushedhaloo,,0,8,,2,6,['politics'],0,train
+hustedglassworks,hustedglassworks,,0,7,,6,1,['politics'],0,train
+iagree2,iagree2,,2,4,,2,2,"['news', 'worldnews']",0,train
+iam_valetinacross,iam_valetinacross,,0,4,,4,0,['politics'],0,train
+icelabyrinthine,icelabyrinthine,,4,0,,0,0,"['politics', 'ukraine', 'worldnews']",0,train
+ichegligu,ichegligu,,0,8,,8,0,"['politics', 'worldnews']",0,train
+icy-succotash645,icy-succotash645,,0,8,,0,8,['politics'],0,train
+icymeasurement2480,icymeasurement2480,,0,5,,0,5,['politics'],0,train
+idix1,idix1,,0,7,,2,5,"['europe', 'news']",0,val
+ifyousaysofam,ifyousaysofam,,0,6,,0,6,"['news', 'worldnews']",0,train
+iitoffeetwirl,iitoffeetwirl,,0,4,,0,4,['politics'],0,test
+ill_independence3057,ill_independence3057,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,train
+illneverforget2015,illneverforget2015,,0,37,,28,9,"['news', 'politics', 'worldnews']",0,train
+illustrious-mix935,illustrious-mix935,,0,7,,1,6,['politics'],0,train
+illustriousesy,illustriousesy,,0,6,,6,0,['politics'],0,train
+illustriouspace155,illustriouspace155,,0,4,,0,4,['politics'],0,train
+imbalanced_libra82,imbalanced_libra82,,0,11,,1,10,['news'],0,train
+immediate_bother7808,immediate_bother7808,,0,6,,4,2,['politics'],0,train
+immediate_low3263,immediate_low3263,,0,8,,0,8,['politics'],0,test
+imnotsteven7,imnotsteven7,,0,4,,2,2,['politics'],0,train
+impossible_gur6921,impossible_gur6921,,4,0,,0,0,['ukraine'],0,val
+inboxneedsboundaries,inboxneedsboundaries,,0,10,,0,10,['politics'],0,train
+inbredlegoexpress,inbredlegoexpress,,0,6,,0,6,['europe'],0,val
+independent_tune_991,independent_tune_991,,0,8,,0,8,['politics'],0,train
+independentlymatch,independentlymatch,,0,4,,4,0,['politics'],0,train
+indicationok1405,indicationok1405,,0,11,,11,0,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+infamousebb5680,infamousebb5680,,0,8,,8,0,"['news', 'politics']",0,train
+infernothesis,infernothesis,,0,5,,5,0,['politics'],0,train
+infinite_theory3453,infinite_theory3453,,0,5,,4,1,['news'],0,train
+inner-interaction563,inner-interaction563,,0,7,,0,7,['politics'],0,val
+inner-kale-2020,inner-kale-2020,,0,29,,26,3,"['europe', 'politics']",0,train
+inner-rhubarb-1757,inner-rhubarb-1757,,0,7,,7,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+interestingstyle7013,interestingstyle7013,,0,17,,8,9,"['europe', 'news']",0,val
+introvertchicboo,introvertchicboo,,0,7,,4,3,['politics'],0,train
+island_iris,island_iris,,0,10,,1,9,['politics'],0,train
+isolynne50,isolynne50,,0,8,,8,0,['politics'],0,train
+itchy_wolf_8220,itchy_wolf_8220,,0,4,,0,4,['politics'],0,train
+iveeskiss,iveeskiss,,0,8,,8,0,['politics'],0,train
+iwillcloud,iwillcloud,,0,10,,10,0,['politics'],0,train
+jaqen_m-haag,jaqen_m-haag,,0,5,,0,5,"['news', 'politics', 'worldnews']",0,train
+jasebase87,jasebase87,,0,4,,4,0,['europe'],0,val
+jaxomind,jaxomind,,0,12,,11,1,"['europe', 'news', 'politics', 'worldnews']",0,train
+jaxxierae,jaxxierae,,0,6,,2,4,['politics'],0,train
+jdaboss4110,jdaboss4110,,0,9,,8,1,"['news', 'politics']",0,train
+jeeklema,jeeklema,,0,5,,5,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+jeepdaddy1965,jeepdaddy1965,,0,4,,4,0,['europe'],0,train
+jerryhoros,jerryhoros,,0,4,,4,0,"['politics', 'worldnews']",0,train
+jessicalacy10,jessicalacy10,,0,10,,9,1,['news'],0,train
+jfsocc,jfsocc,,0,23,,10,13,"['europe', 'news', 'politics']",0,train
+jiggle_pufff,jiggle_pufff,,0,6,,2,4,"['politics', 'worldnews']",0,train
+jingjang1,jingjang1,,0,7,,2,5,"['europe', 'worldnews']",0,train
+jmacattack626,jmacattack626,,0,78,,10,68,"['news', 'politics', 'worldnews']",0,test
+joaquin546,joaquin546,,0,10,,3,7,"['UkrainianConflict', 'news', 'politics', 'ukraine', 'worldnews']",0,train
+joujou393,joujou393,,0,9,,9,0,['europe'],0,train
+journalistagile8275,journalistagile8275,,0,11,,6,5,['politics'],0,train
+juiceepetal,juiceepetal,,0,9,,2,7,['politics'],0,val
+jumpinsnakes,jumpinsnakes,,0,6,,0,6,['worldnews'],0,val
+jumpy_chemistry_417,jumpy_chemistry_417,,0,7,,7,0,"['news', 'politics', 'ukraine', 'worldnews']",0,val
+junasparkle,junasparkle,,0,7,,5,2,['politics'],0,train
+june_7784,june_7784,,0,9,,9,0,['politics'],0,train
+juniper_dreamster,juniper_dreamster,,0,8,,7,1,['politics'],0,val
+juniperjoule,juniperjoule,,0,9,,9,0,['politics'],0,val
+justmyopin09,justmyopin09,,0,9,,0,9,['news'],0,test
+kaialoux,kaialoux,,0,6,,1,5,['politics'],0,test
+kajetaves,kajetaves,,0,5,,5,0,"['europe', 'politics']",0,train
+kaleaflow,kaleaflow,,0,14,,5,9,['politics'],0,train
+kariukigitau,kariukigitau,,0,41,,35,6,['politics'],0,val
+karmaklover,karmaklover,,0,5,,0,5,['politics'],0,train
+keksdosendieb,keksdosendieb,,0,7,,3,4,"['UpliftingNews', 'news', 'worldnews']",0,train
+key_foundation_7660,key_foundation_7660,,0,7,,0,7,['politics'],0,train
+khancap123,khancap123,,0,115,,33,82,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+kikoohrid,kikoohrid,,2,39,,0,39,['europe'],0,train
+kimchikappax,kimchikappax,,0,30,,29,1,"['politics', 'worldnews']",0,train
+kinkykoi-,kinkykoi-,,0,9,,8,1,['politics'],0,train
+kirasu76,kirasu76,,0,4,,4,0,"['news', 'worldnews']",0,train
+kissfantasy_,kissfantasy_,,0,11,,0,11,['politics'],0,train
+kittenloveskisses,kittenloveskisses,,4,0,,0,0,['politics'],0,train
+kittielips,kittielips,,0,20,,7,13,['politics'],0,train
+kittydame,kittydame,,0,27,,10,17,['politics'],0,train
+knotty_pretzel,knotty_pretzel,,0,6,,6,0,"['UpliftingNews', 'europe', 'politics']",0,train
+knowncheesecake9947,knowncheesecake9947,,0,7,,7,0,['politics'],0,val
+kojjiso,kojjiso,,0,6,,6,0,"['politics', 'worldnews']",0,train
+kooky-letter-6141,kooky-letter-6141,,0,6,,6,0,"['news', 'politics', 'ukraine', 'worldnews']",0,val
+kriper1412,kriper1412,,0,4,,3,1,['europe'],0,train
+kudanepola,kudanepola,,0,19,,19,0,"['europe', 'news', 'politics', 'worldnews']",0,test
+kukoricaaakukoricaa,kukoricaaakukoricaa,,0,5,,1,4,['europe'],0,train
+kylew1985,kylew1985,,0,165,,59,106,['politics'],0,train
+kys_abhi,kys_abhi,,0,14,,14,0,['politics'],0,train
+late_fil,late_fil,,0,5,,5,0,['politics'],0,train
+latentnomrn,latentnomrn,,6,13,,7,6,"['news', 'worldnews']",0,train
+lavenderwisp-,lavenderwisp-,,0,21,,21,0,['politics'],0,val
+leading_notice497,leading_notice497,,0,4,,4,0,"['news', 'politics', 'worldnews']",0,test
+left_consequence3453,left_consequence3453,,0,4,,0,4,"['politics', 'worldnews']",0,train
+legal_athlete_4116,legal_athlete_4116,,0,5,,5,0,"['europe', 'politics']",0,train
+leotrollstoy,leotrollstoy,,0,11,,1,10,"['news', 'politics', 'worldnews']",0,train
+less-preparation-211,less-preparation-211,,0,4,,4,0,"['politics', 'ukraine', 'worldnews']",0,train
+lgmatata86,lgmatata86,,0,8,,1,7,['worldnews'],0,test
+lie_doe_cane,lie_doe_cane,,0,10,,4,6,"['politics', 'worldnews']",0,train
+life_bunch2136,life_bunch2136,,4,0,,0,0,['UpliftingNews'],0,train
+life_funny8320,life_funny8320,,0,6,,6,0,"['politics', 'worldnews']",0,train
+lilamorrow,lilamorrow,,0,7,,4,3,['politics'],0,train
+lilsunshinekiss,lilsunshinekiss,,0,6,,0,6,['politics'],0,train
+lily_starglow,lily_starglow,,0,4,,0,4,['politics'],0,train
+lilyyy677,lilyyy677,,0,9,,9,0,['politics'],0,test
+lime_spice,lime_spice,,0,4,,0,4,['politics'],0,val
+limpmoost,limpmoost,,0,7,,7,0,['politics'],0,val
+linenwisp,linenwisp,,0,15,,15,0,['politics'],0,val
+lipglossfiction,lipglossfiction,,0,7,,1,6,['politics'],0,train
+lipglossmission,lipglossmission,,0,5,,0,5,['politics'],0,train
+lippylapras,lippylapras,,0,5,,1,4,"['news', 'politics', 'worldnews']",0,train
+liraeyn,liraeyn,,0,5,,0,5,['news'],0,train
+listwaaa,listwaaa,,0,23,,23,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+livid_twist7472,livid_twist7472,,0,5,,0,5,['politics'],0,train
+local-score1190,local-score1190,,0,4,,0,4,['politics'],0,test
+logicingrey,logicingrey,,12,1,,1,0,"['news', 'politics', 'worldnews']",0,train
+lonelybaddies,lonelybaddies,,0,7,,7,0,['politics'],0,val
+lonelyinatlanta2024,lonelyinatlanta2024,,0,6,,1,5,"['politics', 'worldnews']",0,train
+long-maize-9547,long-maize-9547,,0,19,,18,1,"['politics', 'worldnews']",0,val
+long_age7369,long_age7369,,0,7,,7,0,"['europe', 'news', 'politics', 'ukraine', 'worldnews']",0,train
+look_45,look_45,,1,10,,1,9,['news'],0,train
+lorwwacu,lorwwacu,,0,5,,5,0,"['politics', 'worldnews']",0,train
+loukii_touch,loukii_touch,,0,7,,0,7,['politics'],0,train
+lovely-honey_64,lovely-honey_64,,0,21,,1,20,['politics'],0,train
+lovely_baby_23,lovely_baby_23,,0,31,,0,31,['politics'],0,test
+loveme_offlyne,loveme_offlyne,,0,5,,0,5,['politics'],0,train
+low_importance_6254,low_importance_6254,,0,7,,7,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+lowkeyontology,lowkeyontology,,0,5,,5,0,['politics'],0,val
+lucifer38769,lucifer38769,,0,6,,1,5,['worldnews'],0,train
+lumin0us_rebel,lumin0us_rebel,,0,4,,0,4,['politics'],0,train
+luminariabloom,luminariabloom,,0,10,,0,10,['politics'],0,train
+lumpy-shower-8968,lumpy-shower-8968,,0,83,,7,76,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+luna65-,luna65-,,0,28,,28,0,['worldnews'],0,train
+lunavellee,lunavellee,,0,9,,9,0,['politics'],0,train
+lushalgorithml,lushalgorithml,,0,8,,8,0,['politics'],0,val
+lusirfer702,lusirfer702,,0,15,,5,10,"['news', 'worldnews']",0,train
+luxlullaby,luxlullaby,,4,1,,1,0,"['news', 'politics']",0,train
+lychee_orchid,lychee_orchid,,0,10,,5,5,['politics'],0,train
+macabre_trout,macabre_trout,,0,16,,3,13,"['news', 'politics']",0,train
+macdenmarkgloryhole2,macdenmarkgloryhole2,,0,7,,1,6,['worldnews'],0,train
+magicpeony,magicpeony,,0,9,,0,9,['politics'],0,test
+maintenancehot4964,maintenancehot4964,,1,5,,2,3,"['europe', 'worldnews']",0,train
+majikmippie,majikmippie,,0,7,,2,5,"['UkrainianConflict', 'news', 'worldnews']",0,train
+maleficent_joke7444,maleficent_joke7444,,0,4,,0,4,['politics'],0,test
+man_eat_man,man_eat_man,,0,32,,30,2,"['news', 'worldnews']",0,test
+manolosandmartinis44,manolosandmartinis44,,0,5,,5,0,['UpliftingNews'],0,test
+manufacturerwest1760,manufacturerwest1760,,0,26,,1,25,"['europe', 'news', 'politics', 'worldnews']",0,train
+mapfit5567,mapfit5567,,0,4,,1,3,"['Israel', 'news', 'worldnews']",0,train
+mapleloveex,mapleloveex,,0,6,,6,0,['politics'],0,train
+marinamelodyoo,marinamelodyoo,,0,4,,0,4,['politics'],0,test
+markfahey78,markfahey78,,0,26,,2,24,"['europe', 'ukraine']",0,val
+mashanie,mashanie,,0,5,,5,0,['politics'],0,val
+massive-suit6678,massive-suit6678,,0,5,,0,5,['politics'],0,train
+master_district239,master_district239,,0,4,,0,4,['politics'],0,train
+matiakicoo,matiakicoo,,0,9,,9,0,"['europe', 'news', 'politics', 'worldnews']",0,val
+matthath,matthath,,0,157,,41,116,"['europe', 'news', 'politics', 'worldnews']",0,val
+mattyla666,mattyla666,,0,4,,3,1,"['news', 'worldnews']",0,val
+maxmikeboy,maxmikeboy,,0,4,,1,3,['politics'],0,train
+maxuaboy,maxuaboy,,0,10,,4,6,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+merikofiss,merikofiss,,0,5,,5,0,"['europe', 'news', 'politics', 'worldnews']",0,test
+meringueguilty9923,meringueguilty9923,,0,5,,0,5,['politics'],0,train
+metaldoktor,metaldoktor,,0,21,,8,13,['ukraine'],0,train
+metrict,metrict,,0,15,,8,7,"['news', 'politics', 'worldnews']",0,train
+midnightwinky,midnightwinky,,0,5,,5,0,['politics'],0,train
+mihnajuni,mihnajuni,,0,8,,8,0,"['news', 'politics', 'worldnews']",0,train
+milavesper_,milavesper_,,0,10,,10,0,['politics'],0,train
+milkylava,milkylava,,0,12,,12,0,['europe'],0,train
+millyzeen,millyzeen,,0,6,,4,2,['politics'],0,test
+mindless-key7694,mindless-key7694,,0,9,,6,3,"['Palestine', 'europe']",0,test
+minute_breads,minute_breads,,0,5,,0,5,['politics'],0,val
+mirawinky,mirawinky,,0,21,,19,2,['politics'],0,test
+miss-sweetcheeks,miss-sweetcheeks,,0,10,,10,0,['politics'],0,train
+misterguydude,misterguydude,,1,19,,15,4,"['UpliftingNews', 'politics', 'worldnews']",0,train
+moanmatcha,moanmatcha,,0,4,,4,0,"['politics', 'worldnews']",0,test
+moanopoly16,moanopoly16,,0,7,,7,0,['politics'],0,train
+mobile_bid8862,mobile_bid8862,,0,5,,0,5,['politics'],0,train
+mobilecreepy7213,mobilecreepy7213,,0,34,,13,21,"['news', 'politics', 'worldnews']",0,train
+mochamainframemara,mochamainframemara,,0,6,,6,0,['politics'],0,train
+mochamire,mochamire,,0,4,,4,0,['politics'],0,val
+mochistar-,mochistar-,,0,5,,4,1,['politics'],0,train
+mogojojo,mogojojo,,0,20,,14,6,['Palestine'],0,train
+moist-status601,moist-status601,,0,43,,13,30,['politics'],0,train
+moltisantichrst,moltisantichrst,,17,0,,0,0,"['news', 'politics']",0,train
+mooniegirl24,mooniegirl24,,0,4,,0,4,['politics'],0,train
+moonsoakedbun,moonsoakedbun,,0,23,,23,0,"['politics', 'worldnews']",0,train
+mordehuezer,mordehuezer,,0,6,,3,3,"['politics', 'worldnews']",0,train
+mormegil1971,mormegil1971,,0,75,,46,29,"['europe', 'news', 'politics', 'ukraine', 'worldnews']",0,test
+morriganae,morriganae,,0,4,,0,4,['politics'],0,train
+mosswhisper_,mosswhisper_,,0,15,,15,0,['politics'],0,train
+mpcraz,mpcraz,,0,4,,4,0,"['UpliftingNews', 'politics']",0,train
+mrhoborisin,mrhoborisin,,0,29,,21,8,"['politics', 'worldnews']",0,train
+mrroo17,mrroo17,,0,5,,5,0,['europe'],0,train
+mssdare,mssdare,,0,6,,3,3,['worldnews'],0,val
+mumamahesh,mumamahesh,,0,25,,4,21,['worldnews'],0,train
+mundane-active5247,mundane-active5247,,0,6,,6,0,"['politics', 'worldnews']",0,train
+murkyfigur,murkyfigur,,0,7,,7,0,['politics'],0,train
+musclepuppy,musclepuppy,,1,17,,5,12,"['UpliftingNews', 'news']",0,train
+muskylabia,muskylabia,,0,20,,7,13,['politics'],0,val
+musseenebula,musseenebula,,0,4,,0,4,['politics'],0,train
+mustafakapasi69,mustafakapasi69,,0,20,,18,2,['europe'],0,val
+muted-sky1023,muted-sky1023,,0,5,,5,0,"['news', 'politics', 'worldnews']",0,train
+muted_murmur,muted_murmur,,0,14,,7,7,['politics'],0,train
+mutedmittens,mutedmittens,,0,7,,0,7,['politics'],0,train
+my_blueberry_2513,my_blueberry_2513,,0,4,,0,4,['politics'],0,train
+mycarefu,mycarefu,,0,7,,7,0,"['news', 'politics', 'ukraine']",0,val
+mycenae42,mycenae42,,0,11,,2,9,"['UpliftingNews', 'news', 'politics']",0,train
+mylesmcgillick,mylesmcgillick,,0,5,,5,0,['europe'],0,val
+mysterious_knee_8059,mysterious_knee_8059,,0,4,,0,4,['politics'],0,train
+mysterious_liv,mysterious_liv,,0,4,,4,0,['politics'],0,val
+mysterious_maidens,mysterious_maidens,,7,0,,0,0,"['politics', 'worldnews']",0,train
+mysteriousquinces,mysteriousquinces,,0,7,,0,7,['politics'],0,train
+mythraeon,mythraeon,,0,10,,3,7,['politics'],0,val
+nageldonk,nageldonk,,1,4,,4,0,"['politics', 'ukraine', 'worldnews']",0,train
+nammmieee,nammmieee,,8,10,,1,9,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+national_cancel_627,national_cancel_627,,0,8,,1,7,['europe'],0,train
+natural-comfort-1433,natural-comfort-1433,,0,4,,0,4,['politics'],0,train
+naturalfarmes,naturalfarmes,,0,11,,11,0,['politics'],0,val
+naughty-licious,naughty-licious,,0,18,,18,0,['politics'],0,train
+naughtyblushy,naughtyblushy,,0,11,,3,8,['politics'],0,train
+naughtydame,naughtydame,,0,12,,6,6,['politics'],0,train
+naughtynuzzlenymph,naughtynuzzlenymph,,0,12,,0,12,['politics'],0,test
+naughtyteaserr,naughtyteaserr,,0,19,,19,0,['politics'],0,train
+necessary_angle2117,necessary_angle2117,,10,0,,0,0,"['news', 'politics', 'worldnews']",0,test
+needylips,needylips,,0,15,,6,9,['politics'],0,train
+neildegrassedhighson,neildegrassedhighson,,0,4,,1,3,"['news', 'politics', 'worldnews']",0,train
+neither-pride-9759,neither-pride-9759,,0,6,,0,6,['politics'],0,train
+neonnirvanallll,neonnirvanallll,,0,27,,27,0,['politics'],0,val
+new_application_7641,new_application_7641,,1,36,,26,10,"['europe', 'politics', 'worldnews']",0,train
+new_letterhead7032,new_letterhead7032,,0,5,,4,1,['politics'],0,train
+newgirll_,newgirll_,,0,54,,20,34,['politics'],0,test
+nibblemochi,nibblemochi,,0,8,,8,0,['politics'],0,val
+nibbleyourmom,nibbleyourmom,,0,60,,26,34,['worldnews'],0,train
+nice_eagle5943,nice_eagle5943,,0,4,,0,4,['politics'],0,train
+niceteats,niceteats,,0,4,,0,4,['politics'],0,train
+nidrash,nidrash,,0,5,,0,5,['politics'],0,train
+night_cedarr,night_cedarr,,0,6,,0,6,['politics'],0,train
+nightparadoxx,nightparadoxx,,0,8,,3,5,['politics'],0,train
+nikship,nikship,,2,2,,1,1,"['news', 'worldnews']",0,val
+nillavanu,nillavanu,,0,9,,9,0,"['europe', 'politics', 'worldnews']",0,train
+ninahalflight,ninahalflight,,0,5,,5,0,['politics'],0,train
+ninahood,ninahood,,0,6,,0,6,['politics'],0,train
+no-actuator5065,no-actuator5065,,0,5,,0,5,['politics'],0,train
+no-flounder2988,no-flounder2988,,13,3,,3,0,"['InternationalNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",0,train
+no-series79,no-series79,,0,10,,7,3,['politics'],0,train
+no_difficulty_8926,no_difficulty_8926,,0,4,,0,4,['politics'],0,val
+noaardvark5889,noaardvark5889,,0,4,,4,0,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+nocrashing,nocrashing,,0,7,,0,7,"['news', 'politics']",0,train
+nogardirat,nogardirat,,0,19,,19,0,"['news', 'politics', 'worldnews']",0,train
+noirdelightll,noirdelightll,,0,4,,4,0,['politics'],0,train
+nonly_fans,nonly_fans,,0,5,,0,5,['worldnews'],0,train
+noodlenecklace,noodlenecklace,,0,6,,6,0,['politics'],0,train
+norsec1987,norsec1987,,0,14,,0,14,"['news', 'worldnews']",0,train
+notanishill,notanishill,,0,16,,1,15,"['Palestine', 'news', 'politics']",0,train
+notfunnyatall9,notfunnyatall9,,0,17,,0,17,"['politics', 'worldnews']",0,val
+novakiss_,novakiss_,,0,8,,8,0,['europe'],0,train
+nowyoukillin,nowyoukillin,,0,7,,5,2,['politics'],0,test
+nubz3760,nubz3760,,0,6,,1,5,"['news', 'worldnews']",0,train
+numerous-skill776,numerous-skill776,,0,7,,1,6,['politics'],0,train
+nurse-ruth,nurse-ruth,,0,26,,3,23,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,val
+nysa_rayne,nysa_rayne,,0,6,,6,0,"['UpliftingNews', 'europe']",0,train
+odd_suggestion_7784,odd_suggestion_7784,,0,5,,0,5,['politics'],0,train
+odette_blues,odette_blues,,0,4,,0,4,['politics'],0,train
+ohbeareasy,ohbeareasy,,0,5,,0,5,['worldnews'],0,train
+ohh-molly,ohh-molly,,0,7,,1,6,['politics'],0,train
+ok-buffalo-382,ok-buffalo-382,,0,5,,0,5,"['news', 'worldnews']",0,val
+ok-bumblebee3257,ok-bumblebee3257,,0,5,,0,5,['politics'],0,train
+ok-dependent-4590,ok-dependent-4590,,0,6,,0,6,['politics'],0,train
+ok-following-7591,ok-following-7591,,0,6,,6,0,"['news', 'politics']",0,test
+ok-inspection-9797,ok-inspection-9797,,0,4,,2,2,['geopolitics'],0,test
+ok-upstairs-7849,ok-upstairs-7849,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,train
+ok_comb476,ok_comb476,,0,4,,2,2,['politics'],0,train
+olermai,olermai,,0,10,,10,0,"['politics', 'worldnews']",0,train
+oliveclarkee,oliveclarkee,,0,5,,5,0,['politics'],0,train
+olivetoffee,olivetoffee,,0,5,,0,5,['politics'],0,train
+olysea23,olysea23,,0,7,,7,0,"['UpliftingNews', 'europe', 'politics', 'worldnews']",0,train
+only-thought6712,only-thought6712,,0,32,,4,28,['politics'],0,train
+opalinedrift_,opalinedrift_,,0,6,,6,0,"['politics', 'worldnews']",0,train
+openingoccasion9663,openingoccasion9663,,0,46,,39,7,"['politics', 'worldnews']",0,val
+orbitalalpaca,orbitalalpaca,,0,44,,16,28,"['LessCredibleDefence', 'europe', 'news', 'politics', 'worldnews']",0,train
+orchid_os,orchid_os,,0,4,,4,0,['politics'],0,train
+ordinary_ad3374,ordinary_ad3374,,0,6,,6,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,val
+ordinarydive,ordinarydive,,0,11,,11,0,['politics'],0,train
+oreooracle-,oreooracle-,,0,10,,9,1,['politics'],0,train
+outrageous-bed-8928,outrageous-bed-8928,,0,8,,8,0,"['UpliftingNews', 'europe', 'politics', 'worldnews']",0,train
+outrageouslenny,outrageouslenny,,0,4,,2,2,['politics'],0,train
+outside_tadpole5841,outside_tadpole5841,,0,6,,6,0,"['news', 'politics', 'worldnews']",0,train
+outstandinglolz,outstandinglolz,,0,4,,0,4,"['Palestine', 'politics']",0,train
+overtunerfreq,overtunerfreq,,0,29,,10,19,"['politics', 'worldnews']",0,val
+owacrep,owacrep,,0,5,,5,0,"['news', 'politics', 'worldnews']",0,train
+own-bluebird2326,own-bluebird2326,,0,6,,0,6,['politics'],0,val
+palemanufacturer9018,palemanufacturer9018,,0,5,,2,3,['europe'],0,test
+patient_block_5671,patient_block_5671,,0,4,,4,0,['europe'],0,train
+patogame88,patogame88,,0,6,,6,0,['europe'],0,train
+paupercuteyy,paupercuteyy,,0,15,,15,0,['europe'],0,train
+pbandjaybooty,pbandjaybooty,,0,6,,6,0,"['UpliftingNews', 'politics']",0,train
+peachmaidens,peachmaidens,,5,0,,0,0,"['politics', 'worldnews']",0,train
+peachtwinkle58,peachtwinkle58,,0,11,,0,11,['politics'],0,val
+peachypoptart,peachypoptart,,0,6,,6,0,['politics'],0,train
+pearl_camelia,pearl_camelia,,0,11,,0,11,['politics'],0,train
+pearliee_moon,pearliee_moon,,0,6,,0,6,['politics'],0,val
+pennyforyourpms,pennyforyourpms,,0,8,,2,6,"['news', 'politics', 'worldnews']",0,train
+perfectembrave,perfectembrave,,0,5,,5,0,['politics'],0,train
+petal-ora,petal-ora,,0,6,,6,0,['politics'],0,train
+petallushy,petallushy,,0,7,,0,7,['politics'],0,train
+petaloria28,petaloria28,,0,5,,0,5,['politics'],0,train
+petalsable_,petalsable_,,0,4,,3,1,['politics'],0,train
+petalsoftly,petalsoftly,,0,16,,9,7,['politics'],0,train
+petalstaticc,petalstaticc,,0,8,,0,8,['politics'],0,test
+phantomfae_,phantomfae_,,0,6,,2,4,['politics'],0,test
+pickleknight004,pickleknight004,,0,6,,6,0,"['europe', 'politics']",0,train
+pineapplepases,pineapplepases,,0,8,,6,2,['politics'],0,train
+pink_purr_paradise,pink_purr_paradise,,0,4,,0,4,['politics'],0,train
+pinkdesier,pinkdesier,,0,11,,0,11,['politics'],0,train
+pinkeclipsex,pinkeclipsex,,0,28,,28,0,['europe'],0,train
+pinkentrance,pinkentrance,,0,21,,6,15,['politics'],0,train
+pinkishlabia,pinkishlabia,,0,8,,3,5,['politics'],0,train
+pinkishrosee,pinkishrosee,,0,21,,6,15,['politics'],0,train
+pinkseductionn,pinkseductionn,,0,9,,5,4,['politics'],0,train
+pinksugi,pinksugi,,0,6,,6,0,"['news', 'politics']",0,train
+pinksyllable,pinksyllable,,0,5,,5,0,['politics'],0,train
+pinkypubis,pinkypubis,,0,21,,7,14,['politics'],0,train
+pitifuldealer3517,pitifuldealer3517,,0,6,,0,6,['politics'],0,test
+pixeltemptressll,pixeltemptressll,,0,6,,6,0,['politics'],0,train
+pizzafrenchtoast,pizzafrenchtoast,,0,26,,0,26,"['politics', 'worldnews']",0,train
+pizzapapichaser,pizzapapichaser,,0,7,,7,0,['politics'],0,train
+pizzaprofessorx,pizzaprofessorx,,0,12,,11,1,['politics'],0,train
+pizzasliceseductress,pizzasliceseductress,,0,13,,13,0,['politics'],0,train
+plane-engineering,plane-engineering,,0,66,,32,34,"['europe', 'news', 'politics', 'worldnews']",0,train
+plasticstrin,plasticstrin,,0,6,,6,0,['politics'],0,train
+playful-beautys,playful-beautys,,8,0,,0,0,"['politics', 'worldnews']",0,train
+playfulillusion,playfulillusion,,0,4,,0,4,['politics'],0,train
+pleasant_regret6029,pleasant_regret6029,,0,14,,8,6,['politics'],0,val
+plenty-commercial438,plenty-commercial438,,0,6,,6,0,"['politics', 'worldnews']",0,test
+plenty-space-8574,plenty-space-8574,,0,7,,6,1,['politics'],0,train
+plus-pretties,plus-pretties,,5,0,,0,0,"['politics', 'worldnews']",0,train
+pmbu,pmbu,,0,4,,3,1,"['news', 'northkorea']",0,train
+pmyourthongpanties,pmyourthongpanties,,0,4,,0,4,['worldnews'],0,val
+pocket_stargazer,pocket_stargazer,,6,0,,0,0,['worldnews'],0,train
+poisedpose,poisedpose,,0,8,,2,6,['politics'],0,train
+pollikens,pollikens,,0,7,,7,0,"['politics', 'worldnews']",0,test
+pondpaka,pondpaka,,0,6,,0,6,"['news', 'politics']",0,train
+ponicrat,ponicrat,,0,9,,1,8,"['news', 'politics', 'worldnews']",0,train
+poppyprogram,poppyprogram,,0,8,,8,0,"['UpliftingNews', 'politics']",0,val
+pororino,pororino,,0,5,,5,0,"['politics', 'worldnews']",0,train
+porxis,porxis,,0,6,,6,0,"['europe', 'politics', 'worldnews']",0,train
+positioninternal6532,positioninternal6532,,0,8,,1,7,['politics'],0,train
+positive_dinner2771,positive_dinner2771,,0,20,,20,0,"['politics', 'worldnews']",0,train
+pot_of_mouses,pot_of_mouses,,0,4,,2,2,['geopolitics'],0,train
+poursomesugar69_420,poursomesugar69_420,,1,21,,14,7,"['europe', 'news', 'politics']",0,train
+poutinghannah,poutinghannah,,0,23,,5,18,['politics'],0,val
+poutprotocol,poutprotocol,,0,10,,10,0,['politics'],0,train
+pragmaticpacifist,pragmaticpacifist,,0,12,,2,10,['politics'],0,train
+pratty041182,pratty041182,,0,4,,4,0,['europe'],0,train
+presentaj,presentaj,,0,5,,0,5,"['europe', 'politics']",0,val
+prestigious-emu-5109,prestigious-emu-5109,,0,8,,8,0,"['europe', 'politics', 'worldnews']",0,train
+pretty-shape-3935,pretty-shape-3935,,0,8,,0,8,['politics'],0,test
+prettyandpettys,prettyandpettys,,0,28,,28,0,['politics'],0,train
+prettyystars,prettyystars,,0,20,,2,18,['politics'],0,train
+pretzelprof,pretzelprof,,0,7,,7,0,['politics'],0,train
+previous_cancel9372,previous_cancel9372,,0,4,,0,4,['politics'],0,test
+prfarb,prfarb,,0,5,,1,4,"['news', 'politics']",0,train
+primary_bit_8077,primary_bit_8077,,0,5,,0,5,['politics'],0,val
+primarycoars,primarycoars,,0,8,,8,0,['politics'],0,val
+prize-alternative864,prize-alternative864,,0,7,,7,0,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,test
+producthunterai,producthunterai,,0,4,,4,0,['europe'],0,train
+pronebonedoll,pronebonedoll,,0,31,,11,20,['politics'],0,train
+proof-beyond-5050,proof-beyond-5050,,0,4,,0,4,['politics'],0,train
+properilustrator,properilustrator,,0,4,,4,0,['politics'],0,val
+pstmdrnsm,pstmdrnsm,,0,28,,8,20,"['news', 'politics', 'worldnews']",0,train
+psychedelicdthmidwyf,psychedelicdthmidwyf,,1,23,,5,18,"['news', 'politics']",0,val
+psychologicalfix5059,psychologicalfix5059,,1,4,,1,3,['Palestine'],0,train
+puddingpixie-,puddingpixie-,,0,7,,7,0,['politics'],0,train
+puddletwinn,puddletwinn,,0,6,,0,6,['politics'],0,test
+puffknitt,puffknitt,,0,9,,9,0,['politics'],0,train
+puffpawprints,puffpawprints,,0,9,,0,9,['politics'],0,train
+purpledarlene,purpledarlene,,0,23,,8,15,['politics'],0,train
+purrfectcream,purrfectcream,,0,25,,9,16,['politics'],0,train
+purrfectlabia,purrfectlabia,,0,38,,21,17,['politics'],0,train
+pussy-pretzel9,pussy-pretzel9,,0,5,,5,0,"['UpliftingNews', 'europe', 'politics']",0,train
+putrid_stage_3558,putrid_stage_3558,,0,4,,0,4,['politics'],0,train
+puzhio,puzhio,,0,4,,4,0,['politics'],0,train
+puzzled-hedgehog4984,puzzled-hedgehog4984,,0,17,,17,0,"['UpliftingNews', 'news', 'worldnews']",0,train
+puzzled_end2850,puzzled_end2850,,0,14,,4,10,['politics'],0,train
+pyraprincess,pyraprincess,,0,13,,4,9,['politics'],0,val
+pzombielover,pzombielover,,0,17,,15,2,"['europe', 'news', 'worldnews']",0,train
+quantumoperator-,quantumoperator-,,0,10,,10,0,['politics'],0,train
+queennyaurora,queennyaurora,,0,4,,0,4,['politics'],0,train
+queenreignll,queenreignll,,0,6,,6,0,['politics'],0,train
+quick_willow_6306,quick_willow_6306,,0,5,,3,2,"['europe', 'politics']",0,train
+quiet-recording944,quiet-recording944,,0,4,,0,4,['politics'],0,test
+quietpixeltrace,quietpixeltrace,,0,5,,5,0,"['politics', 'worldnews']",0,train
+ralategas,ralategas,,0,25,,25,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+ralekibol,ralekibol,,0,12,,12,0,"['europe', 'politics', 'worldnews']",0,test
+ramenrider67,ramenrider67,,0,16,,16,0,['politics'],0,val
+rannonga,rannonga,,0,8,,6,2,['news'],0,train
+rarelyposts,rarelyposts,,0,12,,3,9,"['politics', 'worldnews']",0,train
+rareriri_,rareriri_,,0,7,,2,5,['politics'],0,test
+real_run_4758,real_run_4758,,0,7,,2,5,"['europe', 'news']",0,train
+receptionunlikely619,receptionunlikely619,,0,9,,0,9,['politics'],0,train
+recognitionformerr,recognitionformerr,,0,5,,5,0,['politics'],0,test
+redcheese1,redcheese1,,0,5,,0,5,"['news', 'worldnews']",0,train
+rededelk,rededelk,,0,13,,1,12,['news'],0,val
+remmilies,remmilies,,0,12,,12,0,"['europe', 'politics', 'worldnews']",0,train
+renilsop,renilsop,,0,13,,13,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+repibisi,repibisi,,0,15,,15,0,"['europe', 'news', 'politics', 'worldnews']",0,test
+repulsive_guy_1234,repulsive_guy_1234,,0,8,,1,7,"['UpliftingNews', 'europe']",0,train
+resident_night_2527,resident_night_2527,,0,4,,0,4,['politics'],0,test
+resident_resident154,resident_resident154,,1,16,,16,0,"['europe', 'news', 'worldnews']",0,val
+resonance54,resonance54,,0,33,,1,32,['worldnews'],0,train
+resplendentping,resplendentping,,0,8,,0,8,['politics'],0,val
+revolutionaryad6564,revolutionaryad6564,,0,9,,7,2,"['UkrainianConflict', 'news', 'ukraine']",0,test
+revoskula,revoskula,,0,7,,7,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+rhannmah,rhannmah,,0,36,,6,30,"['politics', 'worldnews']",0,train
+rheafuwcow,rheafuwcow,,0,12,,0,12,['UkrainianConflict'],0,val
+risky-biscuitss,risky-biscuitss,,0,6,,6,0,"['UpliftingNews', 'politics', 'worldnews']",0,train
+rivernoter,rivernoter,,0,6,,6,0,['politics'],0,train
+rizzleyblue,rizzleyblue,,0,4,,0,4,['politics'],0,train
+rjkardo,rjkardo,,0,9,,0,9,"['politics', 'worldnews']",0,val
+robotnikone,robotnikone,,0,6,,4,2,"['europe', 'news', 'politics', 'worldnews']",0,val
+roguemist56,roguemist56,,6,0,,0,0,"['UpliftingNews', 'worldnews']",0,test
+rohri_calhoun,rohri_calhoun,,0,7,,3,4,"['news', 'politics']",0,train
+rootinfarttootin,rootinfarttootin,,0,26,,7,19,"['politics', 'worldnews']",0,train
+rorviver,rorviver,,0,34,,8,26,"['news', 'politics', 'worldnews']",0,train
+rose_of_st_olaf,rose_of_st_olaf,,0,8,,6,2,"['politics', 'worldnews']",0,val
+roserender,roserender,,0,9,,9,0,['politics'],0,train
+rosiedreaming,rosiedreaming,,0,17,,11,6,['politics'],0,train
+rosieglowzs,rosieglowzs,,0,11,,11,0,['politics'],0,val
+rosydreamyx,rosydreamyx,,0,5,,0,5,['politics'],0,train
+round-barber-9858,round-barber-9858,,15,0,,0,0,"['news', 'worldnews']",0,val
+roundtablemaker,roundtablemaker,,0,151,,16,135,"['news', 'politics', 'worldnews']",0,train
+routine-rip-2414,routine-rip-2414,,0,7,,7,0,"['news', 'politics', 'ukraine', 'worldnews']",0,train
+roxanrythm,roxanrythm,,0,21,,12,9,['politics'],0,train
+runereel,runereel,,0,4,,1,3,['politics'],0,val
+rusty_fruits,rusty_fruits,,0,8,,0,8,['politics'],0,val
+ryobivape,ryobivape,,0,23,,2,21,"['news', 'politics', 'worldnews']",0,train
+s1renmaddie,s1renmaddie,,0,10,,10,0,['europe'],0,val
+saatinkiss,saatinkiss,,0,6,,0,6,['politics'],0,train
+sablesmolder,sablesmolder,,0,7,,0,7,['politics'],0,train
+sad_variation1328,sad_variation1328,,0,24,,2,22,['politics'],0,train
+sadiecookie,sadiecookie,,0,5,,4,1,"['politics', 'worldnews']",0,train
+sadpanda597,sadpanda597,,0,12,,0,12,"['UkrainianConflict', 'europe', 'news', 'politics', 'worldnews']",0,train
+sakuragiro,sakuragiro,,0,9,,9,0,"['news', 'politics', 'worldnews']",0,test
+sakusii,sakusii,,0,92,,4,88,"['europe', 'news', 'politics', 'worldnews']",0,train
+sandrov__,sandrov__,,4,0,,0,0,"['europe', 'politics']",0,train
+saph_eira,saph_eira,,0,4,,4,0,"['europe', 'politics']",0,train
+sarcasticyethopeful,sarcasticyethopeful,,0,13,,8,5,['politics'],0,train
+sassyhush_,sassyhush_,,0,5,,4,1,['worldnews'],0,train
+sassymidnightmuse,sassymidnightmuse,,0,11,,9,2,['politics'],0,train
+sassysashimi-,sassysashimi-,,0,8,,8,0,['politics'],0,train
+sassyylovinn,sassyylovinn,,0,28,,28,0,['politics'],0,train
+satinvale,satinvale,,0,4,,0,4,['politics'],0,train
+satvikr,satvikr,,0,8,,6,2,"['europe', 'news']",0,val
+saucyysnuggle,saucyysnuggle,,0,77,,36,41,['politics'],0,train
+scentlychick,scentlychick,,0,8,,1,7,['politics'],0,train
+scentlykitty,scentlykitty,,0,26,,14,12,['politics'],0,val
+scentlytemptress,scentlytemptress,,0,16,,8,8,['politics'],0,val
+scienceisrealtho,scienceisrealtho,,0,5,,3,2,['politics'],0,val
+se_to_nw,se_to_nw,,239,86,,45,41,"['geopolitics', 'politics']",0,train
+sea-resolve5671,sea-resolve5671,,0,6,,0,6,['politics'],0,train
+sea_cupcake_801,sea_cupcake_801,,0,4,,1,3,['politics'],0,train
+secret-potential-540,secret-potential-540,,0,5,,0,5,['politics'],0,train
+secret_speaker_5608,secret_speaker_5608,,0,7,,0,7,['politics'],0,train
+seductivecharlotte,seductivecharlotte,,0,14,,9,5,['politics'],0,train
+select-wallaby-4806,select-wallaby-4806,,0,17,,0,17,"['europe', 'geopolitics', 'politics', 'worldnews']",0,test
+selfie_satin,selfie_satin,,0,11,,0,11,['politics'],0,val
+semplaro,semplaro,,0,5,,5,0,['worldnews'],0,train
+senerity_se,senerity_se,,4,0,,0,0,"['geopolitics', 'news']",0,train
+sensationaldame,sensationaldame,,0,24,,14,10,['politics'],0,train
+sensationalvicky,sensationalvicky,,0,23,,7,16,['politics'],0,test
+sensualkittie,sensualkittie,,0,20,,10,10,['politics'],0,train
+sensuallisa,sensuallisa,,0,20,,5,15,['politics'],0,test
+sensualmadonna,sensualmadonna,,0,18,,10,8,['politics'],0,train
+sensualnipples,sensualnipples,,0,12,,5,7,['politics'],0,train
+sensualrita,sensualrita,,0,16,,4,12,['politics'],0,train
+seraphina_silk,seraphina_silk,,0,4,,0,4,['politics'],0,train
+serenesleepyhead,serenesleepyhead,,0,16,,0,16,['politics'],0,val
+serious-total3321,serious-total3321,,0,9,,1,8,['politics'],0,train
+seriuoslycasual,seriuoslycasual,,0,8,,0,8,['politics'],0,train
+sgruntlar,sgruntlar,,0,37,,3,34,"['europe', 'news', 'worldnews']",0,train
+shadowreij,shadowreij,,0,16,,11,5,"['news', 'worldnews']",0,train
+sharp_advice8648,sharp_advice8648,,0,6,,4,2,"['politics', 'worldnews']",0,train
+sheersweetness,sheersweetness,,0,5,,0,5,['politics'],0,train
+sheetcider,sheetcider,,0,4,,4,0,['politics'],0,train
+shiloh4ash,shiloh4ash,,0,7,,0,7,['politics'],0,test
+short-item-7366,short-item-7366,,0,4,,1,3,['politics'],0,train
+sibrudami,sibrudami,,0,4,,4,0,['politics'],0,val
+sicklecelldiseased,sicklecelldiseased,,0,4,,4,0,"['news', 'politics', 'worldnews']",0,test
+sicoromi,sicoromi,,0,7,,7,0,['politics'],0,train
+signalcitrond,signalcitrond,,0,5,,5,0,['politics'],0,train
+significant_gain_626,significant_gain_626,,0,8,,3,5,"['news', 'worldnews']",0,train
+significant_law5994,significant_law5994,,1,24,,14,10,"['news', 'politics']",0,train
+significant_map_363,significant_map_363,,0,7,,7,0,"['UpliftingNews', 'news', 'politics', 'ukraine', 'worldnews']",0,train
+signlesucess,signlesucess,,0,4,,4,0,['politics'],0,val
+silentgiant87,silentgiant87,,0,58,,48,10,"['news', 'politics']",0,train
+silk-illusion,silk-illusion,,0,7,,0,7,['politics'],0,train
+silkendame,silkendame,,0,27,,9,18,['politics'],0,test
+silkensnooze,silkensnooze,,0,7,,0,7,['politics'],0,val
+silkpanic-,silkpanic-,,0,15,,15,0,['politics'],0,train
+silver_water_3450,silver_water_3450,,5,0,,0,0,"['news', 'politics']",0,train
+simple-knowledge2422,simple-knowledge2422,,0,4,,1,3,"['news', 'politics']",0,train
+simpletonsavant,simpletonsavant,,0,5,,2,3,"['news', 'worldnews']",0,train
+single_reference7701,single_reference7701,,0,28,,25,3,['europe'],0,test
+sinphony_of_the_nite,sinphony_of_the_nite,,0,36,,11,25,"['news', 'politics', 'worldnews']",0,train
+sionarihi,sionarihi,,0,8,,7,1,"['politics', 'worldnews']",0,test
+sirensultry,sirensultry,,0,9,,4,5,['politics'],0,train
+sixtonator_96,sixtonator_96,,0,7,,7,0,"['europe', 'news']",0,train
+skilladevison,skilladevison,,0,9,,9,0,"['news', 'politics']",0,train
+skilledamorous,skilledamorous,,6,12,,2,10,"['politics', 'ukraine', 'worldnews']",0,train
+skylarrday,skylarrday,,0,4,,3,1,['politics'],0,train
+slapmecoziloveit,slapmecoziloveit,,4,0,,0,0,['politics'],0,train
+sleepberried,sleepberried,,0,5,,5,0,['politics'],0,train
+slipknotic1,slipknotic1,,0,8,,0,8,['europe'],0,train
+slow_kitty,slow_kitty,,1,3,,1,2,"['UpliftingNews', 'news', 'politics']",0,train
+slowhush-,slowhush-,,0,8,,8,0,['politics'],0,val
+slowmo152,slowmo152,,0,29,,14,15,"['europe', 'news', 'politics', 'worldnews']",0,test
+slurpeeseductress,slurpeeseductress,,0,6,,6,0,['politics'],0,train
+slysmirkk,slysmirkk,,0,9,,0,9,"['politics', 'worldnews']",0,train
+smoothwander,smoothwander,,0,8,,0,8,['politics'],0,train
+snow_silk,snow_silk,,0,6,,1,5,['politics'],0,train
+so-unco,so-unco,,0,7,,5,2,"['politics', 'worldnews']",0,test
+soft-girl-62,soft-girl-62,,0,7,,6,1,['politics'],0,train
+softgirlline,softgirlline,,0,4,,4,0,['politics'],0,train
+softseductionmode,softseductionmode,,0,6,,6,0,['politics'],0,train
+softteats,softteats,,0,12,,6,6,['politics'],0,train
+sohamkhansole7,sohamkhansole7,,0,11,,5,6,['europe'],0,test
+sojulantern,sojulantern,,0,15,,15,0,['politics'],0,train
+solarflare_siren,solarflare_siren,,0,6,,1,5,['politics'],0,train
+solaris_valentina,solaris_valentina,,0,22,,22,0,['politics'],0,val
+somanyemail,somanyemail,,0,42,,5,37,"['europe', 'worldnews']",0,train
+someguycommentin,someguycommentin,,0,16,,4,12,"['europe', 'news', 'politics']",0,train
+somerandomguy_28,somerandomguy_28,,0,5,,1,4,"['UpliftingNews', 'news', 'worldnews']",0,train
+sone995,sone995,,0,48,,41,7,['politics'],0,test
+soulxina,soulxina,,0,10,,10,0,"['news', 'politics', 'worldnews']",0,train
+spacemarine1616,spacemarine1616,,0,13,,11,2,"['politics', 'worldnews']",0,train
+spamslambabe,spamslambabe,,0,4,,4,0,"['UpliftingNews', 'politics']",0,train
+spare_prize_5510,spare_prize_5510,,36,2,,1,1,"['InternationalNews', 'Palestine', 'UpliftingNews', 'europe', 'geopolitics', 'news', 'politics', 'worldnews']",0,train
+sparklovelynx,sparklovelynx,,23,5,,1,4,"['news', 'politics', 'worldnews']",0,train
+special-accountant63,special-accountant63,,0,7,,7,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+special-serene,special-serene,,8,0,,0,0,['worldnews'],0,train
+special_flowerr,special_flowerr,,0,16,,15,1,['politics'],0,test
+spicy_seductresss,spicy_seductresss,,0,21,,2,19,['politics'],0,train
+spidey_senses10,spidey_senses10,,0,33,,33,0,['worldnews'],0,train
+spiffy87,spiffy87,,0,6,,0,6,"['UpliftingNews', 'news', 'politics']",0,train
+spirited_screen_2603,spirited_screen_2603,,0,16,,11,5,"['europe', 'news', 'worldnews']",0,train
+spoonfeed_me,spoonfeed_me,,0,5,,0,5,['politics'],0,train
+spring_peony,spring_peony,,0,8,,1,7,['politics'],0,train
+squawkerstar,squawkerstar,,0,10,,1,9,"['news', 'worldnews']",0,train
+sssugar_kitty,sssugar_kitty,,0,4,,1,3,['politics'],0,train
+stackedcathy,stackedcathy,,0,29,,15,14,['politics'],0,train
+stackedkittie,stackedkittie,,0,17,,11,6,['politics'],0,test
+starfernwhisper,starfernwhisper,,0,5,,5,0,"['europe', 'politics', 'worldnews']",0,train
+starlacebloom,starlacebloom,,0,5,,3,2,['politics'],0,test
+steakr,steakr,,0,12,,6,6,"['news', 'politics']",0,train
+stock_sort_6295,stock_sort_6295,,0,5,,5,0,"['politics', 'worldnews']",0,test
+stoklasa,stoklasa,,0,13,,0,13,"['news', 'worldnews']",0,train
+stopreportingm3,stopreportingm3,,1,77,,14,63,"['IsraelPalestine', 'europe']",0,test
+stormscholar,stormscholar,,0,6,,6,0,['politics'],0,train
+stormtgunner,stormtgunner,,0,6,,0,6,"['news', 'politics']",0,test
+strange-exercise1860,strange-exercise1860,,0,5,,5,0,"['news', 'politics']",0,test
+streamlaced,streamlaced,,0,5,,5,0,['politics'],0,train
+street_gene1634,street_gene1634,,0,8,,0,8,['worldnews'],0,train
+strengthtechnical472,strengthtechnical472,,0,37,,35,2,['europe'],0,test
+stroker919,stroker919,,0,9,,7,2,"['UpliftingNews', 'europe', 'politics', 'worldnews']",0,test
+stunning-meena,stunning-meena,,0,4,,0,4,['politics'],0,train
+succubuss_smasher,succubuss_smasher,,0,12,,9,3,"['europe', 'ukraine', 'worldnews']",0,train
+succudeduction,succudeduction,,0,20,,20,0,['politics'],0,train
+succudialect-,succudialect-,,0,10,,2,8,['politics'],0,val
+succupostulatey,succupostulatey,,0,13,,0,13,['politics'],0,train
+such_peachy_6469,such_peachy_6469,,0,5,,0,5,['politics'],0,test
+suddenlynotbanned,suddenlynotbanned,,0,28,,6,22,['politics'],0,train
+sugarlaced_,sugarlaced_,,0,35,,35,0,['europe'],0,test
+sugarrfox,sugarrfox,,0,13,,3,10,['politics'],0,train
+sujalchirme7049,sujalchirme7049,,0,17,,16,1,"['europe', 'news']",0,train
+supersrac,supersrac,,18,0,,0,0,"['news', 'politics']",0,train
+supinequeen,supinequeen,,0,21,,12,9,['politics'],0,test
+supinerose,supinerose,,0,23,,5,18,['politics'],0,train
+supplequeen,supplequeen,,0,22,,6,16,['politics'],0,val
+supremebootyo,supremebootyo,,0,5,,5,0,"['europe', 'politics']",0,train
+sure-perception-2030,sure-perception-2030,,2,11,,11,0,"['Israel', 'news', 'politics']",0,test
+suspicious_clerk7202,suspicious_clerk7202,,0,6,,6,0,"['politics', 'worldnews']",0,test
+suspiciousumpire5654,suspiciousumpire5654,,0,5,,0,5,['politics'],0,train
+svfen,svfen,,0,14,,14,0,"['news', 'worldnews']",0,train
+sweaty-pudding7777,sweaty-pudding7777,,0,6,,0,6,['politics'],0,train
+sweaty-seaweed1223,sweaty-seaweed1223,,0,8,,0,8,['politics'],0,train
+sweet-chopper,sweet-chopper,,0,6,,5,1,['politics'],0,val
+sweet_sub1,sweet_sub1,,0,25,,25,0,['europe'],0,train
+sweetconviction,sweetconviction,,0,8,,0,8,['politics'],0,train
+sweetiesass,sweetiesass,,0,9,,3,6,['politics'],0,train
+sweetnaughtee,sweetnaughtee,,0,16,,0,16,['politics'],0,val
+sweetrosiepopx,sweetrosiepopx,,0,6,,0,6,['politics'],0,train
+sweetyncky,sweetyncky,,4,0,,0,0,"['news', 'politics']",0,train
+sxychristiana,sxychristiana,,0,28,,8,20,['politics'],0,train
+syntaxlambda,syntaxlambda,,0,10,,10,0,['politics'],0,train
+taffytenshi-,taffytenshi-,,0,9,,9,0,['politics'],0,train
+takco,takco,,0,6,,6,0,"['news', 'politics']",0,train
+tallinevitable64,tallinevitable64,,0,7,,4,3,['politics'],0,train
+talulahmaefit,talulahmaefit,,0,6,,0,6,['politics'],0,val
+tamponinja,tamponinja,,0,18,,2,16,"['europe', 'news', 'politics', 'worldnews']",0,test
+tasiena,tasiena,,0,5,,5,0,"['news', 'politics']",0,train
+tastiekitty,tastiekitty,,0,14,,4,10,['politics'],0,test
+tastielass,tastielass,,0,27,,9,18,['politics'],0,test
+tattooed_debutante,tattooed_debutante,,0,18,,11,7,"['news', 'politics', 'worldnews']",0,train
+taydasbelishabeacon,taydasbelishabeacon,,0,7,,4,3,['worldnews'],0,train
+teaseapprovedx,teaseapprovedx,,0,4,,0,4,['politics'],0,train
+teasequeenny,teasequeenny,,0,6,,0,6,['politics'],0,train
+teasesmirk-,teasesmirk-,,0,10,,10,0,"['europe', 'politics']",0,train
+teasinglips,teasinglips,,0,20,,15,5,['politics'],0,train
+teegeee,teegeee,,0,4,,4,0,['europe'],0,train
+teemosatan,teemosatan,,0,6,,5,1,"['UkrainianConflict', 'europe', 'worldnews']",0,train
+telovitta,telovitta,,0,13,,13,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+temptationtheory,temptationtheory,,0,4,,0,4,['politics'],0,train
+temptedbyaccident,temptedbyaccident,,0,22,,22,0,['politics'],0,test
+tennyson98,tennyson98,,0,4,,3,1,['worldnews'],0,train
+thatnaturre,thatnaturre,,0,5,,5,0,['politics'],0,train
+the-bite_of_87,the-bite_of_87,,0,4,,2,2,"['news', 'worldnews']",0,train
+theguineapigssong,theguineapigssong,,0,11,,1,10,"['UpliftingNews', 'news', 'worldnews']",0,train
+thelatincello,thelatincello,,0,10,,2,8,['politics'],0,val
+thelonelypratham,thelonelypratham,,0,6,,6,0,"['europe', 'politics']",0,train
+theroodinverse,theroodinverse,,0,8,,6,2,"['news', 'worldnews']",0,train
+these-scene-5831,these-scene-5831,,0,4,,0,4,['politics'],0,train
+thesweetestbby,thesweetestbby,,0,22,,22,0,['politics'],0,train
+think_tackle2682,think_tackle2682,,0,4,,0,4,['politics'],0,val
+thirsttheory,thirsttheory,,0,4,,4,0,['politics'],0,test
+thisisworththecandle,thisisworththecandle,,0,25,,7,18,"['politics', 'worldnews']",0,train
+thissand7274,thissand7274,,0,4,,0,4,['politics'],0,train
+thomasmcconnell,thomasmcconnell,,0,4,,1,3,['politics'],0,val
+thrawn7,thrawn7,,0,21,,0,21,"['news', 'worldnews']",0,test
+thrillamilla,thrillamilla,,0,7,,0,7,"['europe', 'news', 'ukraine', 'worldnews']",0,train
+thrivebeyond-co-ke,thrivebeyond-co-ke,,0,4,,2,2,['europe'],0,train
+thundertutor,thundertutor,,0,5,,5,0,['politics'],0,test
+time_passage_7419,time_passage_7419,,0,5,,0,5,['politics'],0,val
+tinymallow_,tinymallow_,,0,4,,0,4,['politics'],0,train
+tiramisututor,tiramisututor,,0,16,,16,0,['politics'],0,test
+tmg754,tmg754,,0,4,,2,2,"['politics', 'worldnews']",0,train
+tofutech,tofutech,,0,9,,9,0,['politics'],0,val
+top-translator3920,top-translator3920,,0,5,,5,0,"['news', 'politics', 'worldnews']",0,val
+torlessa,torlessa,,0,10,,10,0,"['europe', 'news', 'politics']",0,train
+totalproduction,totalproduction,,0,4,,4,0,['politics'],0,train
+touchnglow_0923,touchnglow_0923,,0,4,,4,0,"['europe', 'politics']",0,train
+tourettesguy54,tourettesguy54,,0,5,,1,4,"['news', 'politics']",0,train
+trablejanrtt,trablejanrtt,,0,4,,2,2,['politics'],0,train
+traditional-boat-822,traditional-boat-822,,0,4,,3,1,"['politics', 'worldnews']",0,test
+trashpixiess,trashpixiess,,0,6,,4,2,['europe'],0,test
+trashysuccy,trashysuccy,,0,9,,9,0,['politics'],0,test
+travisbickle777,travisbickle777,,0,6,,1,5,['politics'],0,train
+trick_definition2478,trick_definition2478,,0,35,,32,3,"['UpliftingNews', 'europe', 'politics', 'worldnews']",0,train
+tricky-sun-7082,tricky-sun-7082,,0,6,,0,6,['politics'],0,val
+trupawlak,trupawlak,,0,4,,1,3,"['europe', 'worldnews']",0,train
+tuggingch,tuggingch,,0,4,,1,3,['europe'],0,train
+tulipbuud,tulipbuud,,0,5,,3,2,['politics'],0,train
+tulipdrift,tulipdrift,,0,5,,5,0,['politics'],0,val
+tulipterminal,tulipterminal,,0,7,,7,0,['politics'],0,train
+tulipturbo,tulipturbo,,0,7,,7,0,['politics'],0,train
+tumbledcotton,tumbledcotton,,0,19,,19,0,['politics'],0,train
+tundra_tulip,tundra_tulip,,0,7,,0,7,['politics'],0,train
+turbonymph-,turbonymph-,,0,4,,2,2,['politics'],0,val
+turniptutor,turniptutor,,0,7,,7,0,"['europe', 'politics']",0,train
+turnupthe4d3d3d3,turnupthe4d3d3d3,,0,7,,1,6,"['Palestine', 'UpliftingNews', 'europe', 'news']",0,train
+twerkulesreturns,twerkulesreturns,,0,6,,6,0,"['UpliftingNews', 'politics']",0,val
+twistssaround,twistssaround,,0,10,,1,9,['politics'],0,val
+typical-lady,typical-lady,,0,20,,20,0,['politics'],0,train
+typicalconnection222,typicalconnection222,,0,4,,4,0,['politics'],0,train
+uallrfragiledipshits,uallrfragiledipshits,,0,4,,4,0,['news'],0,train
+ulthere,ulthere,,0,5,,5,0,"['politics', 'worldnews']",0,train
+undeniablybuddha,undeniablybuddha,,0,6,,0,6,['news'],0,test
+unhappyad8699,unhappyad8699,,0,6,,1,5,['politics'],0,test
+unique_resort_4836,unique_resort_4836,,0,10,,9,1,"['politics', 'worldnews']",0,test
+unknowclown357,unknowclown357,,4,0,,0,0,"['geopolitics', 'news', 'worldnews']",0,val
+unlikely-medicine842,unlikely-medicine842,,0,8,,8,0,['politics'],0,test
+unreelectable,unreelectable,,0,8,,2,6,"['UpliftingNews', 'news', 'politics', 'worldnews']",0,train
+upstairs_two_180,upstairs_two_180,,0,6,,6,0,"['UpliftingNews', 'news', 'worldnews']",0,train
+uwerolisa,uwerolisa,,0,8,,7,1,"['europe', 'news', 'politics']",0,val
+uwot_m9,uwot_m9,,0,13,,5,8,"['news', 'worldnews']",0,train
+v1xensilk,v1xensilk,,0,12,,0,12,['politics'],0,test
+valormortis,valormortis,,0,10,,4,6,['Palestine'],0,train
+valthean,valthean,,0,4,,4,0,['politics'],0,train
+valuable-phase2463,valuable-phase2463,,0,4,,0,4,['politics'],0,train
+vaxx-1,vaxx-1,,0,5,,1,4,"['InternationalNews', 'news', 'politics']",0,train
+vdeineko,vdeineko,,5,1,,0,1,['ukraine'],0,train
+vegetable-bid-7884,vegetable-bid-7884,,0,7,,7,0,"['europe', 'politics']",0,test
+vegetablebelly,vegetablebelly,,0,4,,4,0,['politics'],0,train
+velmiraz,velmiraz,,0,5,,5,0,['politics'],0,train
+velouras_bunn,velouras_bunn,,0,4,,0,4,['politics'],0,train
+velvetaria-,velvetaria-,,0,9,,9,0,['politics'],0,train
+velvetcampus,velvetcampus,,0,5,,4,1,['politics'],0,test
+velvetpollen,velvetpollen,,0,6,,0,6,['politics'],0,train
+velvetspiraldt,velvetspiraldt,,0,31,,3,28,['politics'],0,train
+velvetteasevibe,velvetteasevibe,,0,21,,8,13,['politics'],0,train
+velvetvanguardl,velvetvanguardl,,0,11,,11,0,['politics'],0,val
+velvetylabia,velvetylabia,,0,17,,6,11,['politics'],0,train
+velvetymound,velvetymound,,0,9,,6,3,['politics'],0,val
+vengeance_22,vengeance_22,,0,24,,11,13,"['news', 'politics']",0,val
+veretydrevo,veretydrevo,,0,5,,4,1,['politics'],0,train
+vicentrama,vicentrama,,0,8,,8,0,"['europe', 'news', 'politics', 'worldnews']",0,train
+viglupri,viglupri,,0,4,,4,0,"['news', 'politics']",0,test
+vile-x,vile-x,,0,34,,4,30,"['europe', 'news']",0,val
+violetvectorx,violetvectorx,,0,7,,7,0,"['europe', 'politics']",0,train
+virtuaanywher,virtuaanywher,,0,4,,4,0,['politics'],0,train
+virtual_wrangler9564,virtual_wrangler9564,,0,8,,8,0,"['europe', 'politics']",0,train
+vishwp45,vishwp45,,0,14,,12,2,['europe'],0,train
+visible-display-8717,visible-display-8717,,0,10,,2,8,['politics'],0,val
+vmedhe2,vmedhe2,,0,9,,2,7,['europe'],0,train
+voltagevixen-,voltagevixen-,,0,26,,26,0,['politics'],0,train
+voxel-wave,voxel-wave,,0,13,,4,9,"['UpliftingNews', 'news']",0,train
+vtotheatothe,vtotheatothe,,4,36,,17,19,"['politics', 'worldnews']",0,train
+wafflewifi-,wafflewifi-,,0,6,,6,0,['politics'],0,train
+waiwirinao,waiwirinao,,0,13,,5,8,"['geopolitics', 'news', 'worldnews']",0,train
+walkerf16,walkerf16,,0,11,,1,10,['news'],0,train
+wanderinglost33,wanderinglost33,,0,6,,1,5,"['IsraelPalestine', 'news']",0,train
+wannabenapper,wannabenapper,,0,5,,5,0,['politics'],0,train
+warlike_smoke,warlike_smoke,,0,4,,1,3,['politics'],0,test
+warmgirldiary,warmgirldiary,,0,4,,4,0,['politics'],0,train
+warmsnick124,warmsnick124,,0,7,,3,4,['politics'],0,train
+watashiwadaredemonai,watashiwadaredemonai,,0,389,,126,263,['politics'],0,val
+weary-barnacle1367,weary-barnacle1367,,0,5,,2,3,['politics'],0,train
+weird-scheme5908,weird-scheme5908,,0,5,,1,4,['politics'],0,train
+werewere123,werewere123,,0,10,,0,10,"['news', 'politics']",0,train
+west_boot7246,west_boot7246,,0,14,,10,4,"['UkrainianConflict', 'politics', 'worldnews']",0,train
+west_physics_2001,west_physics_2001,,0,4,,4,0,"['news', 'politics', 'worldnews']",0,test
+whimsyynebula,whimsyynebula,,0,4,,0,4,['politics'],0,train
+whirlflourish,whirlflourish,,0,9,,9,0,['politics'],0,val
+whisperedpleasure,whisperedpleasure,,0,35,,13,22,['politics'],0,train
+wildgrocery7942,wildgrocery7942,,0,18,,9,9,"['europe', 'news', 'politics']",0,train
+wiltedwink,wiltedwink,,0,11,,0,11,['politics'],0,train
+winggy,winggy,,0,12,,0,12,"['news', 'politics', 'worldnews']",0,test
+winksyndrome,winksyndrome,,0,5,,5,0,['politics'],0,train
+wintervint,wintervint,,0,10,,10,0,['politics'],0,test
+wise-advice-4098,wise-advice-4098,,0,4,,4,0,"['politics', 'worldnews']",0,train
+wisteriadawn_,wisteriadawn_,,0,11,,11,0,['politics'],0,val
+wittygal77,wittygal77,,0,15,,1,14,['politics'],0,val
+wonderfuljob5593,wonderfuljob5593,,0,8,,8,0,"['politics', 'worldnews']",0,train
+woodpeckerno5724,woodpeckerno5724,,0,57,,1,56,"['politics', 'worldnews']",0,test
+woolyfern,woolyfern,,0,4,,4,0,['politics'],0,train
+wrong-step-4241,wrong-step-4241,,0,9,,9,0,"['news', 'politics', 'worldnews']",0,train
+xazette_69,xazette_69,,0,12,,11,1,['politics'],0,train
+xcelentbeauty,xcelentbeauty,,0,7,,2,5,['politics'],0,train
+xheavenkiss,xheavenkiss,,0,11,,0,11,['politics'],0,train
+xhoneycrave,xhoneycrave,,0,8,,0,8,['politics'],0,val
+xmoonkissed_,xmoonkissed_,,0,5,,0,5,['politics'],0,test
+xxpoutyprincess,xxpoutyprincess,,0,5,,0,5,['politics'],0,train
+yaddattadday,yaddattadday,,0,8,,5,3,['europe'],0,val
+yamyale-,yamyale-,,0,4,,4,0,['politics'],0,train
+ylthena,ylthena,,0,5,,5,0,['politics'],0,train
+yourfavgoodgurl,yourfavgoodgurl,,0,8,,8,0,"['Palestine', 'politics', 'worldnews']",0,train
+youroffrs,youroffrs,,0,9,,3,6,['news'],0,train
+zahranoa,zahranoa,,0,4,,2,2,['politics'],0,train
+zealousideal_pen8785,zealousideal_pen8785,,0,5,,4,1,"['europe', 'politics']",0,train
+zeitguy41,zeitguy41,,0,20,,16,4,"['europe', 'news', 'worldnews']",0,train
+zipstyke,zipstyke,,0,19,,10,9,"['news', 'politics']",0,train
+zyrelune_adsila,zyrelune_adsila,,0,4,,0,4,['politics'],0,train
+zzeellddaa,zzeellddaa,,0,4,,2,2,['worldnews'],0,test

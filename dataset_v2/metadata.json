@@ -1,0 +1,74 @@
+{
+  "version": "v2",
+  "variant": "half_a_and_b_reddit_ban",
+  "run_id": "dataset_v2_both_halves_2026-12-07",
+  "git_commit": "c2b643e9fbc747dcfd6c9506653e0e87a0d354b9",
+  "label_semantics_version": "botbouncer_with_reddit_ban_both_halves_v2",
+  "silver_months": [
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08"
+  ],
+  "min_events": 4,
+  "salt_flag": "flag_v1",
+  "salt_split": "split_v1",
+  "counts_by_label": {
+    "Bot": 1240,
+    "User": 704
+  },
+  "counts_by_split": {
+    "Bot": {
+      "train": 885,
+      "val": 187,
+      "test": 168
+    },
+    "User": {
+      "train": 520,
+      "val": 88,
+      "test": 96
+    }
+  },
+  "bot_profile_audit_date": "2026-12-07",
+  "bot_profile_audit_counts_by_half": {
+    "A": {
+      "reddit_ban_banner": 615,
+      "profile_open_no_ban_banner": 620,
+      "reddit_deleted_message": 139
+    },
+    "B": {
+      "profile_open_no_ban_banner": 647,
+      "reddit_ban_banner": 625,
+      "reddit_deleted_message": 133
+    }
+  },
+  "botsim_heldout_identity_overlap": 0,
+  "cutoff_policy": "Bot: activity trước flagged_at. User: activity trong 12 tháng của v1.",
+  "limitations": "Thông báo Reddit ban bổ sung bằng chứng cho nhãn BotBouncer tại ngày kiểm tra. Lý do ban, loại automation và độ chính xác của nhãn chưa được đo. 625 tài khoản half B vào dataset đã rời vai trò tập đánh giá riêng. Nhãn User giữ theo v1, gồm hai trường hợp chỉ có bằng chứng flair Non-LEO hoặc Non LEO.",
+  "source_sha256": {
+    "dataset/report.json": "c210d392c7a0196300a338a92226653dbead1e091e4f36763cdc6420d0b5a20c",
+    "dataset_full/Users.csv": "bd9375acf8565e5ad7497a9068e320446f5297e5c9150c5485997bb7e68aeee1",
+    "exports/dataset_v2/full/Users.csv": "6b7968c2858bf2cfef6d570279923398c2ea0b8e07a53f6aff39da27bb709247",
+    "exports/dataset_v2/full/user_post_comment.json": "5f1196f1e6d99320af4ee4511ff93d949933cfdeb2284befbc5f492795441ecd",
+    "exports/reddit_profile_audit_2026-12-07/profile_status_combined.json": "76e013bcdaebedcc0d11c77b9fdebd18c5aeca91da84089e513dfcfd047bf638",
+    "exports/reddit_profile_audit_half_b_2026-12-07/profile_status.json": "2dbb9ae05fa6eb7f515b1fd7fad097e9096ec1e5ca0b4667cf38810f6f49d859",
+    "data/raw/botsim24/Users.csv": "b23a30dcbc2f9cfbbe5b9ebdf88c430eb66e74290033c2d95c2986b7808e7b47"
+  },
+  "output_sha256": {
+    "Users.csv": "8084e904d7ca4538e1f129fef368debfacf9d8abfb0ab71dc1c0d6ff60f3baa0",
+    "user_post_comment.json": "e8baaba860f6949e1e4530ee51c044b8bbe6347062cc7a2d0482562f91583e9d",
+    "report.json": "b9ffb4a114e403638176495b341ec0fe053e115ed50b6c91187edf9c15c55667",
+    "full/Users.csv": "82b7b4a651c321e492c23d9cddb603d14b6a74b63b62c38c64a49dcbd0031c65",
+    "full/user_post_comment.json": "0507a0c9f88832c993de3e1725a3eec9f4d1a11387d84636d28af2a556b4d821",
+    "full/report.json": "dbdd9aa3aaaacfc5c6acbc7f44251e17302061402efd46b8142c0cc11a2074f1",
+    "README.md": "e74000477bb0ef4a6df5922010d5cd2c9e96f4981059dabe04852dc0d83bcffb"
+  }
+}
