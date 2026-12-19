@@ -17,7 +17,7 @@ Read this whole file before changing any code. It describes the project and the 
 
 ## 1. Goal
 
-Build the strongest possible weakly labeled dataset for detecting bots on Reddit, covering both traditional bots and new-generation LLM bots. A bot anywhere is a bad bot. Model direction: deep learning / neural networks that learn latent features. Hand-built features and rules (labeling functions, LF) are used to **create labels**. The owner wants a research direction good enough for a Q1 journal paper.
+Build the strongest possible weakly labeled dataset for detecting bots on Reddit, covering both traditional bots and new-generation LLM bots. A bot anywhere is a bad bot. Model direction: deep learning / neural networks that learn latent features. Hand-built features and rules (labeling functions, LF) are used to **create labels**. 
 
 **Decided against:** hand labeling (the problem cannot be hand-labeled), simulating more bots with LLMs, Iceberg tables (not needed yet).
 
