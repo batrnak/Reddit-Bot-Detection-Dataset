@@ -2,16 +2,18 @@
 
 Dataset này dùng để huấn luyện và đánh giá mô hình phân loại **tài khoản Reddit** thành **Bot (0)** hoặc **User (1)**. Mỗi mẫu gồm một tài khoản, lịch sử bài đăng và bình luận của tài khoản đó trong các subreddit được chọn, cùng một nhãn. Dữ liệu hoạt động đến từ 15 subreddit về tin tức và chính trị, như r/politics, r/news và r/worldnews.
 
-**Bản dataset mới nhất** bao phủ **09/2025–08/2026** và có **2.078 tài khoản**, gồm **1.374 Bot** và **704 User**. Hai file dữ liệu cùng báo cáo nằm trong thư mục [`dataset/`](dataset/).
+**Bản dataset mới nhất** bao phủ **09/2025–08/2026** và có **1.944 tài khoản**, gồm **1.240 Bot** và **704 User**, với **58.537 bài đăng và bình luận**. Hai file dữ liệu cùng báo cáo nằm trong thư mục [`dataset_v2/`](dataset_v2/).
+
+So với [bản v1](dataset/) (2.078 tài khoản, 1.374 Bot), v2 lấy thêm ứng viên Bot từ nhóm B và chỉ giữ tài khoản có thông báo bị Reddit ban trên profile. Phần User giống nhau ở cả hai bản.
 
 ## Hai file dataset
 
 - **`Users.csv`** có một dòng cho mỗi tài khoản và đúng chín cột theo BotSim-24, gồm thông tin tài khoản, số bài đăng, số bình luận và danh sách subreddit.
 - **`user_post_comment.json`** lưu lịch sử theo `user_id`. Mỗi tài khoản có `posts` (bài đăng), `comment_1` (bình luận trả lời bài đăng) và `comment_2` (reply cho bình luận). `comment_2` có `level` và `levels`. Cả hai là `null` khi thiếu chuỗi parent để xác định độ sâu.
 
-Đọc `counts_by_label.User` trong `report.json` trước khi sắp xếp CSV. Với bản hiện tại, **704 dòng dữ liệu đầu là User (1)** và **1.374 dòng tiếp theo là Bot (0)**. Dùng `user_id` (username Reddit viết thường) để nối hồ sơ CSV với lịch sử JSON. Timestamp trong JSON dùng UTC và ghi đến giây. [Định dạng tham chiếu BotSim-24](https://github.com/QQQQQQBY/BotSim/tree/main/BotSim-24-Dataset)
+Đọc `counts_by_label.User` trong `report.json` trước khi sắp xếp CSV. Với bản hiện tại, **704 dòng dữ liệu đầu là User (1)** và **1.240 dòng tiếp theo là Bot (0)**. Dùng `user_id` (username Reddit viết thường) để nối hồ sơ CSV với lịch sử JSON. Timestamp trong JSON dùng UTC và ghi đến giây. [Định dạng tham chiếu BotSim-24](https://github.com/QQQQQQBY/BotSim/tree/main/BotSim-24-Dataset)
 
-Tải cả hai file để đọc dataset. Báo cáo đi kèm ghi số tài khoản theo nhãn và split. [Users.csv](dataset/Users.csv) · [user_post_comment.json](dataset/user_post_comment.json) · [report.json](dataset/report.json)
+Tải cả hai file để đọc dataset. Báo cáo đi kèm ghi số tài khoản theo nhãn và split. [Users.csv](dataset_v2/Users.csv) · [user_post_comment.json](dataset_v2/user_post_comment.json) · [report.json](dataset_v2/report.json)
 
 Ví dụ dưới đây minh họa tài khoản `user_demo` có nhãn User, với một bài đăng và ba bình luận.
 
@@ -39,15 +41,17 @@ Trong `user_post_comment.json`, lịch sử của cùng tài khoản có dạng 
 
 ## Bản đầy đủ
 
-[`dataset_full/`](dataset_full/) chứa cùng tài khoản và hoạt động với bản BotSim-24. `Users.csv` ghi thêm `label` (`0 = Bot`, `1 = User`) và `split` (`train`, `val`, `test`).
+[`dataset_v2/full/`](dataset_v2/full/) chứa cùng tài khoản và hoạt động với bản BotSim-24. `Users.csv` ghi thêm `label` (`0 = Bot`, `1 = User`) và `split` (`train`, `val`, `test`).
 
 JSON giữ toàn bộ trường activity từ Silver. Post có `title` và `selftext` riêng, cùng `url`, `permalink` và `ingest_month`. Comment dùng `author_name`, `body` và `score` như Silver, kèm `permalink` và `ingest_month`. Timestamp giữ UTC đến microsecond. Các giá trị thiếu trong Silver được ghi là `null`.
 
-[Users.csv](dataset_full/Users.csv) · [user_post_comment.json](dataset_full/user_post_comment.json) · [report.json](dataset_full/report.json)
+[Users.csv](dataset_v2/full/Users.csv) · [user_post_comment.json](dataset_v2/full/user_post_comment.json) · [report.json](dataset_v2/full/report.json)
+
+Bản đầy đủ của v1 nằm trong [`dataset_full/`](dataset_full/).
 
 ## Nhãn đến từ đâu?
 
-- **`0 = Bot`.** BotBouncer cung cấp danh sách tài khoản có cờ `banned`. Pipeline lọc bỏ tài khoản có cờ `organic` hoặc `service`, rồi chia phần còn lại thành hai nhóm cố định A và B. Nhãn Bot lấy từ nhóm A, với ít nhất 4 hoạt động (bài đăng hoặc bình luận) **trước thời điểm bị gắn cờ**. [BotBouncer](https://www.reddit.com/r/BotBouncer/)
+- **`0 = Bot`.** BotBouncer cung cấp danh sách tài khoản có cờ `banned`. Pipeline lọc bỏ tài khoản có cờ `organic` hoặc `service`, rồi chia phần còn lại thành hai nhóm cố định A và B. Ứng viên Bot cần ít nhất 4 hoạt động (bài đăng hoặc bình luận) **trước thời điểm bị gắn cờ**. V1 lấy toàn bộ ứng viên của nhóm A. V2 đối chiếu 2.779 ứng viên của cả hai nhóm với profile Reddit ngày 07/12/2026 và chỉ giữ **1.240 tài khoản có thông báo bị ban**, gồm 615 từ nhóm A và 625 từ nhóm B. Lý do ban và độ chính xác của nhãn chưa được đo. [BotBouncer](https://www.reddit.com/r/BotBouncer/)
 - **`1 = User`.** Tài khoản phải có `verified author flair` hợp lệ trong cùng kỳ, tức dấu xác minh gắn với tên tác giả ở một cộng đồng như r/AskDocs hoặc r/science. Tài khoản đó cũng phải có ít nhất 4 hoạt động trong 15 subreddit mục tiêu và vắng mặt trong danh sách cờ bot (`bot_users`). Subreddit cung cấp dấu xác minh có thể khác subreddit cung cấp lịch sử hoạt động. [Nguồn flair](exports/verified_user_probe_2026.py) · [Nguồn bổ sung](exports/expand_verified_users_2026.py)
 
 Chỉ tài khoản có đủ bằng chứng cho một trong hai nhãn mới được xuất. Tài khoản thiếu bằng chứng hoặc có bằng chứng mâu thuẫn được bỏ qua. Verified flair là bằng chứng về người đứng tên tài khoản. Việc ai viết từng bài vẫn chưa được xác minh.
@@ -68,7 +72,7 @@ def reddit_split(user_id):
     return "test"
 ```
 
-Ngoài ba split trên, dự án giữ riêng **BotBouncer B** để đánh giá trên các tài khoản bị gắn cờ, và **BotSim-24 held-out** để đánh giá trên benchmark có bot LLM mô phỏng. Tài khoản của hai nhóm này được loại khỏi hai file bàn giao. Lệnh export kiểm tra ID, nhãn và số hoạt động giữa hai file, sau đó ghi số mẫu từng lớp theo split và số BotBouncer B đủ điều kiện vào báo cáo. Khả năng phát hiện bot LLM ngoài BotSim-24 cần được kiểm chứng riêng.
+Ngoài ba split trên, dự án giữ riêng **BotSim-24 held-out** để đánh giá trên benchmark có bot LLM mô phỏng. Tài khoản của nhóm này được loại khỏi các file bàn giao. V1 còn giữ riêng **BotBouncer B** để đánh giá trên các tài khoản bị gắn cờ. V2 đã đưa 625 tài khoản nhóm B vào ba split, nên nhóm B không còn là tập đánh giá độc lập cho v2. Lệnh export kiểm tra ID, nhãn và số hoạt động giữa hai file, sau đó ghi số mẫu từng lớp theo split và số BotBouncer B đủ điều kiện vào báo cáo. Khả năng phát hiện bot LLM ngoài BotSim-24 cần được kiểm chứng riêng.
 
 ## Pipeline
 
@@ -79,6 +83,8 @@ Ngoài ba split trên, dự án giữ riêng **BotBouncer B** để đánh giá 
 3. **Export.** Ghép lịch sử hoạt động với các nguồn nhãn, áp dụng cutoff và kiểm tra hai file trước khi xuất ra máy chạy.
 
 ## Tạo lại dataset
+
+Ba lệnh dưới đây chọn nhãn theo quy tắc của v1. Bước đối chiếu thông báo ban trên profile Reddit để lọc ra v2 được làm riêng và chưa có script trong repo. Thư mục export mặc định cũng có hậu tố `_v2`, nhưng đó không phải bản `dataset_v2/`.
 
 Chạy từ thư mục gốc repo. Cần Python, quyền đọc và ghi vào [bucket S3 đã cấu hình](scripts/silver/common.py), cùng `aria2c`, `zstd` và `rg` cho bước tải và lọc. Đặt [file Users.csv gốc của BotSim-24](https://github.com/QQQQQQBY/BotSim/tree/main/BotSim-24-Dataset) tại `data/raw/botsim24/Users.csv` để exporter có bản dự phòng cho việc đối chiếu tài khoản held-out.
 
